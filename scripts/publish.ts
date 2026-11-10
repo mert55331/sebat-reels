@@ -38,6 +38,10 @@ const main = async () => {
     console.log("Paylaşım kapalı (config/settings.json → publishing.enabled=false). Hiçbir şey gönderilmedi.");
     return;
   }
+  if (!process.env.IG_USER_ID || !process.env.IG_ACCESS_TOKEN) {
+    console.log("::warning::Instagram bağlantısı yok (IG_USER_ID / IG_ACCESS_TOKEN). Videolar hazır, bağlantı kurulunca paylaşılacak.");
+    return;
+  }
   const t = nowTR();
   const due = loadDb().records.filter(
     (r) =>
