@@ -8,8 +8,10 @@ name: Gunluk Reels
 
 on:
   schedule:
-    - cron: "0 9 * * *"
-    - cron: "0 17 * * *"
+    - cron: "0 9 * * *"    # 12:00 TR reklam
+    - cron: "0 11 * * *"   # 14:00 TR yedek (ilk çalıştırma kaçarsa)
+    - cron: "0 17 * * *"   # 20:00 TR dini bilgi
+    - cron: "0 19 * * *"   # 22:00 TR yedek
   workflow_dispatch:
     inputs:
       slot:
@@ -47,7 +49,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             S="${{ github.event.inputs.slot }}"
-          elif [ "${{ github.event.schedule }}" = "0 9 * * *" ]; then
+          elif [ "$(date -u +%H)" -lt 15 ]; then
             S="ad"
           else
             S="fact"
