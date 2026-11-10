@@ -121,7 +121,18 @@ const Timeline = z.object({
   steps: z.array(z.string()).min(2).max(5),
 });
 
-export const Visual = z.discriminatedUnion("type", [Hook, Streak, Phone, Stat, Ayah, Mushaf, Text, List, Cta, Sources, AyahGrid, SurahBars, AyahCounts, Letters, Illustration, Timeline]);
+// Tam ekran hikâye sahnesi (peygamber/sahabe çizilmez; yalnızca yüzsüz izleyici silueti)
+const StoryV = z.object({
+  type: z.literal("story"),
+  set: z.enum(["room-night", "room-dawn", "old-city", "desert-night", "palm-alone", "market", "kaaba", "road"]),
+  figure: z.enum(["none", "sitting", "sujood", "walking"]).default("none"),
+  place: z.string().default("").describe("Üstte küçük sinematik yer/zaman yazısı, ör. '1400 yıl önce · Medine'"),
+  lightFrom: z.number().min(0).max(1).default(0),
+  lightTo: z.number().min(0).max(1).default(0),
+  pan: z.enum(["none", "left", "right"]).default("none"),
+});
+
+export const Visual = z.discriminatedUnion("type", [StoryV, Hook, Streak, Phone, Stat, Ayah, Mushaf, Text, List, Cta, Sources, AyahGrid, SurahBars, AyahCounts, Letters, Illustration, Timeline]);
 export type Visual = z.infer<typeof Visual>;
 
 export const SceneSpec = z.object({

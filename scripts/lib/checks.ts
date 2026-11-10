@@ -51,6 +51,8 @@ const visualTexts = (v: Visual): [string, string, number][] => {
       return [["CTA başlığı", v.headline, LIMITS.cta], ["CTA alt yazısı", v.sub, LIMITS.sub], ["buton", v.button, 26]];
     case "sources":
       return v.items.map((i): [string, string, number] => ["kaynak", i, LIMITS.source]);
+    case "story":
+      return [["sahne yazısı", v.place, 40]];
     case "ayahGrid":
     case "surahBars":
       return [["grafik başlığı", v.label, 44], ["grafik alt yazısı", v.sub, 70]];

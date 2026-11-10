@@ -56,6 +56,7 @@ const sfxPlan = (ep: Episode, T: Timing): Hit[] => {
     }
     if (v.type === "ayahGrid" || v.type === "surahBars") hits.push({ at: s.from + 4, k: "riser", rel: 0.6 }, { at: s.from + Math.round(s.dur * 0.42), k: "impact", rel: 0.7 }, { at: s.from + Math.round(s.dur * 0.42) + 2, k: "shimmer" });
     if (v.type === "ayahCounts" || v.type === "letters") hits.push({ at: s.from + 6, k: "tick", rel: 1.2 }, { at: s.from + Math.round(s.dur * 0.7), k: "pop" });
+    if (v.type === "story" && i > 0) hits.push({ at: s.from + 2, k: "shimmer", rel: 0.7 });
     if (v.type === "illustration") hits.push({ at: s.from + 4, k: "shimmer", rel: 1.1 });
     if (v.type === "timeline") v.steps.forEach((_, j) => hits.push({ at: s.from + 4 + Math.round(j * (s.dur * 0.75) / v.steps.length), k: "pop", rel: 0.8 }));
     if (v.type === "sources") hits.push({ at: s.from + 2, k: "pop" }, { at: s.from + 30, k: "shimmer" });
