@@ -50,7 +50,7 @@ const call = async (c: IgConfig, method: "GET" | "POST", path: string, params: R
 
 // Hesap türü ve izin kontrolü (kurulum doğrulaması)
 export const checkAccount = async (c = igConfig()) => {
-  const me = await call(c, "GET", c.userId, { fields: "id,username,account_type,media_count" });
+  const me = await call(c, "GET", c.userId, { fields: "id,username,name,media_count" });
   const limit = await call(c, "GET", `${c.userId}/content_publishing_limit`, { fields: "config,quota_usage" }).catch((e) => ({ error: String(e) }));
   return { me, limit };
 };

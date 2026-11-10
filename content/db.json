@@ -116,10 +116,16 @@
         "#manevigelişim",
         "#müslüman"
       ],
-      "status": "approved",
-      "errors": [],
+      "status": "publish_failed",
+      "errors": [
+        {
+          "at": "2026-11-10T16:49:05.929Z",
+          "step": "publish",
+          "message": "fetch failed"
+        }
+      ],
       "createdAt": "2026-11-10T14:12:08.449Z",
-      "updatedAt": "2026-11-10T16:01:25.369Z",
+      "updatedAt": "2026-11-10T16:49:05.931Z",
       "videoFile": "output/2026-11-10/2026-11-10-ad.mp4",
       "qc": {
         "passed": true,
@@ -263,6 +269,10 @@
       "approval": {
         "by": "kuisp",
         "at": "2026-11-10T16:01:25.367Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "lastError": "fetch failed"
       }
     },
     {
