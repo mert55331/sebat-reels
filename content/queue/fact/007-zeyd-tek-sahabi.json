@@ -2,25 +2,25 @@
   "kind": "fact",
   "topic": "Kur'an'da adı geçen tek sahabi",
   "angle": "İslam tarihi",
-  "hook": "Kur'an'da adı geçen tek sahabi kim?",
+  "hook": "Binlerce sahabe arasından sadece birinin adı Kur'an'da geçer.",
   "music": "fact-calm",
   "factId": "zeyd-tek-sahabi",
   "scenes": [
     {
-      "vo": "Kur'an'da adı geçen tek sahabi kim?",
+      "vo": "Binlerce sahabe arasından sadece birinin adı Kur'an'da geçer.",
       "visual": {
         "type": "hook",
         "lines": [
-          "ADI GEÇEN",
-          "TEK SAHABİ"
+          "BİNLERCE SAHABE",
+          "SADECE BİRİ"
         ],
         "accent": [
-          "SAHABİ"
+          "BİRİ"
         ]
       }
     },
     {
-      "vo": "Zeyd bin Hârise; Peygamberimizin azatlı kölesi ve evlatlığı.",
+      "vo": "Zeyd bin Hârise; Peygamberimizin evlatlığı.",
       "visual": {
         "type": "text",
         "headline": "Zeyd bin Hârise",
@@ -29,7 +29,7 @@
       }
     },
     {
-      "vo": "Adı Kur'an'da yalnızca bir kez, Ahzâb suresinin otuz yedinci ayetinde geçer.",
+      "vo": "Adı yalnızca bir kez, Ahzâb suresinin otuz yedinci ayetinde geçer.",
       "visual": {
         "type": "stat",
         "value": "1",
@@ -38,19 +38,7 @@
       }
     },
     {
-      "vo": "Peygamberimizin yanında büyüdü ve adı, sahabeler arasında yalnızca onunki olarak Kur'an'da anıldı.",
-      "visual": {
-        "type": "list",
-        "title": "Zeyd bin Hârise",
-        "items": [
-          "Azatlı kölesi ve evlatlığı",
-          "Peygamberimizin yanında büyüdü",
-          "Adı Ahzâb 33/37'de geçer"
-        ]
-      }
-    },
-    {
-      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
       "visual": {
         "type": "sources",
         "title": "Kaynaklar",
@@ -70,8 +58,7 @@
     "#islam",
     "#ayet",
     "#sebat",
-    "#sahabe",
-    "#islamtarihi"
+    "#sahabe"
   ],
   "sources": [
     {

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "everyAyah",
+        "pattern": "الله|لله",
+        "surah": 58,
+        "expected": [
+          58
+        ]
+      },
+      "ok": true,
+      "got": {
+        "sureler": [
+          58
+        ],
+        "toplam": 40
+      },
+      "method": "Her ayetinde /الله|لله/ geçen sureler"
+    }
+  ]
+}

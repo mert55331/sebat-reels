@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "allLetters",
+        "expected": [
+          "3:154",
+          "48:29"
+        ]
+      },
+      "ok": true,
+      "got": [
+        "3:154",
+        "48:29"
+      ],
+      "method": "28 harfin hepsini içeren ayetler (hemze/te-i merbuta normalize)"
+    }
+  ]
+}

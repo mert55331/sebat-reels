@@ -2,12 +2,12 @@
   "kind": "fact",
   "topic": "Kur'an'da adıyla anılan tek kadın",
   "angle": "Az bilinen isim ayrıntıları",
-  "hook": "Kur'an'da adıyla anılan tek kadın kim, biliyor musun?",
+  "hook": "Kur'an'da adı geçen tek bir kadın var.",
   "music": "fact-calm",
   "factId": "meryem-34",
   "scenes": [
     {
-      "vo": "Kur'an'da adıyla anılan tek kadın kim, biliyor musun?",
+      "vo": "Kur'an'da adı geçen tek bir kadın var.",
       "visual": {
         "type": "hook",
         "lines": [
@@ -15,7 +15,7 @@
           "TEK KADIN"
         ],
         "accent": [
-          "KADIN"
+          "TEK"
         ]
       }
     },
@@ -25,43 +25,20 @@
         "type": "text",
         "headline": "Hz. Meryem",
         "kicker": "Cevap",
-        "sub": "Hz. İsa'nın annesi"
+        "sub": ""
       }
     },
     {
-      "vo": "Adı Kur'an'da otuz dört kez geçiyor; yirmi üçü İsa bin Meryem şeklinde.",
+      "vo": "Adı tam otuz dört kez geçiyor; bir sure de onun adını taşıyor.",
       "visual": {
         "type": "stat",
         "value": "34",
         "label": "kez adı geçiyor",
-        "sub": "23'ü \"İsa bin Meryem\" şeklinde"
+        "sub": "19. sure: Meryem suresi"
       }
     },
     {
-      "vo": "Kur'an'ın on dokuzuncu suresi de onun adını taşıyor.",
-      "visual": {
-        "type": "stat",
-        "value": "19",
-        "label": "Meryem suresi",
-        "sub": "Kur'an'ın 19. suresi"
-      }
-    },
-    {
-      "vo": "Meryem suresinde: Kitapta Meryem'i de an, buyrulur.",
-      "visual": {
-        "type": "ayah",
-        "ref": "19:16",
-        "words": [
-          0,
-          4
-        ],
-        "arabic": "",
-        "meaning": "Kitapta Meryem'i de an.",
-        "label": "Meryem 19/16 · anlam"
-      }
-    },
-    {
-      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
       "visual": {
         "type": "sources",
         "title": "Kaynaklar",
@@ -73,7 +50,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adıyla anılan tek kadın Hz. Meryem'dir. 🤍\n\nAdı Kur'an'da 34 kez geçer; bunların 23'ü \"İsa bin Meryem\" şeklindedir. Kur'an'ın 19. suresi de onun adını taşır.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
+  "caption": "Kur'an'da adıyla anılan tek kadın Hz. Meryem'dir. 🤍\n\nAdı Kur'an'da 34 kez geçer; 19. sure de onun adını taşır.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

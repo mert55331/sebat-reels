@@ -62,6 +62,33 @@ const run = (c: Check): { ok: boolean; got: unknown; method: string } => {
       const top = surahs(ED).map((s) => ({ s: s.number, n: s.ayahs.length })).sort((a, b) => b.n - a.n)[0];
       return { ok: top.s === c.expected, got: top, method: "Ayet sayısına göre en uzun sure" };
     }
+    case "allLetters": {
+      const L = "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("");
+      const norm = (t: string) => t.replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").replace(/ؤ/g, "و").replace(/ئ/g, "ي");
+      const refs = allAyahs(ED).filter((a) => L.every((ch) => norm(a.text).includes(ch))).map((a) => a.ref);
+      return { ok: JSON.stringify(refs) === JSON.stringify(c.expected), got: refs, method: "28 harfin hepsini içeren ayetler (hemze/te-i merbuta normalize)" };
+    }
+    case "noMatchInSurah": {
+      const su = surahs(ED)[(c.surah ?? 1) - 1];
+      const re = new RegExp(c.pattern!);
+      const n = su.ayahs.filter((_, i) => re.test(ayahText(`${su.number}:${i + 1}`, ED).text)).length;
+      return { ok: n === 0, got: n, method: `${c.surah}. surede /${c.pattern}/ geçen ayet sayısı (alt dizi, en katı)` };
+    }
+    case "everyAyah": {
+      const re = new RegExp(c.pattern!, "g");
+      const list: number[] = [];
+      let total = 0;
+      for (const su of surahs(ED)) {
+        const counts = su.ayahs.map((_, i) => (ayahText(`${su.number}:${i + 1}`, ED).text.match(re) ?? []).length);
+        if (counts.every((x) => x > 0)) list.push(su.number);
+        if (su.number === c.surah) total = counts.reduce((a, b) => a + b, 0);
+      }
+      return { ok: JSON.stringify(list) === JSON.stringify(c.expected), got: { sureler: list, toplam: total }, method: `Her ayetinde /${c.pattern}/ geçen sureler` };
+    }
+    case "phrase": {
+      const refs = allAyahs(ED).filter((a) => a.text.includes(c.text!)).map((a) => a.ref);
+      return { ok: JSON.stringify(refs) === JSON.stringify(c.expected), got: refs, method: `"${c.text}" ifadesinin geçtiği ayetler` };
+    }
     case "countToken":
     case "report": {
       const re = new RegExp(c.pattern!);

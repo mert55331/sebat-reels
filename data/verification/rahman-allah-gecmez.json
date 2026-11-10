@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "noMatchInSurah",
+        "surah": 55,
+        "pattern": "الله|لله"
+      },
+      "ok": true,
+      "got": 0,
+      "method": "55. surede /الله|لله/ geçen ayet sayısı (alt dizi, en katı)"
+    }
+  ]
+}

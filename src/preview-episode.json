@@ -1,306 +1,398 @@
 {
- "kind": "ad",
- "topic": "Kalkış saatine göre sabah planı",
- "angle": "sabah-rutini",
- "hook": "Sabah namazına bir türlü uyanamıyor musun?",
+ "kind": "fact",
+ "topic": "28 harfin hepsini içeren iki ayet",
+ "angle": "Kur'an'ın dilsel özellikleri",
+ "hook": "Kur'an'da Arap alfabesinin bütün harflerini içeren sadece iki ayet var.",
  "scenes": [
   {
-   "vo": "Sabah namazına bir türlü uyanamıyor musun?",
+   "vo": "Kur'an'da Arap alfabesinin bütün harflerini içeren sadece iki ayet var.",
    "visual": {
     "type": "hook",
     "lines": [
-     "SABAH NAMAZINA",
-     "UYANAMIYOR MUSUN?"
+     "28 HARFİN",
+     "HEPSİ",
+     "TEK AYETTE"
     ],
     "accent": [
-     "UYANAMIYOR"
+     "28"
     ]
    }
   },
   {
-   "vo": "Sorun sende değil; plan senin saatine göre kurulmalı.",
+   "vo": "Altı bin iki yüz otuz altı ayeti tek tek taradık: yalnızca iki tanesinde yirmi sekiz harfin hepsi var.",
+   "visual": {
+    "type": "stat",
+    "value": "2",
+    "label": "ayet, 6236 ayet içinde",
+    "sub": "Kodla tek tek tarandı"
+   }
+  },
+  {
+   "vo": "Biri Fetih suresinin son ayeti: Muhammed, Allah'ın elçisidir diye başlar.",
+   "visual": {
+    "type": "ayah",
+    "ref": "48:29",
+    "words": [
+     0,
+     3
+    ],
+    "arabic": "مُّحَمَّدٌۭ رَّسُولُ ٱللَّهِ",
+    "meaning": "Muhammed, Allah'ın elçisidir…",
+    "label": "Fetih 48/29 · anlam"
+   }
+  },
+  {
+   "vo": "Diğeri Âl-i İmrân suresinin yüz elli dördüncü ayeti.",
    "visual": {
     "type": "text",
-    "kicker": "",
-    "headline": "Plan senin saatine göre kurulmalı",
+    "kicker": "İkinci ayet",
+    "headline": "Âl-i İmrân 3/154",
     "sub": ""
    }
   },
   {
-   "vo": "Sebat kalkış saatini soruyor ve sabah planını ona göre hazırlıyor.",
+   "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
    "visual": {
-    "type": "phone",
-    "screen": "wake",
-    "scroll": [
-     0,
-     0.1
+    "type": "sources",
+    "title": "Kaynaklar",
+    "items": [
+     "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29"
     ],
-    "headline": "Kalkış saatine göre sabah planı",
-    "cards": []
-   }
-  },
-  {
-   "vo": "Hatırlatmalar ve küçük adımlarla sabah, rutinin parçası oluyor.",
-   "visual": {
-    "type": "phone",
-    "screen": "planTop",
-    "scroll": [
-     0,
-     0.1
-    ],
-    "headline": "Hatırlatma ve küçük adımlar",
-    "cards": [
-     "features"
-    ]
-   }
-  },
-  {
-   "vo": "Sabah planını Sebat'la bugün oluştur.",
-   "visual": {
-    "type": "cta",
-    "headline": "Sabah planını bugün oluştur",
-    "sub": "Planını ücretsiz oluştur",
-    "button": "Planımı oluştur"
+    "badge": "Doğrulanmış bilgi"
    }
   }
  ],
- "caption": "Sabah namazına uyanmak zor geliyorsa, sorun irade değil plan olabilir. ☀️\n\nSebat kalkış saatini sorar ve sabah planını senin saatine göre kurar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+ "caption": "Arap alfabesinin 28 harfinin tamamını içeren yalnızca iki ayet var. 🔤\n\nKur'an'daki 6.236 ayeti kodla tek tek taradık: 28 harfin hepsi yalnızca Âl-i İmrân 3/154 ve Fetih 48/29'da birlikte geçiyor.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29 — tanzil.net/#48:29",
  "hashtags": [
+  "#kuran",
+  "#kuranıkerim",
+  "#dinibilgi",
+  "#islam",
+  "#ayet",
   "#sebat",
-  "#namaz",
-  "#namazkılmak",
-  "#namazdüzeni",
-  "#alışkanlık",
-  "#66gün",
-  "#manevigelişim",
-  "#müslüman"
+  "#arapça"
  ],
- "sources": [],
- "factId": "",
- "music": "ad-reels",
- "id": "2026-11-11-test",
- "date": "2026-11-11",
+ "sources": [
+  {
+   "title": "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29",
+   "url": "https://tanzil.net/#48:29",
+   "note": "6236 ayet kodla tarandı"
+  }
+ ],
+ "factId": "28-harf-iki-ayet",
+ "music": "fact-calm",
+ "id": "2026-11-09-ornek",
+ "date": "2026-11-09",
  "audio": [
   {
-   "file": "episodes/2026-11-11-test/vo-01.mp3",
-   "duration": 2.48,
+   "file": "episodes/2026-11-09-ornek/vo-01.mp3",
+   "duration": 4.8,
    "words": [
     {
-     "text": "Sabah",
+     "text": "Kur'an'da",
      "start": 0,
-     "end": 0.32
+     "end": 0.48
     },
     {
-     "text": "namazına",
-     "start": 0.4,
-     "end": 0.8
-    },
-    {
-     "text": "bir",
-     "start": 0.96,
-     "end": 1.04
-    },
-    {
-     "text": "türlü",
-     "start": 1.12,
-     "end": 1.4
-    },
-    {
-     "text": "uyanamıyor",
-     "start": 1.44,
-     "end": 1.92
-    },
-    {
-     "text": "musun?",
-     "start": 2,
-     "end": 2.48
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-11-test/vo-02.mp3",
-   "duration": 3.84,
-   "words": [
-    {
-     "text": "Sorun",
-     "start": 0,
-     "end": 0.32
-    },
-    {
-     "text": "sende",
-     "start": 0.4,
-     "end": 0.68
-    },
-    {
-     "text": "değil;",
+     "text": "Arap",
      "start": 0.72,
-     "end": 1.44
-    },
-    {
-     "text": "plan",
-     "start": 1.6,
-     "end": 1.76
-    },
-    {
-     "text": "senin",
-     "start": 1.84,
-     "end": 2.16
-    },
-    {
-     "text": "saatine",
-     "start": 2.24,
-     "end": 2.56
-    },
-    {
-     "text": "göre",
-     "start": 2.64,
-     "end": 2.8
-    },
-    {
-     "text": "kurulmalı.",
-     "start": 2.88,
-     "end": 3.84
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-11-test/vo-03.mp3",
-   "duration": 4.72,
-   "words": [
-    {
-     "text": "Sebat",
-     "start": 0,
-     "end": 0.4
-    },
-    {
-     "text": "kalkış",
-     "start": 0.48,
      "end": 0.88
     },
     {
-     "text": "saatini",
+     "text": "alfabesinin",
      "start": 0.96,
-     "end": 1.36
+     "end": 1.68
     },
     {
-     "text": "soruyor",
-     "start": 1.4,
-     "end": 2
-    },
-    {
-     "text": "ve",
-     "start": 2.08,
-     "end": 2.24
-    },
-    {
-     "text": "sabah",
-     "start": 2.32,
-     "end": 2.64
-    },
-    {
-     "text": "planını",
-     "start": 2.76,
-     "end": 3.2
-    },
-    {
-     "text": "ona",
-     "start": 3.28,
-     "end": 3.44
-    },
-    {
-     "text": "göre",
-     "start": 3.48,
-     "end": 3.68
-    },
-    {
-     "text": "hazırlıyor.",
-     "start": 3.72,
-     "end": 4.72
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-11-test/vo-04.mp3",
-   "duration": 4.4,
-   "words": [
-    {
-     "text": "Hatırlatmalar",
-     "start": 0,
-     "end": 0.8
-    },
-    {
-     "text": "ve",
-     "start": 0.88,
-     "end": 0.96
-    },
-    {
-     "text": "küçük",
-     "start": 1.04,
-     "end": 1.28
-    },
-    {
-     "text": "adımlarla",
-     "start": 1.36,
+     "text": "bütün",
+     "start": 1.76,
      "end": 2.08
     },
     {
-     "text": "sabah,",
+     "text": "harflerini",
      "start": 2.16,
-     "end": 2.52
+     "end": 2.56
     },
     {
-     "text": "rutinin",
-     "start": 2.56,
-     "end": 2.96
+     "text": "içeren",
+     "start": 2.64,
+     "end": 3.04
     },
     {
-     "text": "parçası",
-     "start": 3.04,
-     "end": 3.48
+     "text": "sadece",
+     "start": 3.2,
+     "end": 3.76
     },
     {
-     "text": "oluyor.",
-     "start": 3.52,
-     "end": 4.4
+     "text": "iki",
+     "start": 3.88,
+     "end": 4
+    },
+    {
+     "text": "ayet",
+     "start": 4.08,
+     "end": 4.32
+    },
+    {
+     "text": "var.",
+     "start": 4.4,
+     "end": 4.8
     }
    ],
    "lead": 0
   },
   {
-   "file": "episodes/2026-11-11-test/vo-05.mp3",
-   "duration": 2.72,
+   "file": "episodes/2026-11-09-ornek/vo-02.mp3",
+   "duration": 7.36,
    "words": [
     {
-     "text": "Sabah",
+     "text": "Altı",
      "start": 0,
-     "end": 0.32
+     "end": 0.28
     },
     {
-     "text": "planını",
-     "start": 0.4,
+     "text": "bin",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "text": "iki",
+     "start": 0.64,
+     "end": 0.72
+    },
+    {
+     "text": "yüz",
+     "start": 0.8,
      "end": 0.88
     },
     {
-     "text": "Sebat'la",
-     "start": 1.04,
-     "end": 1.6
+     "text": "otuz",
+     "start": 0.96,
+     "end": 1.12
     },
     {
-     "text": "bugün",
-     "start": 1.68,
-     "end": 1.92
+     "text": "altı",
+     "start": 1.28,
+     "end": 1.44
     },
     {
-     "text": "oluştur.",
-     "start": 2,
-     "end": 2.72
+     "text": "ayeti",
+     "start": 1.6,
+     "end": 2.16
+    },
+    {
+     "text": "tek",
+     "start": 2.28,
+     "end": 2.4
+    },
+    {
+     "text": "tek",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "text": "taradık:",
+     "start": 2.76,
+     "end": 3.52
+    },
+    {
+     "text": "yalnızca",
+     "start": 3.6,
+     "end": 4.08
+    },
+    {
+     "text": "iki",
+     "start": 4.16,
+     "end": 4.32
+    },
+    {
+     "text": "tanesinde",
+     "start": 4.4,
+     "end": 5.2
+    },
+    {
+     "text": "yirmi",
+     "start": 5.28,
+     "end": 5.52
+    },
+    {
+     "text": "sekiz",
+     "start": 5.6,
+     "end": 5.84
+    },
+    {
+     "text": "harfin",
+     "start": 5.92,
+     "end": 6.32
+    },
+    {
+     "text": "hepsi",
+     "start": 6.4,
+     "end": 6.64
+    },
+    {
+     "text": "var.",
+     "start": 6.72,
+     "end": 7.36
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-09-ornek/vo-03.mp3",
+   "duration": 5.92,
+   "words": [
+    {
+     "text": "Biri",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "Fetih",
+     "start": 0.48,
+     "end": 0.8
+    },
+    {
+     "text": "suresinin",
+     "start": 0.84,
+     "end": 1.44
+    },
+    {
+     "text": "son",
+     "start": 1.52,
+     "end": 1.68
+    },
+    {
+     "text": "ayeti:",
+     "start": 1.76,
+     "end": 2.64
+    },
+    {
+     "text": "Muhammed,",
+     "start": 2.72,
+     "end": 3.36
+    },
+    {
+     "text": "Allah'ın",
+     "start": 3.44,
+     "end": 4
+    },
+    {
+     "text": "elçisidir",
+     "start": 4.08,
+     "end": 4.64
+    },
+    {
+     "text": "diye",
+     "start": 4.8,
+     "end": 4.96
+    },
+    {
+     "text": "başlar.",
+     "start": 5.04,
+     "end": 5.92
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-09-ornek/vo-04.mp3",
+   "duration": 3.92,
+   "words": [
+    {
+     "text": "Diğeri",
+     "start": 0,
+     "end": 0.64
+    },
+    {
+     "text": "Âl-i",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "text": "İmrân",
+     "start": 1,
+     "end": 1.36
+    },
+    {
+     "text": "suresinin",
+     "start": 1.4,
+     "end": 2.08
+    },
+    {
+     "text": "yüz",
+     "start": 2.16,
+     "end": 2.24
+    },
+    {
+     "text": "elli",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "text": "dördüncü",
+     "start": 2.56,
+     "end": 3.04
+    },
+    {
+     "text": "ayeti.",
+     "start": 3.12,
+     "end": 3.92
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-09-ornek/vo-05.mp3",
+   "duration": 4.16,
+   "words": [
+    {
+     "text": "Kaynaklar",
+     "start": 0,
+     "end": 0.56
+    },
+    {
+     "text": "açıklamada.",
+     "start": 0.64,
+     "end": 1.76
+    },
+    {
+     "text": "Her",
+     "start": 1.88,
+     "end": 2
+    },
+    {
+     "text": "gün",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "text": "bir",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "bilgi",
+     "start": 2.64,
+     "end": 2.96
+    },
+    {
+     "text": "için",
+     "start": 3,
+     "end": 3.2
+    },
+    {
+     "text": "takip",
+     "start": 3.28,
+     "end": 3.6
+    },
+    {
+     "text": "et.",
+     "start": 3.68,
+     "end": 4.16
     }
    ],
    "lead": 0
   }
- ],
- "endHold": 0.03
+ ]
 }

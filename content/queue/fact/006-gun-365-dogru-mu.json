@@ -1,0 +1,78 @@
+{
+  "kind": "fact",
+  "topic": "'Gün kelimesi 365 kez geçer' doğru mu?",
+  "angle": "Kur'an'daki dikkat çekici sayısal örüntüler",
+  "hook": "Kur'an'da gün kelimesi tam üç yüz altmış beş kez mi geçiyor?",
+  "music": "fact-calm",
+  "factId": "gun-365-dogru-mu",
+  "scenes": [
+    {
+      "vo": "Kur'an'da gün kelimesi tam üç yüz altmış beş kez mi geçiyor?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "365 KEZ 'GÜN'",
+          "DOĞRU MU?"
+        ],
+        "accent": [
+          "DOĞRU"
+        ]
+      }
+    },
+    {
+      "vo": "İnternette çok paylaşılıyor; biz de tek tek saydık.",
+      "visual": {
+        "type": "text",
+        "headline": "Tek tek saydık",
+        "kicker": "İddia",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Tekil gün kelimesini saydığımızda üç yüz kırk sekiz çıkıyor.",
+      "visual": {
+        "type": "stat",
+        "value": "348",
+        "label": "kez tekil 'yevm'",
+        "sub": "Ön ekleriyle birlikte sayıldı"
+      }
+    },
+    {
+      "vo": "Hangi biçimlerin sayıldığına göre sonuç değişiyor; bu yüzden kesin bir sayı vermek doğru değil.",
+      "visual": {
+        "type": "text",
+        "headline": "Sonuç yönteme göre değişiyor",
+        "kicker": "Sonuç",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Tanzil Kur'an metni üzerinde kendi sayımımız"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "\"Kur'an'da 'gün' kelimesi 365 kez geçer\" iddiasını duydun mu? 🔍\n\nTanzil Kur'an metni üzerinde tek tek saydık: tekil \"yevm\" biçimleri ön ekleriyle 348 kez geçiyor. Hangi biçimlerin sayıldığına göre sonuç değiştiği için bunu kesin bir sayısal mucize olarak sunmak doğru değil.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Tanzil Kur'an metni üzerinde kendi sayımımız — tanzil.net",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#doğrumu"
+  ],
+  "sources": [
+    {
+      "title": "Tanzil Kur'an metni üzerinde kendi sayımımız",
+      "url": "https://tanzil.net",
+      "note": "Tekil yevm biçimleri: 348; 'yevm' içeren tüm biçimler: 451"
+    }
+  ]
+}

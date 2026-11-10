@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "phrase",
+        "text": "أبي لهب",
+        "expected": [
+          "111:1"
+        ]
+      },
+      "ok": true,
+      "got": [
+        "111:1"
+      ],
+      "method": "\"أبي لهب\" ifadesinin geçtiği ayetler"
+    }
+  ]
+}

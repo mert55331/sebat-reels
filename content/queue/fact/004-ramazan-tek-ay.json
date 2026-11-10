@@ -1,0 +1,89 @@
+{
+  "kind": "fact",
+  "topic": "Kur'an'da adı geçen tek ay",
+  "angle": "Kur'an'daki az bilinen ayrıntılar",
+  "hook": "Kur'an'da on iki ayın sadece birinin adı geçer.",
+  "music": "fact-calm",
+  "factId": "ramazan-tek-ay",
+  "scenes": [
+    {
+      "vo": "Kur'an'da on iki ayın sadece birinin adı geçer.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "12 AYDAN",
+          "SADECE BİRİ"
+        ],
+        "accent": [
+          "BİRİ"
+        ]
+      }
+    },
+    {
+      "vo": "O ay Ramazan.",
+      "visual": {
+        "type": "text",
+        "headline": "Ramazan",
+        "kicker": "Cevap",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Adı Kur'an'da yalnızca bir kez, Bakara suresinin yüz seksen beşinci ayetinde geçer.",
+      "visual": {
+        "type": "stat",
+        "value": "1",
+        "label": "kez: Bakara 2/185",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Ramazan ayı, Kur'an'ın indirildiği aydır.",
+      "visual": {
+        "type": "ayah",
+        "ref": "2:185",
+        "words": [
+          0,
+          6
+        ],
+        "arabic": "",
+        "meaning": "Ramazan ayı, içinde Kur'an'ın indirildiği aydır.",
+        "label": "Bakara 2/185 · anlam"
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Bakara 2/185",
+          "TDV İslâm Ansiklopedisi · Ramazan"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Kur'an'da adı geçen tek ay Ramazan'dır. 🌙\n\nAdı yalnızca bir kez, Bakara suresinin 185. ayetinde geçer: \"Ramazan ayı, içinde Kur'an'ın indirildiği aydır.\"\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#ramazan"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Bakara 2/185",
+      "url": "https://tanzil.net/#2:185",
+      "note": "Geçiş sayısı kodla doğrulandı"
+    },
+    {
+      "title": "Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/ramazan",
+      "note": "Kur'ân-ı Kerîm'de adı geçen yegâne ay ramazan ayıdır."
+    }
+  ]
+}

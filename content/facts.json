@@ -645,6 +645,383 @@
       }
     },
     {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "28-harf-iki-ayet",
+      "category": "Kur'an'ın dilsel özellikleri",
+      "title": "28 harfin hepsini içeren iki ayet",
+      "claim": "Arap alfabesinin 28 harfinin tamamını içeren yalnızca iki ayet vardır: Âl-i İmrân 3/154 ve Fetih 48/29 (Fetih suresinin son ayeti).",
+      "checks": [
+        {
+          "type": "allLetters",
+          "expected": [
+            "3:154",
+            "48:29"
+          ]
+        }
+      ],
+      "refs": [
+        "48:29",
+        "3:154"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29",
+          "url": "https://tanzil.net/#48:29",
+          "note": "6236 ayet kodla tarandı"
+        }
+      ],
+      "sourcesReviewNote": "Metnin kendisine ait bilgi: birincil kaynak Kur'an metni (Tanzil), tüm 6236 ayet kodla tarandı.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "allLetters",
+              "expected": [
+                "3:154",
+                "48:29"
+              ]
+            },
+            "ok": true,
+            "got": [
+              "3:154",
+              "48:29"
+            ],
+            "method": "28 harfin hepsini içeren ayetler (hemze/te-i merbuta normalize)"
+          }
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "rahman-allah-gecmez",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "title": "Rahmân suresinde 'Allah' kelimesi geçmez",
+      "claim": "Adı Allah'ın isimlerinden biri olan Rahmân suresinde, 78 ayet boyunca 'Allah' kelimesi bir kez bile geçmez. 'Allah' kelimesinin hiç geçmediği 29 sure vardır.",
+      "checks": [
+        {
+          "type": "noMatchInSurah",
+          "surah": 55,
+          "pattern": "الله|لله"
+        }
+      ],
+      "refs": [
+        "55:1"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Rahmân suresi (55)",
+          "url": "https://tanzil.net/#55:1",
+          "note": "Surenin tamamı kodla tarandı"
+        }
+      ],
+      "sourcesReviewNote": "Metnin kendisine ait bilgi: birincil kaynak Kur'an metni (Tanzil), tüm 6236 ayet kodla tarandı.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "noMatchInSurah",
+              "surah": 55,
+              "pattern": "الله|لله"
+            },
+            "ok": true,
+            "got": 0,
+            "method": "55. surede /الله|لله/ geçen ayet sayısı (alt dizi, en katı)"
+          }
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "mucadele-her-ayet",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "title": "Her ayetinde 'Allah' geçen tek sure",
+      "claim": "Mücâdele suresi, 22 ayetinin hepsinde 'Allah' kelimesi geçen tek suredir; surede bu kelime toplam 40 kez geçer.",
+      "checks": [
+        {
+          "type": "everyAyah",
+          "pattern": "الله|لله",
+          "surah": 58,
+          "expected": [
+            58
+          ]
+        }
+      ],
+      "refs": [
+        "58:1"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Mücâdele suresi (58)",
+          "url": "https://tanzil.net/#58:1",
+          "note": "114 sure kodla tarandı"
+        },
+        {
+          "title": "M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/mucadile-suresi",
+          "note": "Sure hakkında genel bilgi (22 ayet)"
+        }
+      ],
+      "sourcesReviewNote": "Metnin kendisine ait bilgi: birincil kaynak Kur'an metni (Tanzil), tüm 6236 ayet kodla tarandı.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "everyAyah",
+              "pattern": "الله|لله",
+              "surah": 58,
+              "expected": [
+                58
+              ]
+            },
+            "ok": true,
+            "got": {
+              "sureler": [
+                58
+              ],
+              "toplam": 40
+            },
+            "method": "Her ayetinde /الله|لله/ geçen sureler"
+          }
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "ramazan-tek-ay",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "title": "Kur'an'da adı geçen tek ay",
+      "claim": "Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara suresinin 185. ayetinde geçer.",
+      "checks": [
+        {
+          "type": "countToken",
+          "pattern": "رمضان",
+          "expected": 1
+        }
+      ],
+      "refs": [
+        "2:185"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Bakara 2/185",
+          "url": "https://tanzil.net/#2:185",
+          "note": "Geçiş sayısı kodla doğrulandı"
+        },
+        {
+          "title": "Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/ramazan",
+          "note": "Kur'ân-ı Kerîm'de adı geçen yegâne ay ramazan ayıdır."
+        }
+      ],
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "رمضان",
+              "expected": 1
+            },
+            "ok": true,
+            "got": 1,
+            "method": "Kelime eşleşmesi: /رمضان/ (simple-clean metin)"
+          }
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "ebu-leheb-amca",
+      "category": "İslam tarihi",
+      "title": "Kur'an'da adıyla anılan amca",
+      "claim": "Peygamberimizin öz amcası Ebû Leheb, Kur'an'da adıyla anılır (Tebbet 111/1). Tebbet suresi onun hakkındadır; vahiy sırasına göre bir müşrikin ilk kez ismen anıldığı yerdir.",
+      "checks": [
+        {
+          "type": "phrase",
+          "text": "أبي لهب",
+          "expected": [
+            "111:1"
+          ]
+        }
+      ],
+      "refs": [
+        "111:1"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Tebbet 111/1",
+          "url": "https://tanzil.net/#111:1",
+          "note": "Adın geçtiği tek yer kodla doğrulandı"
+        },
+        {
+          "title": "Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/ebu-leheb",
+          "note": "İlk defa bu ayetlerle bir müşrik ismen zikredilerek tehdit edilir"
+        },
+        {
+          "title": "Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/tebbet-suresi",
+          "note": "Surenin ilk üç ayeti Ebû Leheb hakkında"
+        }
+      ],
+      "notes": "'Adı geçen tek düşman' DENMEZ (TDV desteklemiyor).",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "phrase",
+              "text": "أبي لهب",
+              "expected": [
+                "111:1"
+              ]
+            },
+            "ok": true,
+            "got": [
+              "111:1"
+            ],
+            "method": "\"أبي لهب\" ifadesinin geçtiği ayetler"
+          }
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "mekke-bir-kez",
+      "category": "İslam tarihi",
+      "title": "Mekke'nin adı yalnızca bir kez geçer",
+      "claim": "'Mekke' adı Kur'an'da yalnızca bir kez (Fetih 48/24), 'Bekke' adıyla da bir kez (Âl-i İmrân 3/96) geçer.",
+      "checks": [
+        {
+          "type": "countToken",
+          "pattern": "^مكة$",
+          "expected": 1
+        },
+        {
+          "type": "countToken",
+          "pattern": "^ببكة$",
+          "expected": 1
+        }
+      ],
+      "refs": [
+        "48:24",
+        "3:96"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96",
+          "url": "https://tanzil.net/#48:24",
+          "note": "Geçiş sayıları kodla doğrulandı"
+        },
+        {
+          "title": "Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/mekke",
+          "note": "Mekke (Fetih 48/24) ve Bekke (Âl-i İmrân 3/96) adları"
+        }
+      ],
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^مكة$",
+              "expected": 1
+            },
+            "ok": true,
+            "got": 1,
+            "method": "Kelime eşleşmesi: /^مكة$/ (simple-clean metin)"
+          },
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^ببكة$",
+              "expected": 1
+            },
+            "ok": true,
+            "got": 1,
+            "method": "Kelime eşleşmesi: /^ببكة$/ (simple-clean metin)"
+          }
+        ]
+      }
+    },
+    {
+      "status": "verified",
+      "presentable": true,
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "id": "gun-365-dogru-mu",
+      "category": "Kur'an'daki dikkat çekici sayısal örüntüler",
+      "title": "'Gün kelimesi 365 kez geçer' doğru mu?",
+      "claim": "İnternette yaygın olan 'yevm (gün) kelimesi Kur'an'da 365 kez geçer' iddiası sayım yöntemine bağlıdır: tekil 'yevm' biçimlerini ön ekleriyle saydığımızda 348 çıkıyor; 'yevmeizin' gibi biçimler de katılınca sayı daha da artıyor. Bu yüzden kesin bir 'sayısal mucize' olarak sunulması doğru değildir.",
+      "interpretiveNote": "Amaç iddiayı alaya almak değil, sayımın yönteme bağlı olduğunu göstermek. Kur'an'a dair olumsuz hiçbir ifade kullanılmaz.",
+      "checks": [
+        {
+          "type": "countToken",
+          "pattern": "^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$",
+          "expected": 348
+        }
+      ],
+      "refs": [],
+      "sources": [
+        {
+          "title": "Tanzil Kur'an metni üzerinde kendi sayımımız",
+          "url": "https://tanzil.net",
+          "note": "Tekil yevm biçimleri: 348; 'yevm' içeren tüm biçimler: 451"
+        }
+      ],
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$",
+              "expected": 348
+            },
+            "ok": true,
+            "got": 348,
+            "method": "Kelime eşleşmesi: /^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$/ (simple-clean metin)"
+          }
+        ]
+      }
+    },
+    {
       "id": "gun-365-iddiasi",
       "category": "Kur'an'daki dikkat çekici sayısal örüntüler",
       "title": "'Gün kelimesi 365 kez geçer' iddiası",

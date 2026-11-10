@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^مكة$",
+        "expected": 1
+      },
+      "ok": true,
+      "got": 1,
+      "method": "Kelime eşleşmesi: /^مكة$/ (simple-clean metin)"
+    },
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^ببكة$",
+        "expected": 1
+      },
+      "ok": true,
+      "got": 1,
+      "method": "Kelime eşleşmesi: /^ببكة$/ (simple-clean metin)"
+    }
+  ]
+}
