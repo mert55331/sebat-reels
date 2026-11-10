@@ -1,0 +1,34 @@
+# Bulut testi: kuyruğu ve kayıtları değiştirmeden bir video üretir, sonucu "artifact" olarak saklar.
+name: Bulut Testi
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Bağımlılıklar
+        run: |
+          npm ci
+          npx remotion browser ensure
+      - name: Doğrulama
+        run: npm run verify:quran
+      - name: Deneme videosu (elle yazılmış senaryodan)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          RENDER_CONCURRENCY: "2"
+        run: npm run make -- --kind ad --date 2000-01-01 --slot bulut-testi --script content/scripts/ilk-reklam-66-gun.json
+      - name: Sonucu sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bulut-testi
+          path: output/
+          retention-days: 7
