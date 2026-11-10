@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "muqattaatCount",
+        "expected": 29
+      },
+      "ok": true,
+      "got": {
+        "count": 29,
+        "surahs": [
+          2,
+          3,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          19,
+          20,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          36,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          50,
+          68
+        ]
+      },
+      "method": "İlk ayetin ilk kelimesi kesik harf mi"
+    }
+  ]
+}

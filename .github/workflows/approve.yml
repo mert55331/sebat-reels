@@ -1,0 +1,82 @@
+# Videoyu onayla (ve paylaşım açıksa saatinde paylaş).
+# GitHub → Actions → "Onayla ve Paylas" → Run workflow → kayıt kimliğini yaz (ör. 2026-11-10-ad).
+# GitHub mobil uygulamasından da çalıştırılabilir.
+name: Onayla ve Paylas
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Kayıt kimliği (ör. 2026-11-10-ad)"
+        required: true
+      action:
+        description: "approve = onayla, reject = reddet"
+        default: "approve"
+        required: true
+      now:
+        description: "Paylaşım saatini beklemeden hemen paylaş (true/false)"
+        default: "false"
+        required: true
+      reason:
+        description: "Reddetme nedeni (isteğe bağlı)"
+        required: false
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Onayla / reddet
+        run: |
+          if [ "${{ github.event.inputs.action }}" = "reject" ]; then
+            npm run approve -- "${{ github.event.inputs.id }}" --reject "${{ github.event.inputs.reason }}"
+          else
+            npm run approve -- "${{ github.event.inputs.id }}"
+          fi
+
+      - name: Videoyu indir
+        if: github.event.inputs.action == 'approve'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID="${{ github.event.inputs.id }}"
+          D="${ID:0:10}"
+          mkdir -p "output/$D"
+          gh release download "reels-$D" -p "$ID.mp4" -D "output/$D" --clobber
+
+      - name: Paylaş (paylaşım açıksa)
+        if: github.event.inputs.action == 'approve'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST }}
+          IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION }}
+        run: |
+          if [ "${{ github.event.inputs.now }}" = "true" ]; then
+            npm run publish:due -- --id "${{ github.event.inputs.id }}" --now
+          else
+            npm run publish:due -- --id "${{ github.event.inputs.id }}" --wait 60
+          fi
+
+      - name: Kayıtları kaydet
+        if: always()
+        run: |
+          git config user.name "sebat-reels-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/db.json
+          git commit -m "reels: ${{ github.event.inputs.id }} ${{ github.event.inputs.action }}" || exit 0
+          git pull --rebase --autostash && git push

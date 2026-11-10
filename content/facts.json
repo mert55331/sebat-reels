@@ -1,0 +1,496 @@
+{
+  "_readme": "Dini bilgi bankası. Video yalnızca status=verified ve presentable=true olan, otomatik kontrolü geçmiş bilgilerden üretilir. Sayısal iddialar 'npm run verify:quran' ile Tanzil metni üzerinde yeniden sayılır. Yeni bilgiler önce status=pending olarak eklenir; kaynakları kontrol edilmeden kullanılmaz.",
+  "facts": [
+    {
+      "id": "bakara-282-en-uzun-ayet",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "title": "Tek başına bir sayfa: Kur'an'ın en uzun ayeti",
+      "claim": "Bakara 2/282 kelime ve harf sayısı bakımından Kur'an'ın en uzun ayetidir; Medine Mushafı'nda 48. sayfanın tamamını tek başına kaplar. Konusu vadeli borçların adaletle yazılması ve şahit tutulmasıdır.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "longestAyah",
+          "expected": "2:282"
+        },
+        {
+          "type": "pageOnly",
+          "page": 48,
+          "expected": [
+            "2:282"
+          ]
+        }
+      ],
+      "refs": [
+        "2:282"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Bakara 2/282",
+          "url": "https://tanzil.net/#2:282",
+          "note": "Metin: Tanzil (Uthmani). Kelime/harf sayımı ve sayfa bilgisi kodla doğrulandı."
+        },
+        {
+          "title": "Diyanet İşleri Başkanlığı meali, Bakara 2/282",
+          "url": "https://acikkuran.com/2/282",
+          "note": "Ayetin anlamı: vadeli borcun yazılması, adil kâtip, borçlunun yazdırması, iki şahit, az-çok demeden yazma (10.11.2026 kontrol edildi)"
+        },
+        {
+          "title": "Emin Işık, \"Bakara Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/bakara-suresi",
+          "note": "282-283. ayetlerin borçlarla ilgili bağlamı"
+        }
+      ],
+      "notes": "Kelime sayısı sayım yöntemine göre 128-129 arası değişebildiği için videoda kesin kelime sayısı söylenmez; 'en uzun' ve 'tek sayfa' bilgisi her yöntemde aynıdır.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "longestAyah",
+              "expected": "2:282"
+            },
+            "ok": true,
+            "got": {
+              "byWords": "2:282 (129 kelime)",
+              "byLetters": "2:282 (551 harf)"
+            },
+            "method": "6236 ayetin her biri için kelime (durak işaretleri hariç) ve harf sayısı"
+          },
+          {
+            "check": {
+              "type": "pageOnly",
+              "page": 48,
+              "expected": [
+                "2:282"
+              ]
+            },
+            "ok": true,
+            "got": [
+              "2:282"
+            ],
+            "method": "Medine Mushafı sayfa 48 üzerindeki ayetler"
+          }
+        ]
+      },
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "sourcesReviewNote": "Tanzil sayımı kodla, Diyanet meali Açık Kuran üzerinden, TDV Bakara Sûresi maddesi (282-283 borç bağlamı) okundu. kuran.diyanet.gov.tr bağlantı hatası verdi."
+    },
+    {
+      "id": "kevser-en-kisa-sure",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "title": "Kur'an'ın en kısa suresi: Kevser",
+      "claim": "Kevser suresi 3 ayet ve (besmele hariç) 10 kelimeyle Kur'an'ın en kısa suresidir.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "shortestSurah",
+          "expected": 108
+        },
+        {
+          "type": "surahWords",
+          "surah": 108,
+          "expected": 10
+        }
+      ],
+      "refs": [
+        "108:1",
+        "108:2",
+        "108:3"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Kevser 108/1-3",
+          "url": "https://tanzil.net/#108:1",
+          "note": "Tanzil metni, kodla sayıldı"
+        },
+        {
+          "title": "\"Kevser Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/kevser-suresi",
+          "note": "Surenin konusu ve nüzul bağlamı — kullanmadan önce okunmalı"
+        }
+      ],
+      "notes": "Ayet sayısı bakımından Asr ve Nasr da 3 ayettir; 'en kısa' ifadesi kelime/harf sayısına göredir, videoda bu belirtilmeli.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "shortestSurah",
+              "expected": 108
+            },
+            "ok": true,
+            "got": [
+              {
+                "s": 108,
+                "w": 10
+              },
+              {
+                "s": 103,
+                "w": 14
+              },
+              {
+                "s": 112,
+                "w": 15
+              }
+            ],
+            "method": "Her surenin besmele hariç kelime toplamı"
+          },
+          {
+            "check": {
+              "type": "surahWords",
+              "surah": 108,
+              "expected": 10
+            },
+            "ok": true,
+            "got": 10,
+            "method": "Besmele hariç kelime sayısı"
+          }
+        ]
+      },
+      "sourcesReviewed": false
+    },
+    {
+      "id": "besmele-114",
+      "category": "Kur'an'daki dikkat çekici sayısal örüntüler",
+      "title": "Tevbe'de besmele yok, Neml'de iki kez",
+      "claim": "Tevbe suresi besmeleyle başlamaz; Neml 27/30'da ise Hz. Süleyman'ın mektubunda besmele geçer. Böylece Kur'an'daki besmele sayısı sure sayısına (114) eşit olur.",
+      "status": "verified",
+      "presentable": true,
+      "interpretiveNote": "Sayım doğrulanmış bir bilgidir. Bunun bir 'sayısal mucize' olduğu yorumu ise yoruma bağlıdır; videoda 'dikkat çekici bir denk geliş' olarak sunulur, kesin mucize denmez.",
+      "checks": [
+        {
+          "type": "basmalaCount",
+          "expected": 114
+        }
+      ],
+      "refs": [
+        "27:30",
+        "9:1"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Neml 27/30 ve Tevbe 9/1",
+          "url": "https://tanzil.net/#27:30",
+          "note": "Tanzil metni, kodla sayıldı"
+        },
+        {
+          "title": "\"Besmele\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/besmele",
+          "note": "Tevbe'nin besmelesiz başlamasına dair görüşler — kullanmadan önce okunmalı"
+        }
+      ],
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "basmalaCount",
+              "expected": 114
+            },
+            "ok": true,
+            "got": 114,
+            "method": "Sure başları + metin içindeki besmeleler"
+          }
+        ]
+      },
+      "sourcesReviewed": false
+    },
+    {
+      "id": "meryem-34",
+      "category": "Az bilinen kelime ve isim ayrıntıları",
+      "title": "Kur'an'da adı geçen tek kadın",
+      "claim": "Hz. Meryem, Kur'an'da adıyla anılan tek kadındır; adı 34 kez geçer ve bir sure onun adını taşır.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "countToken",
+          "pattern": "^(و|ف|ب|ل|يا)?مريم$",
+          "expected": 34
+        }
+      ],
+      "refs": [
+        "19:16",
+        "3:42",
+        "66:12"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim (Tanzil metni)",
+          "url": "https://tanzil.net/#19:16",
+          "note": "Geçiş sayısı kodla sayıldı"
+        },
+        {
+          "title": "\"Meryem\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/meryem",
+          "note": "Adıyla anılan tek kadın olduğu bilgisi — kullanmadan önce okunmalı"
+        }
+      ],
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^(و|ف|ب|ل|يا)?مريم$",
+              "expected": 34
+            },
+            "ok": true,
+            "got": 34,
+            "method": "Kelime eşleşmesi: /^(و|ف|ب|ل|يا)?مريم$/ (simple-clean metin)"
+          }
+        ]
+      },
+      "sourcesReviewed": false
+    },
+    {
+      "id": "hurufu-mukattaa-29",
+      "category": "Kur'an'ın dilsel özellikleri",
+      "title": "29 sure gizemli harflerle başlar",
+      "claim": "Kur'an'da 29 sure 'hurûf-ı mukattaa' denilen kesik harflerle (Elif Lâm Mîm gibi) başlar.",
+      "status": "verified",
+      "presentable": true,
+      "interpretiveNote": "Harflerin anlamı konusunda alimler farklı görüşler bildirmiştir; videoda tek bir anlam kesinmiş gibi sunulmaz.",
+      "checks": [
+        {
+          "type": "muqattaatCount",
+          "expected": 29
+        }
+      ],
+      "refs": [
+        "2:1",
+        "19:1",
+        "50:1"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim (Tanzil metni)",
+          "url": "https://tanzil.net/#2:1",
+          "note": "Sure başları kodla sayıldı"
+        },
+        {
+          "title": "\"Hurûf-ı Mukattaa\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/huruf-i-mukattaa",
+          "note": "Farklı yorumlar — kullanmadan önce okunmalı"
+        }
+      ],
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "muqattaatCount",
+              "expected": 29
+            },
+            "ok": true,
+            "got": {
+              "count": 29,
+              "surahs": [
+                2,
+                3,
+                7,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                19,
+                20,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                36,
+                38,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                50,
+                68
+              ]
+            },
+            "method": "İlk ayetin ilk kelimesi kesik harf mi"
+          }
+        ]
+      },
+      "sourcesReviewed": false
+    },
+    {
+      "id": "isa-25-muhammed-4",
+      "category": "Peygamberler tarihi",
+      "title": "Peygamber isimleri kaç kez geçer?",
+      "claim": "Kur'an'da Hz. Musa'nın adı 136, Hz. İsa'nın adı 25, Hz. Muhammed'in adı 4 kez (ayrıca 'Ahmed' olarak 1 kez) geçer.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "countToken",
+          "pattern": "^(و|ب|ل|ف)?موسى$",
+          "expected": 136
+        },
+        {
+          "type": "countToken",
+          "pattern": "^(و|ب|ل)?عيسى$",
+          "expected": 25
+        },
+        {
+          "type": "countToken",
+          "pattern": "^(و|ب|ل)?محمد$",
+          "expected": 4
+        },
+        {
+          "type": "countToken",
+          "pattern": "^أحمد$",
+          "expected": 1
+        }
+      ],
+      "refs": [
+        "3:144",
+        "33:40",
+        "47:2",
+        "48:29",
+        "61:6"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim (Tanzil metni)",
+          "url": "https://tanzil.net/#3:144",
+          "note": "Geçişler kodla sayıldı"
+        }
+      ],
+      "notes": "Bir ismin az geçmesi önemsiz olduğu anlamına gelmez; video bunu ima etmemeli.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^(و|ب|ل|ف)?موسى$",
+              "expected": 136
+            },
+            "ok": true,
+            "got": 136,
+            "method": "Kelime eşleşmesi: /^(و|ب|ل|ف)?موسى$/ (simple-clean metin)"
+          },
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^(و|ب|ل)?عيسى$",
+              "expected": 25
+            },
+            "ok": true,
+            "got": 25,
+            "method": "Kelime eşleşmesi: /^(و|ب|ل)?عيسى$/ (simple-clean metin)"
+          },
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^(و|ب|ل)?محمد$",
+              "expected": 4
+            },
+            "ok": true,
+            "got": 4,
+            "method": "Kelime eşleşmesi: /^(و|ب|ل)?محمد$/ (simple-clean metin)"
+          },
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^أحمد$",
+              "expected": 1
+            },
+            "ok": true,
+            "got": 1,
+            "method": "Kelime eşleşmesi: /^أحمد$/ (simple-clean metin)"
+          }
+        ]
+      },
+      "sourcesReviewed": false
+    },
+    {
+      "id": "gun-365-iddiasi",
+      "category": "Kur'an'daki dikkat çekici sayısal örüntüler",
+      "title": "'Gün kelimesi 365 kez geçer' iddiası",
+      "claim": "İnternette 'yevm (gün) kelimesi Kur'an'da 365 kez geçer' denir.",
+      "status": "disputed",
+      "presentable": false,
+      "checks": [
+        {
+          "type": "report",
+          "pattern": "^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tanzil metni üzerinde kendi sayımımız",
+          "url": "https://tanzil.net",
+          "note": "Tekil 'yevm' biçimleri bu yöntemle 348 çıkıyor; 365 sonucu ancak belirli çekimler seçilerek elde ediliyor."
+        }
+      ],
+      "notes": "Sayım yöntemine bağlı. Kesin mucize olarak sunulmaz. Kullanılacaksa yalnızca 'neden tartışmalı' açısıyla ve dikkatle.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "report",
+              "pattern": "^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$"
+            },
+            "ok": true,
+            "got": 348,
+            "method": "Kelime eşleşmesi: /^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$/ (simple-clean metin)"
+          }
+        ]
+      },
+      "sourcesReviewed": false
+    },
+    {
+      "id": "19-sistemi",
+      "category": "Kur'an'daki dikkat çekici sayısal örüntüler",
+      "title": "19 sistemi iddiası",
+      "claim": "Müddessir 74/30'daki 'üzerinde on dokuz vardır' ifadesinden yola çıkan '19 sistemi' iddiası.",
+      "status": "disputed",
+      "presentable": false,
+      "checks": [],
+      "sources": [
+        {
+          "title": "\"Ondokuz\" ve ilgili maddeler, TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr",
+          "note": "İddianın akademik eleştirileri araştırılmalı"
+        }
+      ],
+      "notes": "Tartışmalı ve bazı sayımlar metin değişikliği gerektiriyor. Kesin matematiksel mucize olarak ASLA sunulmaz.",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": []
+      },
+      "sourcesReviewed": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "longestAyah",
+        "expected": "2:282"
+      },
+      "ok": true,
+      "got": {
+        "byWords": "2:282 (129 kelime)",
+        "byLetters": "2:282 (551 harf)"
+      },
+      "method": "6236 ayetin her biri için kelime (durak işaretleri hariç) ve harf sayısı"
+    },
+    {
+      "check": {
+        "type": "pageOnly",
+        "page": 48,
+        "expected": [
+          "2:282"
+        ]
+      },
+      "ok": true,
+      "got": [
+        "2:282"
+      ],
+      "method": "Medine Mushafı sayfa 48 üzerindeki ayetler"
+    }
+  ]
+}

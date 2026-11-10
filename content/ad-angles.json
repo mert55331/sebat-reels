@@ -1,0 +1,32 @@
+{
+  "_readme": "Sebat reklam açıları. Günlük yazar son 30 günde kullanılmamış bir açı seçer ve her seferinde yeni bir hook ve kurgu yazar. Ürün bilgileri (productFacts) dışında özellik uydurulmaz.",
+  "productFacts": [
+    "Sebat, namaz alışkanlığı kurmak isteyenler için kişiye özel 66 günlük bir yol haritası hazırlayan bir uygulamadır.",
+    "Başlarken kısa sorular sorar: isim, cinsiyet, şehir (namaz vakitleri için), namazı ne kadar bildiği, günlük rutin/mesai düzeni, kalkış saati, en çok zorlandığı konu ve neden başlamak istediği.",
+    "Bu cevaplara göre plan oluşturur; ör. 'Hatırla ve Başla Planı', 'Bildiğini tazele, hemen başla'.",
+    "Namazı bilmeyenler için günde 5 dakikalık dersler vardır (ör. ilk ders: abdest almayı öğren; 14 dersin sonunda akşam namazıyla kılmaya başlanır).",
+    "Vakitler sırayla eklenir: önce bir vakit oturtulur, sonra yenisi eklenir.",
+    "Planda: hatırlatma + anına bağlama, 'ilk 10 dakika kuralı', mesai düzenine göre öğle–ikindi planı, kalkış saatine göre sabah planı gibi kişisel öneriler bulunur.",
+    "Plan oluşturmak ücretsizdir ('Ücretsiz planımı oluştur')."
+  ],
+  "forbidden": [
+    "Sebat'ın bilimsel olarak kesin alışkanlık kazandırdığını söyleme.",
+    "66 günü herkes için kesin/bilimsel bir kural gibi sunma; '66 günlük plan/yolculuk' de.",
+    "Uygulamada olmayan özellik uydurma (topluluk, imam desteği, ödül vb.).",
+    "Namaz kılmayanları yargılayan, suçlayan veya korkutan dil kullanma."
+  ],
+  "angles": [
+    { "id": "baslayip-birakmak", "title": "Namaza başlayıp düzen oturtamamak" },
+    { "id": "66-gun-plan", "title": "66 günlük kişisel alışkanlık planı" },
+    { "id": "namaz-ogrenmek", "title": "Namaz kılmayı öğrenmek (5 dakikalık dersler)" },
+    { "id": "gunluk-hedef", "title": "Günlük küçük hedefler" },
+    { "id": "yol-haritasi", "title": "Kendine özel yol haritası" },
+    { "id": "aliskanlik", "title": "Namaz alışkanlığı oluşturmak" },
+    { "id": "sabah-rutini", "title": "Sabah namazı rutini (kalkış saatine göre plan)" },
+    { "id": "ilerleme", "title": "Günlük ilerlemeyi görmek" },
+    { "id": "kisisel-oneriler", "title": "Sebat'ın kişiye özel önerileri" },
+    { "id": "yeniden-baslamak", "title": "Ara verdikten sonra yeniden başlamak" },
+    { "id": "mesai-duzeni", "title": "Yoğun iş/okul temposunda öğle–ikindi" },
+    { "id": "tek-vakit", "title": "Beş vakit zor geliyorsa tek vakitle başlamak" }
+  ]
+}

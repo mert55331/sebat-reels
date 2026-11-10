@@ -1,0 +1,118 @@
+{
+  "kind": "fact",
+  "topic": "Kur'an'ın en uzun ayeti: Bakara 282",
+  "angle": "Kur'an'daki az bilinen ayrıntılar",
+  "hook": "Kur'an'da tek başına koca bir sayfayı dolduran bir ayet var.",
+  "music": "fact-calm",
+  "factId": "bakara-282-en-uzun-ayet",
+  "scenes": [
+    {
+      "vo": "Kur'an'da tek başına koca bir sayfayı dolduran bir ayet var.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "TEK BAŞINA",
+          "BİR SAYFAYI",
+          "DOLDURAN AYET"
+        ],
+        "accent": [
+          "SAYFAYI"
+        ]
+      }
+    },
+    {
+      "vo": "Medine Mushafı'nın kırk sekizinci sayfasında yalnızca bu ayet var.",
+      "visual": {
+        "type": "mushaf",
+        "ref": "2:282",
+        "arabic": "",
+        "caption": "Medine Mushafı · Sayfa 48"
+      }
+    },
+    {
+      "vo": "Bu, Kur'an'ın en uzun ayeti: Bakara iki yüz seksen iki.",
+      "visual": {
+        "type": "stat",
+        "value": "282",
+        "label": "Bakara suresi · en uzun ayet",
+        "sub": "Kelime ve harf sayısında ilk sırada"
+      }
+    },
+    {
+      "vo": "Peki ne anlatıyor? Belirli bir süreye borçlandığınızda, bunu yazın.",
+      "visual": {
+        "type": "ayah",
+        "ref": "2:282",
+        "words": [
+          0,
+          10
+        ],
+        "arabic": "",
+        "meaning": "Ey iman edenler! Belirli bir süre için borçlandığınızda, onu yazın.",
+        "label": "Ayetin başı · anlam"
+      }
+    },
+    {
+      "vo": "Adaletle yazılsın, şahit tutulsun; azı da çoğu da kayda geçsin.",
+      "visual": {
+        "type": "list",
+        "title": "Ayetin öğütleri",
+        "items": [
+          "Adaletle yazılsın",
+          "Şahit tutulsun",
+          "Az ya da çok, kayda geçsin"
+        ]
+      }
+    },
+    {
+      "vo": "Yani en uzun ayet, insanlar arasındaki hakların korunmasını anlatıyor.",
+      "visual": {
+        "type": "text",
+        "kicker": "Üzerine düşün",
+        "headline": "En uzun ayet, hakların korunmasını anlatır",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Bakara 2/282",
+          "Tanzil Kur'an metni · kodla sayım",
+          "Diyanet İşleri Başkanlığı meali",
+          "TDV İslâm Ansiklopedisi · Bakara Sûresi"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Kur'an'ın en uzun ayeti hangisi? 📖\n\nBakara suresinin 282. ayeti, kelime ve harf sayısı bakımından Kur'an'ın en uzun ayetidir. Medine Mushafı'nda 48. sayfanın tamamını tek başına kaplar.\n\nAyet; vadeli bir borç yapıldığında bunun adaletle yazılmasını, şahit tutulmasını ve az ya da çok demeden kayda geçirilmesini öğütler.\n\nNasıl doğruladık? Tanzil Kur'an metnindeki 6.236 ayetin kelime ve harf sayısını kodla tek tek saydık; 2/282 her iki ölçüde de ilk sırada. (Kelime sayısı, sayım yöntemine göre küçük farklılık gösterebilir.)\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/282 — tanzil.net/#2:282\n• Diyanet İşleri Başkanlığı meali, Bakara 2/282\n• Emin Işık, \"Bakara Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/bakara-suresi",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#bakarasuresi",
+    "#ayet",
+    "#dinibilgi",
+    "#islam",
+    "#sebat"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Bakara 2/282",
+      "url": "https://tanzil.net/#2:282",
+      "note": "Tanzil metni; kodla sayım ve sayfa doğrulaması"
+    },
+    {
+      "title": "Diyanet İşleri Başkanlığı meali, Bakara 2/282",
+      "url": "https://acikkuran.com/2/282",
+      "note": "Ayetin anlamı"
+    },
+    {
+      "title": "Emin Işık, \"Bakara Sûresi\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/bakara-suresi",
+      "note": "282-283. ayetlerin borç bağlamı"
+    }
+  ]
+}

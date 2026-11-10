@@ -1,0 +1,58 @@
+# Güvenlik ağı: onaylanmış ama saatinde paylaşılamamış videoları 3 saatte bir yeniden dener.
+name: Bekleyenleri Paylas
+
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bekleyen var mı?
+        id: check
+        run: |
+          N=$(node -e "const s=require('./config/settings.json');const d=require('./content/db.json');console.log(s.publishing.enabled?d.records.filter(r=>['approved','publish_failed'].includes(r.status)).length:0)")
+          echo "n=$N" >> $GITHUB_OUTPUT
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.n != '0'
+        with:
+          node-version: 22
+          cache: npm
+      - if: steps.check.outputs.n != '0'
+        run: npm ci
+      - name: Videoları indir
+        if: steps.check.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for ID in $(node -e "const d=require('./content/db.json');console.log(d.records.filter(r=>['approved','publish_failed'].includes(r.status)).map(r=>r.id).join(' '))"); do
+            D="${ID:0:10}"; mkdir -p "output/$D"
+            gh release download "reels-$D" -p "$ID.mp4" -D "output/$D" --clobber || true
+          done
+      - name: Paylaş
+        if: steps.check.outputs.n != '0'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST }}
+          IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION }}
+        run: npm run publish:due
+      - name: Kayıtları kaydet
+        if: always() && steps.check.outputs.n != '0'
+        run: |
+          git config user.name "sebat-reels-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/db.json
+          git commit -m "reels: paylaşım denemesi" || exit 0
+          git pull --rebase --autostash && git push

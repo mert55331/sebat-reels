@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^(و|ف|ب|ل|يا)?مريم$",
+        "expected": 34
+      },
+      "ok": true,
+      "got": 34,
+      "method": "Kelime eşleşmesi: /^(و|ف|ب|ل|يا)?مريم$/ (simple-clean metin)"
+    }
+  ]
+}

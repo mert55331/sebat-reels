@@ -1,0 +1,42 @@
+{
+  "timezone": "Europe/Istanbul",
+  "slots": [
+    {
+      "id": "ad",
+      "kind": "ad",
+      "publishAt": "12:30",
+      "label": "Sebat reklamı"
+    },
+    {
+      "id": "fact",
+      "kind": "fact",
+      "publishAt": "20:30",
+      "label": "Dini bilgi"
+    }
+  ],
+  "publishing": {
+    "enabled": true,
+    "requireApproval": false,
+    "maxAttempts": 4
+  },
+  "voice": {
+    "voiceId": "ZsYcqahfiS2dy4J6XYC5",
+    "model": "eleven_v4",
+    "note": "ZsYcqahfiS2dy4J6XYC5 = 'Ahmet — dengeli, güven veren' (önceki reklam çalışmasında seçilen ses)"
+  },
+  "writer": {
+    "model": "claude-opus-5-5",
+    "effort": "high"
+  },
+  "avoidRepeatDays": 30,
+  "durations": {
+    "ad": {
+      "min": 20,
+      "max": 25
+    },
+    "fact": {
+      "min": 20,
+      "max": 35
+    }
+  }
+}

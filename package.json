@@ -1,0 +1,34 @@
+{
+  "name": "sebat-reels-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sebat için günlük otomatik Instagram Reels üretimi (Remotion) ve resmî Instagram API ile paylaşım",
+  "scripts": {
+    "studio": "remotion studio",
+    "daily": "node --env-file-if-exists=.env --import tsx scripts/daily.ts",
+    "make": "node --env-file-if-exists=.env --import tsx scripts/make.ts",
+    "publish:due": "node --env-file-if-exists=.env --import tsx scripts/publish.ts",
+    "verify:quran": "node --import tsx scripts/verify-quran.ts",
+    "qc": "node --import tsx scripts/qc-cli.ts",
+    "typecheck": "tsc --noEmit",
+    "approve": "node --import tsx scripts/approve.ts",
+    "ig:check": "node --env-file-if-exists=.env --import tsx scripts/ig-check.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.7.0",
+    "@remotion/bundler": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "@remotion/google-fonts": "4.0.541",
+    "@remotion/renderer": "4.0.541",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.541",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

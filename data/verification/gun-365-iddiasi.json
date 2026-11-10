@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "report",
+        "pattern": "^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$"
+      },
+      "ok": true,
+      "got": 348,
+      "method": "Kelime eşleşmesi: /^(ال|وال|بال|فال|لل|و|ف|ب|ل)?يوم$/ (simple-clean metin)"
+    }
+  ]
+}

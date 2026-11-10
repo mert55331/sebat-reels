@@ -1,0 +1,95 @@
+{
+  "kind": "ad",
+  "topic": "Sebat'ın 66 günlük kişisel planı",
+  "angle": "66-gun-plan",
+  "hook": "Namaza başlıyorsun, ama birkaç gün sonra bırakıyor musun?",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Namaza başlıyorsun, ama birkaç gün sonra bırakıyor musun?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "NAMAZA BAŞLIYORSUN",
+          "AMA",
+          "BIRAKIYOR MUSUN?"
+        ],
+        "accent": [
+          "BIRAKIYOR"
+        ]
+      }
+    },
+    {
+      "vo": "Eksik olan irade değil, sana uygun bir plan.",
+      "visual": {
+        "type": "streak",
+        "days": 10,
+        "breakAt": 4,
+        "label": "Eksik olan irade değil, plan."
+      }
+    },
+    {
+      "vo": "Sebat önce seni tanıyor: düzenini ve zorlandığın şeyi.",
+      "visual": {
+        "type": "phone",
+        "screen": "struggle",
+        "scroll": [
+          0,
+          0.15
+        ],
+        "headline": "Önce seni tanıyor",
+        "cards": []
+      }
+    },
+    {
+      "vo": "Sonra sana özel, altmış altı günlük bir yol haritası çıkarıyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "planTop",
+        "scroll": [
+          0,
+          0.1
+        ],
+        "headline": "Sana özel 66 günlük yol haritası",
+        "cards": [
+          "firstStep",
+          "yolun"
+        ]
+      }
+    },
+    {
+      "vo": "Günde beş dakikalık derslerle öğren, vakitleri sırayla ekle.",
+      "visual": {
+        "type": "list",
+        "title": "Adım adım",
+        "items": [
+          "Günde 5 dakikalık dersler",
+          "Önce bir vakit, sonra yenisi",
+          "Düzenine göre öneriler"
+        ]
+      }
+    },
+    {
+      "vo": "Yolculuğunu bugün Sebat'la başlat.",
+      "visual": {
+        "type": "cta",
+        "headline": "66 günlük yolculuğun bugün başlar",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Namaza başlamak bir adım; düzeni korumak ise bir plan ister. 🌙\n\nSebat önce seni tanır: günlük düzenini, kalkış saatini, en çok zorlandığın şeyi. Sonra sana özel 66 günlük bir yol haritası hazırlar.\n\nNamazı yeni öğreniyorsan günde 5 dakikalık derslerle başlarsın; vakitleri ise sırayla, kendi temponda eklersin.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#alışkanlık",
+    "#66gün",
+    "#namazdüzeni",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^(و|ب|ل|ف)?موسى$",
+        "expected": 136
+      },
+      "ok": true,
+      "got": 136,
+      "method": "Kelime eşleşmesi: /^(و|ب|ل|ف)?موسى$/ (simple-clean metin)"
+    },
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^(و|ب|ل)?عيسى$",
+        "expected": 25
+      },
+      "ok": true,
+      "got": 25,
+      "method": "Kelime eşleşmesi: /^(و|ب|ل)?عيسى$/ (simple-clean metin)"
+    },
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^(و|ب|ل)?محمد$",
+        "expected": 4
+      },
+      "ok": true,
+      "got": 4,
+      "method": "Kelime eşleşmesi: /^(و|ب|ل)?محمد$/ (simple-clean metin)"
+    },
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^أحمد$",
+        "expected": 1
+      },
+      "ok": true,
+      "got": 1,
+      "method": "Kelime eşleşmesi: /^أحمد$/ (simple-clean metin)"
+    }
+  ]
+}

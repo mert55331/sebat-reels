@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "shortestSurah",
+        "expected": 108
+      },
+      "ok": true,
+      "got": [
+        {
+          "s": 108,
+          "w": 10
+        },
+        {
+          "s": 103,
+          "w": 14
+        },
+        {
+          "s": 112,
+          "w": 15
+        }
+      ],
+      "method": "Her surenin besmele hariç kelime toplamı"
+    },
+    {
+      "check": {
+        "type": "surahWords",
+        "surah": 108,
+        "expected": 10
+      },
+      "ok": true,
+      "got": 10,
+      "method": "Besmele hariç kelime sayısı"
+    }
+  ]
+}

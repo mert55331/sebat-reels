@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "basmalaCount",
+        "expected": 114
+      },
+      "ok": true,
+      "got": 114,
+      "method": "Sure başları + metin içindeki besmeleler"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+# Sebat — günlük Reels üretimi ve paylaşımı
+# Saatler UTC'dir. Türkiye = UTC+3.
+#   09:00 UTC (12:00 TR) → reklam üretilir, paylaşım saati 12:30 TR
+#   17:00 UTC (20:00 TR) → dini bilgi üretilir, paylaşım saati 20:30 TR
+# Saatleri değiştirmek için: config/settings.json (paylaşım saati) + aşağıdaki cron satırları (üretim saati).
+# Not: GitHub zamanlanmış işleri yoğun saatlerde birkaç dakika ile bir saat arası gecikmeli başlatabilir.
+name: Gunluk Reels
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Hangi video? (ad / fact / both)"
+        default: "both"
+        required: true
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Bağımlılıklar
+        run: |
+          npm ci
+          sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
+          npx remotion browser ensure
+
+      - name: Hangi video?
+        id: slot
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            S="${{ github.event.inputs.slot }}"
+          elif [ "${{ github.event.schedule }}" = "0 9 * * *" ]; then
+            S="ad"
+          else
+            S="fact"
+          fi
+          if [ "$S" = "both" ]; then echo "arg=" >> $GITHUB_OUTPUT; else echo "arg=--slot $S" >> $GITHUB_OUTPUT; fi
+
+      - name: Doğrulama (Kur'an sayımları)
+        run: npm run verify:quran
+
+      - name: Üret (senaryo → ses → render → kalite kontrolü)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RENDER_CONCURRENCY: "2"
+        run: npm run daily -- ${{ steps.slot.outputs.arg }}
+
+      - name: Videoları GitHub Release'e yükle (önizleme + paylaşım için)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=$(TZ=Europe/Istanbul date +%F)
+          ls output/$D/*.mp4 >/dev/null 2>&1 || exit 0
+          gh release view "reels-$D" >/dev/null 2>&1 || gh release create "reels-$D" --title "Reels $D" --notes "Günlük üretilen videolar. Onay: Actions → 'Onayla ve Paylas'." --prerelease
+          gh release upload "reels-$D" output/$D/*.mp4 output/$D/*-rapor.md --clobber
+
+      - name: Kontrol karelerini sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.run_id }}
+          path: output/
+          retention-days: 14
+
+      - name: Paylaş (açıksa ve onay gerekmiyorsa)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST }}
+          IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION }}
+        # Paylaşım saatine kadar bekler (en fazla 45 dk), sonra gönderir. Kapalıysa hiçbir şey yapmaz.
+        run: npm run publish:due -- --wait 45
+
+      - name: Kayıtları kaydet (content/db.json)
+        if: always()
+        run: |
+          git config user.name "sebat-reels-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/db.json content/facts.json data/verification || true
+          git commit -m "reels: $(TZ=Europe/Istanbul date +%F) kayıtları" || exit 0
+          git pull --rebase --autostash && git push
