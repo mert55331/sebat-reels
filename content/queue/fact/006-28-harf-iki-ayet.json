@@ -1,0 +1,94 @@
+{
+  "kind": "fact",
+  "topic": "28 harfin buluştuğu ayet secde edenleri anlatır",
+  "angle": "Kur'an'ın dilsel özellikleri",
+  "hook": "Arap alfabesinin bütün harfleri, sadece iki ayette bir araya gelir.",
+  "music": "fact-calm",
+  "factId": "28-harf-iki-ayet",
+  "scenes": [
+    {
+      "vo": "Arap alfabesinin bütün harfleri, sadece iki ayette bir araya gelir.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "28 HARFİN",
+          "HEPSİ",
+          "TEK AYETTE"
+        ],
+        "accent": [
+          "28"
+        ]
+      }
+    },
+    {
+      "vo": "Altı bin iki yüz otuz altı ayet içinde, sadece iki.",
+      "visual": {
+        "type": "stat",
+        "value": "2",
+        "label": "ayet, 6236 ayet içinde",
+        "sub": "Kodla tek tek tarandı"
+      }
+    },
+    {
+      "vo": "Biri Fetih suresinin son ayeti ve secde edenleri anlatır: yüzlerinde secde izi vardır.",
+      "visual": {
+        "type": "ayah",
+        "ref": "48:29",
+        "words": [
+          18,
+          24
+        ],
+        "arabic": "",
+        "meaning": "Yüzlerinde secde izinden nişanları vardır.",
+        "label": "Fetih 48/29 · anlam"
+      }
+    },
+    {
+      "vo": "Bütün harflerin buluştuğu ayet, secde eden insanları anlatıyor.",
+      "visual": {
+        "type": "text",
+        "headline": "Bütün harfler, secde edenler için",
+        "kicker": "Düşündürücü",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Peki senin bugün, alnın secdeye değdi mi?",
+      "visual": {
+        "type": "text",
+        "headline": "Bugün secdeye kapandın mı?",
+        "kicker": "Sana",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Arap alfabesinin 28 harfinin tamamı yalnızca iki ayette bir araya gelir: Âl-i İmrân 3/154 ve Fetih 48/29. 🔤\n\nFetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nPeki senin bugün alnın secdeye değdi mi?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29 — tanzil.net/#48:29",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#secde",
+    "#namaz"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29",
+      "url": "https://tanzil.net/#48:29",
+      "note": "6236 ayet kodla tarandı"
+    }
+  ]
+}

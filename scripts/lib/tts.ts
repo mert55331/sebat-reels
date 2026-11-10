@@ -41,6 +41,7 @@ export const speak = async (opts: {
   model: string;
   prev?: string;
   next?: string;
+  style?: { speed: number; style: number; stability: number };
 }): Promise<{ duration: number; words: Word[]; lead: number }> => {
   const r = await fetchRetry(`https://api.elevenlabs.io/v1/text-to-speech/${opts.voiceId}/with-timestamps?output_format=mp3_44100_128`, {
     method: "POST",
@@ -51,7 +52,7 @@ export const speak = async (opts: {
       language_code: "tr",
       previous_text: opts.prev,
       next_text: opts.next,
-      voice_settings: { stability: 0.6, similarity_boost: 0.8, style: 0.25, use_speaker_boost: true, speed: 1.1 },
+      voice_settings: { stability: opts.style?.stability ?? 0.6, similarity_boost: 0.8, style: opts.style?.style ?? 0.25, use_speaker_boost: true, speed: opts.style?.speed ?? 1.1 },
     }),
   });
   if (!r.ok) throw new Error(`ElevenLabs TTS ${r.status}: ${(await r.text()).slice(0, 300)}`);

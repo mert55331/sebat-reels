@@ -1,6 +1,6 @@
 {
   "kind": "fact",
-  "topic": "Kur'an'da adıyla anılan amca",
+  "topic": "Peygamberin amcası bile: mal da akrabalık da yetmedi",
   "angle": "İslam tarihi",
   "hook": "Peygamberimizin öz amcasının adı Kur'an'da geçer; ama övgüyle değil.",
   "music": "fact-calm",
@@ -20,34 +20,34 @@
       }
     },
     {
-      "vo": "Ebû Leheb; Peygamberimizin amcası ve en sert muhaliflerinden biri.",
+      "vo": "Ebû Leheb; Peygamberimizin amcası ve ona en sert karşı çıkanlardan biri.",
       "visual": {
         "type": "text",
         "headline": "Ebû Leheb",
-        "kicker": "Cevap",
+        "kicker": "Kim?",
         "sub": ""
       }
     },
     {
-      "vo": "Tebbet suresi şöyle başlar: Ebû Leheb'in iki eli kurusun.",
+      "vo": "Ayet şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.",
       "visual": {
         "type": "ayah",
-        "ref": "111:1",
+        "ref": "111:2",
         "words": [
           0,
-          5
+          6
         ],
         "arabic": "",
-        "meaning": "Ebû Leheb'in iki eli kurusun; kurudu da.",
-        "label": "Tebbet 111/1 · anlam"
+        "meaning": "Ne malı ona fayda verdi, ne de kazandıkları.",
+        "label": "Tebbet 111/2 · anlam"
       }
     },
     {
-      "vo": "Vahiy sırasına göre, bir müşrikin ilk kez adıyla anıldığı ayetler bunlardır.",
+      "vo": "Peygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.",
       "visual": {
         "type": "text",
-        "headline": "Adıyla anılan ilk müşrik",
-        "kicker": "Tarihî not",
+        "headline": "Asıl olan kalpteki iman",
+        "kicker": "Sana",
         "sub": ""
       }
     },
@@ -65,7 +65,7 @@
       }
     }
   ],
-  "caption": "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer. 📜\n\nTebbet suresi onun hakkındadır ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
+  "caption": "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜\n\nTebbet suresi onun hakkındadır: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nPeygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",
@@ -73,7 +73,6 @@
     "#islam",
     "#ayet",
     "#sebat",
-    "#islamtarihi",
     "#tebbetsuresi"
   ],
   "sources": [

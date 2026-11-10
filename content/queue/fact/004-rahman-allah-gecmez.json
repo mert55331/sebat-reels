@@ -1,0 +1,99 @@
+{
+  "kind": "fact",
+  "topic": "Rahmân suresi: 'Allah' kelimesi yok, nimetler var",
+  "angle": "Kur'an'daki az bilinen ayrıntılar",
+  "hook": "Bu surede Allah kelimesi bir kez bile geçmez.",
+  "music": "fact-calm",
+  "factId": "rahman-allah-gecmez",
+  "scenes": [
+    {
+      "vo": "Bu surede Allah kelimesi bir kez bile geçmez.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "BU SUREDE",
+          "'ALLAH' KELİMESİ",
+          "HİÇ GEÇMEZ"
+        ],
+        "accent": [
+          "HİÇ"
+        ]
+      }
+    },
+    {
+      "vo": "Rahmân suresi; adı, Allah'ın güzel isimlerinden biri.",
+      "visual": {
+        "type": "ayah",
+        "ref": "55:1",
+        "words": [
+          0,
+          1
+        ],
+        "arabic": "",
+        "meaning": "Er-Rahmân (Çok merhametli olan).",
+        "label": "Rahmân 55/1 · anlam"
+      }
+    },
+    {
+      "vo": "Yetmiş sekiz ayet; ama Allah kelimesi bir kez bile yok.",
+      "visual": {
+        "type": "stat",
+        "value": "0",
+        "label": "kez 'Allah' kelimesi",
+        "sub": "78 ayet kodla tek tek tarandı"
+      }
+    },
+    {
+      "vo": "Onun yerine otuz bir kez şu soru tekrar eder: Rabbinizin hangi nimetini yalanlayabilirsiniz?",
+      "visual": {
+        "type": "ayah",
+        "ref": "55:13",
+        "words": [
+          0,
+          4
+        ],
+        "arabic": "",
+        "meaning": "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?",
+        "label": "31 kez tekrar eder"
+      }
+    },
+    {
+      "vo": "Peki sen bugün, kaç nimeti fark ettin?",
+      "visual": {
+        "type": "text",
+        "headline": "Bugün kaç nimeti fark ettin?",
+        "kicker": "Sana",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Rahmân suresi (55)"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Rahmân suresinde \"Allah\" kelimesi bir kez bile geçmez. 🌸\n\nOnun yerine sure nimetleri tek tek sayar ve 31 kez aynı soruyu sorar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nPeki sen bugün kaç nimeti fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#rahmansuresi",
+    "#şükür"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Rahmân suresi (55)",
+      "url": "https://tanzil.net/#55:1",
+      "note": "Surenin tamamı kodla tarandı"
+    }
+  ]
+}

@@ -212,7 +212,7 @@
       "id": "meryem-34",
       "category": "Az bilinen kelime ve isim ayrıntıları",
       "title": "Kur'an'da adı geçen tek kadın",
-      "claim": "Hz. Meryem, Kur'an'da adıyla anılan tek kadındır; adı 34 kez geçer ve bir sure onun adını taşır.",
+      "claim": "Hz. Meryem, Kur'an'da adıyla anılan tek kadındır; adı 34 kez geçer ve bir sure onun adını taşır. Doğum sancısı sırasında \"Keşke bundan önce ölseydim de unutulup gitseydim\" demiştir (Meryem 19/23).",
       "status": "verified",
       "presentable": true,
       "checks": [
@@ -463,7 +463,7 @@
       "id": "zeyd-tek-sahabi",
       "category": "İslam tarihi",
       "title": "Kur'an'da adı geçen tek sahabi",
-      "claim": "Zeyd b. Hârise, Kur'an'da adı geçen tek sahabidir; adı Ahzâb suresinin 37. ayetinde geçer. Hz. Peygamber'in azatlı kölesi ve evlatlığıydı.",
+      "claim": "Zeyd b. Hârise, Kur'an'da adı geçen tek sahabidir; adı Ahzâb suresinin 37. ayetinde geçer. Hz. Peygamber'in azatlı kölesi ve evlatlığıydı. Ahzâb 33/37 ondan \"Allah'ın nimet verdiği, senin de iyilik ettiğin kişi\" diye söz eder. İlgili mesaj: \"Allah katında en üstününüz takvaca en ileri olanınızdır\" (Hucurât 49/13).",
       "status": "verified",
       "presentable": true,
       "checks": [
@@ -652,7 +652,7 @@
       "id": "28-harf-iki-ayet",
       "category": "Kur'an'ın dilsel özellikleri",
       "title": "28 harfin hepsini içeren iki ayet",
-      "claim": "Arap alfabesinin 28 harfinin tamamını içeren yalnızca iki ayet vardır: Âl-i İmrân 3/154 ve Fetih 48/29 (Fetih suresinin son ayeti).",
+      "claim": "Arap alfabesinin 28 harfinin tamamını içeren yalnızca iki ayet vardır: Âl-i İmrân 3/154 ve Fetih 48/29 (Fetih suresinin son ayeti). Fetih 48/29 secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"",
       "checks": [
         {
           "type": "allLetters",
@@ -705,7 +705,7 @@
       "id": "rahman-allah-gecmez",
       "category": "Kur'an'daki az bilinen ayrıntılar",
       "title": "Rahmân suresinde 'Allah' kelimesi geçmez",
-      "claim": "Adı Allah'ın isimlerinden biri olan Rahmân suresinde, 78 ayet boyunca 'Allah' kelimesi bir kez bile geçmez. 'Allah' kelimesinin hiç geçmediği 29 sure vardır.",
+      "claim": "Adı Allah'ın isimlerinden biri olan Rahmân suresinde, 78 ayet boyunca 'Allah' kelimesi bir kez bile geçmez. 'Allah' kelimesinin hiç geçmediği 29 sure vardır. Sure nimetleri sayar ve \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\" sorusunu 31 kez tekrar eder.",
       "checks": [
         {
           "type": "noMatchInSurah",
@@ -750,7 +750,7 @@
       "id": "mucadele-her-ayet",
       "category": "Kur'an'daki az bilinen ayrıntılar",
       "title": "Her ayetinde 'Allah' geçen tek sure",
-      "claim": "Mücâdele suresi, 22 ayetinin hepsinde 'Allah' kelimesi geçen tek suredir; surede bu kelime toplam 40 kez geçer.",
+      "claim": "Mücâdele suresi, 22 ayetinin hepsinde 'Allah' kelimesi geçen tek suredir; surede bu kelime toplam 40 kez geçer. Sure, eşi hakkında Peygamberimize başvurup Allah'a şikâyette bulunan bir kadının sözünü Allah'ın işittiğini bildirerek başlar (58/1).",
       "checks": [
         {
           "type": "everyAyah",
@@ -811,7 +811,7 @@
       "id": "ramazan-tek-ay",
       "category": "Kur'an'daki az bilinen ayrıntılar",
       "title": "Kur'an'da adı geçen tek ay",
-      "claim": "Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara suresinin 185. ayetinde geçer.",
+      "claim": "Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara suresinin 185. ayetinde geçer. Aynı ayette \"Allah sizin için kolaylık ister, zorluk istemez\" buyrulur.",
       "checks": [
         {
           "type": "countToken",
@@ -860,7 +860,7 @@
       "id": "ebu-leheb-amca",
       "category": "İslam tarihi",
       "title": "Kur'an'da adıyla anılan amca",
-      "claim": "Peygamberimizin öz amcası Ebû Leheb, Kur'an'da adıyla anılır (Tebbet 111/1). Tebbet suresi onun hakkındadır; vahiy sırasına göre bir müşrikin ilk kez ismen anıldığı yerdir.",
+      "claim": "Peygamberimizin öz amcası Ebû Leheb, Kur'an'da adıyla anılır (Tebbet 111/1). Tebbet suresi onun hakkındadır; vahiy sırasına göre bir müşrikin ilk kez ismen anıldığı yerdir. Tebbet 111/2: \"Ne malı ona fayda verdi, ne de kazandıkları.\"",
       "checks": [
         {
           "type": "phrase",
@@ -921,7 +921,7 @@
       "id": "mekke-bir-kez",
       "category": "İslam tarihi",
       "title": "Mekke'nin adı yalnızca bir kez geçer",
-      "claim": "'Mekke' adı Kur'an'da yalnızca bir kez (Fetih 48/24), 'Bekke' adıyla da bir kez (Âl-i İmrân 3/96) geçer.",
+      "claim": "'Mekke' adı Kur'an'da yalnızca bir kez (Fetih 48/24), 'Bekke' adıyla da bir kez (Âl-i İmrân 3/96) geçer. Âl-i İmrân 3/96: İnsanlar için kurulan ilk ev Bekke'dekidir. Müslümanlar namazda Kâbe'ye yönelir.",
       "checks": [
         {
           "type": "countToken",

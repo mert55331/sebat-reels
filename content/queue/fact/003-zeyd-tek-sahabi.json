@@ -1,0 +1,99 @@
+{
+  "kind": "fact",
+  "topic": "Adı Kur'an'da geçen tek sahabi bir zamanlar köleydi",
+  "angle": "İslam tarihi",
+  "hook": "Kur'an'da adı geçen tek sahabi, bir zamanlar köleydi.",
+  "music": "fact-calm",
+  "factId": "zeyd-tek-sahabi",
+  "scenes": [
+    {
+      "vo": "Kur'an'da adı geçen tek sahabi, bir zamanlar köleydi.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "ADI GEÇEN TEK SAHABİ",
+          "BİR ZAMANLAR KÖLEYDİ"
+        ],
+        "accent": [
+          "KÖLEYDİ"
+        ]
+      }
+    },
+    {
+      "vo": "Zeyd bin Hârise; Peygamberimiz onu azat etti ve evlat edindi.",
+      "visual": {
+        "type": "text",
+        "headline": "Zeyd bin Hârise",
+        "kicker": "Kim?",
+        "sub": "Azat edilip evlat edinilen genç"
+      }
+    },
+    {
+      "vo": "Ayette ondan, Allah'ın nimet verdiği ve senin iyilik ettiğin kişi diye söz edilir.",
+      "visual": {
+        "type": "ayah",
+        "ref": "33:37",
+        "words": [
+          0,
+          8
+        ],
+        "arabic": "",
+        "meaning": "Allah'ın nimet verdiği, senin de iyilik ettiğin kişiye…",
+        "label": "Ahzâb 33/37 · anlam"
+      }
+    },
+    {
+      "vo": "Binlerce sahabe içinde, adı Kur'an'a geçen tek kişi o oldu.",
+      "visual": {
+        "type": "stat",
+        "value": "1",
+        "label": "sahabi: Zeyd bin Hârise",
+        "sub": "Ahzâb 33/37"
+      }
+    },
+    {
+      "vo": "Allah katında üstünlük; soyda, makamda değil, takvadadır.",
+      "visual": {
+        "type": "text",
+        "headline": "Değer soyda değil, takvada",
+        "kicker": "Sana",
+        "sub": "Hucurât 49/13"
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Ahzâb 33/37",
+          "TDV İslâm Ansiklopedisi · Zeyd b. Hârise"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Kur'an'da adı geçen tek sahabi Zeyd bin Hârise, bir zamanlar köleydi. 📜\n\nPeygamberimiz onu azat etti ve evlat edindi; Ahzâb 33/37'de ondan \"Allah'ın nimet verdiği, senin de iyilik ettiğin kişi\" diye söz edilir.\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Ahzâb 33/37 — tanzil.net/#33:37\n• Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/zeyd-b-harise",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#sahabe",
+    "#islamtarihi"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Ahzâb 33/37",
+      "url": "https://tanzil.net/#33:37",
+      "note": "Adın geçtiği tek yer kodla doğrulandı"
+    },
+    {
+      "title": "Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/zeyd-b-harise",
+      "note": "\"Kur'ân-ı Kerîm'de adı geçen tek sahâbî\""
+    }
+  ]
+}

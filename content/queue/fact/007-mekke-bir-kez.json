@@ -1,26 +1,26 @@
 {
   "kind": "fact",
-  "topic": "Mekke'nin adı yalnızca bir kez geçer",
+  "topic": "Her gün yöneldiğin şehrin adı bir kez geçer",
   "angle": "İslam tarihi",
-  "hook": "Kur'an'da Mekke kelimesi kaç kez geçer dersin?",
+  "hook": "Her gün yöneldiğin şehrin adı, Kur'an'da sadece bir kez geçer.",
   "music": "fact-calm",
   "factId": "mekke-bir-kez",
   "scenes": [
     {
-      "vo": "Kur'an'da Mekke kelimesi kaç kez geçer dersin?",
+      "vo": "Her gün yöneldiğin şehrin adı, Kur'an'da sadece bir kez geçer.",
       "visual": {
         "type": "hook",
         "lines": [
-          "MEKKE",
-          "KAÇ KEZ GEÇER?"
+          "HER GÜN YÖNELDİĞİN",
+          "ŞEHİR"
         ],
         "accent": [
-          "KAÇ"
+          "ŞEHİR"
         ]
       }
     },
     {
-      "vo": "Sadece bir kez: Fetih suresinin yirmi dördüncü ayetinde.",
+      "vo": "Mekke adı yalnızca bir kez geçer; Fetih suresinde.",
       "visual": {
         "type": "stat",
         "value": "1",
@@ -29,17 +29,26 @@
       }
     },
     {
-      "vo": "Bir ayette ise Bekke adıyla anılır: İnsanlar için kurulan ilk ev, Bekke'dekidir.",
+      "vo": "Bir ayette ise Bekke diye anılır: İnsanlar için kurulan ilk ev oradadır.",
       "visual": {
         "type": "ayah",
         "ref": "3:96",
         "words": [
           0,
-          8
+          10
         ],
         "arabic": "",
-        "meaning": "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.",
+        "meaning": "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek ve âlemlere yol gösteren evdir.",
         "label": "Âl-i İmrân 3/96 · anlam"
+      }
+    },
+    {
+      "vo": "Ve sen her namazda, yüzünü oraya çeviriyorsun.",
+      "visual": {
+        "type": "text",
+        "headline": "Günde beş kez oraya dönüyorsun",
+        "kicker": "Sana",
+        "sub": ""
       }
     },
     {
@@ -55,7 +64,7 @@
       }
     }
   ],
-  "caption": "\"Mekke\" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24). 🕋\n\nÂl-i İmrân 3/96'da ise \"Bekke\" adıyla anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\"\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 — tanzil.net/#48:24\n• Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mekke",
+  "caption": "\"Mekke\" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24); bir ayette de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96) 🕋\n\nVe sen her namazda yüzünü oraya çeviriyorsun.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 — tanzil.net/#48:24\n• Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mekke",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

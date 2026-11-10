@@ -186,6 +186,8 @@ export const produce = async (opts: MakeOptions): Promise<DbRecord> => {
         model: s.voice.model,
         prev: script.scenes[i - 1]?.vo,
         next: script.scenes[i + 1]?.vo,
+        // Dini bilgi: daha sakin ve duygulu okuma; reklam: enerjik
+        style: script.kind === "fact" ? { speed: 0.97, style: 0.4, stability: 0.5 } : undefined,
       });
       audio.push({ file: relative(P.public, file).replace(/\\/g, "/"), duration: r.duration, words: r.words, lead: r.lead });
       log(`  seslendirme ${i + 1}/${script.scenes.length}: ${r.duration.toFixed(2)} sn`);

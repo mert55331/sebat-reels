@@ -1,13 +1,13 @@
 {
   "kind": "fact",
-  "topic": "Kur'an'da adı geçen tek ay",
+  "topic": "Adı geçen tek ay ve o ayetteki cümle",
   "angle": "Kur'an'daki az bilinen ayrıntılar",
-  "hook": "Kur'an'da on iki ayın sadece birinin adı geçer.",
+  "hook": "On iki aydan sadece birinin adı Kur'an'da geçer.",
   "music": "fact-calm",
   "factId": "ramazan-tek-ay",
   "scenes": [
     {
-      "vo": "Kur'an'da on iki ayın sadece birinin adı geçer.",
+      "vo": "On iki aydan sadece birinin adı Kur'an'da geçer.",
       "visual": {
         "type": "hook",
         "lines": [
@@ -20,25 +20,7 @@
       }
     },
     {
-      "vo": "O ay Ramazan.",
-      "visual": {
-        "type": "text",
-        "headline": "Ramazan",
-        "kicker": "Cevap",
-        "sub": ""
-      }
-    },
-    {
-      "vo": "Adı Kur'an'da yalnızca bir kez, Bakara suresinin yüz seksen beşinci ayetinde geçer.",
-      "visual": {
-        "type": "stat",
-        "value": "1",
-        "label": "kez: Bakara 2/185",
-        "sub": ""
-      }
-    },
-    {
-      "vo": "Ramazan ayı, Kur'an'ın indirildiği aydır.",
+      "vo": "O ay Ramazan; Kur'an'ın indirildiği ay olarak.",
       "visual": {
         "type": "ayah",
         "ref": "2:185",
@@ -49,6 +31,29 @@
         "arabic": "",
         "meaning": "Ramazan ayı, içinde Kur'an'ın indirildiği aydır.",
         "label": "Bakara 2/185 · anlam"
+      }
+    },
+    {
+      "vo": "Ve aynı ayette şu cümle var: Allah sizin için kolaylık ister, zorluk istemez.",
+      "visual": {
+        "type": "ayah",
+        "ref": "2:185",
+        "words": [
+          27,
+          35
+        ],
+        "arabic": "",
+        "meaning": "Allah sizin için kolaylık ister, zorluk istemez.",
+        "label": "Aynı ayetten"
+      }
+    },
+    {
+      "vo": "Zorlandığın her an, bu cümleyi hatırla.",
+      "visual": {
+        "type": "text",
+        "headline": "Zorlandığında bunu hatırla",
+        "kicker": "Sana",
+        "sub": ""
       }
     },
     {
@@ -64,7 +69,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adı geçen tek ay Ramazan'dır. 🌙\n\nAdı yalnızca bir kez, Bakara suresinin 185. ayetinde geçer: \"Ramazan ayı, içinde Kur'an'ın indirildiği aydır.\"\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
+  "caption": "Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara 2/185'te geçer. 🌙\n\nVe aynı ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bu cümleyi hatırla.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",
