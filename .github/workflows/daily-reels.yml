@@ -82,6 +82,15 @@ jobs:
           path: output/
           retention-days: 14
 
+      - name: Daha önce üretilmiş onaylı videoları indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for ID in $(node -e "const d=require('./content/db.json');console.log(d.records.filter(r=>['approved','publish_failed'].includes(r.status)).map(r=>r.id).join(' '))"); do
+            D="${ID:0:10}"; mkdir -p "output/$D"
+            [ -f "output/$D/$ID.mp4" ] || gh release download "reels-$D" -p "$ID.mp4" -D "output/$D" --clobber || true
+          done
+
       - name: Paylaş (açıksa ve onay gerekmiyorsa)
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
