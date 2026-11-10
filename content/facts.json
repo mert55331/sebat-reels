@@ -109,9 +109,9 @@
           "note": "Tanzil metni, kodla sayıldı"
         },
         {
-          "title": "\"Kevser Sûresi\", TDV İslâm Ansiklopedisi",
+          "title": "İlyas Üzüm, \"Kevser Sûresi\", TDV İslâm Ansiklopedisi",
           "url": "https://islamansiklopedisi.org.tr/kevser-suresi",
-          "note": "Surenin konusu ve nüzul bağlamı — kullanmadan önce okunmalı"
+          "note": "\"Üç âyetten ibaret olup Kur'an'ın en kısa sûresidir.\""
         }
       ],
       "notes": "Ayet sayısı bakımından Asr ve Nasr da 3 ayettir; 'en kısa' ifadesi kelime/harf sayısına göredir, videoda bu belirtilmeli.",
@@ -154,7 +154,9 @@
           }
         ]
       },
-      "sourcesReviewed": false
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "sourcesReviewNote": "TDV maddesi okundu; kelime sayısı kodla doğrulandı."
     },
     {
       "id": "besmele-114",
@@ -181,9 +183,9 @@
           "note": "Tanzil metni, kodla sayıldı"
         },
         {
-          "title": "\"Besmele\", TDV İslâm Ansiklopedisi",
+          "title": "Muhsin Demirci vd., \"Besmele\", TDV İslâm Ansiklopedisi",
           "url": "https://islamansiklopedisi.org.tr/besmele",
-          "note": "Tevbe'nin besmelesiz başlamasına dair görüşler — kullanmadan önce okunmalı"
+          "note": "Neml 30 besmelesi ayetin parçasıdır; Tevbe başında besmele olmamasına dair görüşler"
         }
       ],
       "lastVerified": "2026-11-10",
@@ -202,7 +204,9 @@
           }
         ]
       },
-      "sourcesReviewed": false
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "sourcesReviewNote": "TDV maddesi okundu; sayım kodla doğrulandı. 114 eşitliği \"dikkat çekici denk geliş\" olarak sunulur."
     },
     {
       "id": "meryem-34",
@@ -230,9 +234,9 @@
           "note": "Geçiş sayısı kodla sayıldı"
         },
         {
-          "title": "\"Meryem\", TDV İslâm Ansiklopedisi",
+          "title": "Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi",
           "url": "https://islamansiklopedisi.org.tr/meryem",
-          "note": "Adıyla anılan tek kadın olduğu bilgisi — kullanmadan önce okunmalı"
+          "note": "\"Kur'an'da ismiyle anılan yegâne kadındır\"; adı 34 yerde geçer, 23'ü \"Îsâ b. Meryem\" şeklinde"
         }
       ],
       "lastVerified": "2026-11-10",
@@ -252,7 +256,9 @@
           }
         ]
       },
-      "sourcesReviewed": false
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "sourcesReviewNote": "TDV maddesi okundu; 34 sayısı kodla doğrulandı."
     },
     {
       "id": "hurufu-mukattaa-29",
@@ -280,9 +286,9 @@
           "note": "Sure başları kodla sayıldı"
         },
         {
-          "title": "\"Hurûf-ı Mukattaa\", TDV İslâm Ansiklopedisi",
+          "title": "M. Zeki Duman, Mustafa Altundağ, \"Hurûf-ı Mukattaa\", TDV İslâm Ansiklopedisi",
           "url": "https://islamansiklopedisi.org.tr/huruf-i-mukattaa",
-          "note": "Farklı yorumlar — kullanmadan önce okunmalı"
+          "note": "29 surenin başında; anlamları hakkında çok farklı görüşler"
         }
       ],
       "lastVerified": "2026-11-10",
@@ -334,13 +340,15 @@
           }
         ]
       },
-      "sourcesReviewed": false
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "sourcesReviewNote": "TDV maddesi okundu; 29 sayısı kodla doğrulandı."
     },
     {
       "id": "isa-25-muhammed-4",
       "category": "Peygamberler tarihi",
-      "title": "Peygamber isimleri kaç kez geçer?",
-      "claim": "Kur'an'da Hz. Musa'nın adı 136, Hz. İsa'nın adı 25, Hz. Muhammed'in adı 4 kez (ayrıca 'Ahmed' olarak 1 kez) geçer.",
+      "title": "Kur'an'da adı en çok geçen peygamber",
+      "claim": "Kur'an'da adı en çok geçen peygamber Hz. Musa'dır (136 kez). Hz. İbrahim'in adı 69, Hz. İsa'nın adı 25, Hz. Muhammed'in adı 4 kez geçer; ayrıca Saf 61/6'da 'Ahmed' olarak 1 kez anılır.",
       "status": "verified",
       "presentable": true,
       "checks": [
@@ -363,6 +371,11 @@
           "type": "countToken",
           "pattern": "^أحمد$",
           "expected": 1
+        },
+        {
+          "type": "countToken",
+          "pattern": "^(و|ب|ل|يا)?إبراهيم$",
+          "expected": 69
         }
       ],
       "refs": [
@@ -377,6 +390,11 @@
           "title": "Kur'an-ı Kerim (Tanzil metni)",
           "url": "https://tanzil.net/#3:144",
           "note": "Geçişler kodla sayıldı"
+        },
+        {
+          "title": "Ömer Faruk Harman, \"Mûsâ\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/musa--peygamber",
+          "note": "\"34 sûresinde 136 yerde zikredilmektedir\"; adı en çok geçen peygamber"
         }
       ],
       "notes": "Bir ismin az geçmesi önemsiz olduğu anlamına gelmez; video bunu ima etmemeli.",
@@ -424,10 +442,207 @@
             "ok": true,
             "got": 1,
             "method": "Kelime eşleşmesi: /^أحمد$/ (simple-clean metin)"
+          },
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^(و|ب|ل|يا)?إبراهيم$",
+              "expected": 69
+            },
+            "ok": true,
+            "got": 69,
+            "method": "Kelime eşleşmesi: /^(و|ب|ل|يا)?إبراهيم$/ (simple-clean metin)"
           }
         ]
       },
-      "sourcesReviewed": false
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "sourcesReviewNote": "TDV Mûsâ maddesi okundu; tüm sayılar kodla doğrulandı."
+    },
+    {
+      "id": "zeyd-tek-sahabi",
+      "category": "İslam tarihi",
+      "title": "Kur'an'da adı geçen tek sahabi",
+      "claim": "Zeyd b. Hârise, Kur'an'da adı geçen tek sahabidir; adı Ahzâb suresinin 37. ayetinde geçer. Hz. Peygamber'in azatlı kölesi ve evlatlığıydı.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "countToken",
+          "pattern": "^زيد$",
+          "expected": 1
+        }
+      ],
+      "refs": [
+        "33:37"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Ahzâb 33/37",
+          "url": "https://tanzil.net/#33:37",
+          "note": "Adın geçtiği tek yer kodla doğrulandı"
+        },
+        {
+          "title": "Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/zeyd-b-harise",
+          "note": "\"Kur'ân-ı Kerîm'de adı geçen tek sahâbî\""
+        }
+      ],
+      "notes": "Evlatlık bağlamı hassastır; video yalnızca adın geçtiği bilgisini ve kısa kimliğini verir, tartışmalı yorumlara girmez.",
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "countToken",
+              "pattern": "^زيد$",
+              "expected": 1
+            },
+            "ok": true,
+            "got": 1,
+            "method": "Kelime eşleşmesi: /^زيد$/ (simple-clean metin)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rahman-31-tekrar",
+      "category": "Kur'an'ın dilsel özellikleri",
+      "title": "Rahmân suresinde 31 kez tekrar eden soru",
+      "claim": "Rahmân suresinde 'Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?' anlamındaki ayet 31 kez tekrar edilir. Sure 78 ayettir.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "refrainCount",
+          "surah": 55,
+          "text": "فبأي آلاء ربكما تكذبان",
+          "expected": 31
+        }
+      ],
+      "refs": [
+        "55:13"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Rahmân 55/13",
+          "url": "https://tanzil.net/#55:13",
+          "note": "Tekrar sayısı kodla doğrulandı"
+        },
+        {
+          "title": "M. Kâmil Yaşaroğlu, \"Rahmân Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/rahman-suresi",
+          "note": "\"sûrede otuz bir defa tekrar edilen\" hitap"
+        }
+      ],
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "refrainCount",
+              "surah": 55,
+              "text": "فبأي آلاء ربكما تكذبان",
+              "expected": 31
+            },
+            "ok": true,
+            "got": 31,
+            "method": "55. surede tekrar eden ayet sayısı"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alak-ilk-vahiy",
+      "category": "İslam tarihi",
+      "title": "İlk inen ayetler: Oku!",
+      "claim": "Daha çok tercih edilen görüşe göre Kur'an'ın ilk inen ayetleri Alak suresinin ilk beş ayetidir; vahiy 'Oku!' emriyle başlar. Bu konuda Müddessir ve Fâtiha'yı ilk kabul eden başka görüşler de vardır.",
+      "status": "verified",
+      "presentable": true,
+      "interpretiveNote": "'Kesin' denmez; 'tercih edilen görüşe göre' ifadesi kullanılır ve başka görüşler olduğu belirtilir.",
+      "checks": [],
+      "refs": [
+        "96:1",
+        "96:5"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Alak 96/1-5",
+          "url": "https://tanzil.net/#96:1",
+          "note": ""
+        },
+        {
+          "title": "Emin Işık, \"Alak Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/alak-suresi",
+          "note": "\"Daha çok tercih edilen görüşe göre, Alak sûresinin ilk beş âyeti Kur'an'ın ilk nâzil olan âyetleridir.\""
+        }
+      ],
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": []
+      }
+    },
+    {
+      "id": "bakara-en-uzun-sure",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "title": "Kur'an'ın en uzun suresi: Bakara",
+      "claim": "Bakara suresi 286 ayetle Kur'an'ın en uzun suresidir; adını içinde anlatılan inek (bakara) kıssasından alır.",
+      "status": "verified",
+      "presentable": true,
+      "checks": [
+        {
+          "type": "longestSurah",
+          "expected": 2
+        }
+      ],
+      "refs": [
+        "2:67"
+      ],
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Bakara 2/67-73",
+          "url": "https://tanzil.net/#2:67",
+          "note": "Ayet sayısı kodla doğrulandı"
+        },
+        {
+          "title": "Emin Işık, \"Bakara Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/bakara-suresi",
+          "note": "Kur'an'ın en uzun sûresi"
+        }
+      ],
+      "sourcesReviewed": true,
+      "sourcesReviewedAt": "2026-11-10",
+      "lastVerified": "2026-11-10",
+      "verification": {
+        "ok": true,
+        "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+        "results": [
+          {
+            "check": {
+              "type": "longestSurah",
+              "expected": 2
+            },
+            "ok": true,
+            "got": {
+              "s": 2,
+              "n": 286
+            },
+            "method": "Ayet sayısına göre en uzun sure"
+          }
+        ]
+      }
     },
     {
       "id": "gun-365-iddiasi",

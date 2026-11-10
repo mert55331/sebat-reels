@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "refrainCount",
+        "surah": 55,
+        "text": "فبأي آلاء ربكما تكذبان",
+        "expected": 31
+      },
+      "ok": true,
+      "got": 31,
+      "method": "55. surede tekrar eden ayet sayısı"
+    }
+  ]
+}

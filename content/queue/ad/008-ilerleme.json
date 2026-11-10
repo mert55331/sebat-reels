@@ -1,0 +1,81 @@
+{
+  "kind": "ad",
+  "topic": "Yolunun neresinde olduğunu görmek",
+  "angle": "ilerleme",
+  "hook": "Namaz yolculuğunda bugün nerede olduğunu ve nereye gittiğini görmek ister misin?",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Namaz yolculuğunda bugün nerede olduğunu ve nereye gittiğini görmek ister misin?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "NEREYE GİTTİĞİNİ",
+          "GÖRMEK İSTER MİSİN?"
+        ],
+        "accent": [
+          "GÖRMEK"
+        ]
+      }
+    },
+    {
+      "vo": "Sebat'ta altmış altı günlük bir yolun var.",
+      "visual": {
+        "type": "stat",
+        "value": "66",
+        "label": "günlük yolculuk",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Hangi haftada hangi vaktin ekleneceğini önceden, tek ekranda görürsün.",
+      "visual": {
+        "type": "phone",
+        "screen": "planFull",
+        "headline": "Hafta hafta yolun",
+        "cards": [
+          "yolun"
+        ],
+        "scroll": [
+          0.45,
+          0.6
+        ]
+      }
+    },
+    {
+      "vo": "Planın, senin cevaplarına göre adım adım hazırlanır.",
+      "visual": {
+        "type": "phone",
+        "screen": "checklist",
+        "headline": "Cevaplarına göre hazırlanır",
+        "cards": [],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Yolculuğunun ilk gününü bugün başlat.",
+      "visual": {
+        "type": "cta",
+        "headline": "İlk gününü bugün başlat",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Nereye gittiğini bilmek devam etmeyi kolaylaştırır. 🗺️\n\nSebat'ta 66 günlük yolunu hafta hafta görürsün.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

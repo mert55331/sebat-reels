@@ -1,0 +1,80 @@
+{
+  "kind": "ad",
+  "topic": "Her gün küçük ve net bir adım",
+  "angle": "gunluk-hedef",
+  "hook": "Büyük hedefler bazen insanı başlamadan yorar.",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Büyük hedefler bazen insanı başlamadan yorar.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "BÜYÜK HEDEFLER",
+          "YORAR"
+        ],
+        "accent": [
+          "YORAR"
+        ]
+      }
+    },
+    {
+      "vo": "Seni ileri taşıyan, her gün atılan küçük adımlardır.",
+      "visual": {
+        "type": "text",
+        "headline": "Küçük adımlar ilerletir",
+        "kicker": "",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Sebat sana her gün küçük ve net bir adım verir.",
+      "visual": {
+        "type": "phone",
+        "screen": "planTop",
+        "headline": "Her gün küçük, net bir adım",
+        "cards": [
+          "firstStep"
+        ],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Beş dakikalık dersler, hatırlatmalar ve anına bağlama ile.",
+      "visual": {
+        "type": "list",
+        "title": "Planındakiler",
+        "items": [
+          "5 dakikalık dersler",
+          "Hatırlatmalar",
+          "Anına bağlama"
+        ]
+      }
+    },
+    {
+      "vo": "Bugünkü küçük adımını Sebat'la at.",
+      "visual": {
+        "type": "cta",
+        "headline": "Bugünkü adımını at",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Büyük hedefler korkutabilir; küçük adımlar ise ilerletir. 👣\n\nSebat sana her gün küçük ve net bir adım verir.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

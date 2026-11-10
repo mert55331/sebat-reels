@@ -6,7 +6,7 @@ export type Settings = {
   slots: { id: string; kind: "ad" | "fact"; publishAt: string; label: string }[];
   publishing: { enabled: boolean; requireApproval: boolean; maxAttempts: number };
   voice: { voiceId: string; model: string };
-  writer: { model: string; effort: "low" | "medium" | "high" | "xhigh" | "max" };
+  writer: { mode?: "queue" | "claude"; model: string; effort: "low" | "medium" | "high" | "xhigh" | "max" };
   avoidRepeatDays: number;
   durations: Record<"ad" | "fact", { min: number; max: number }>;
 };

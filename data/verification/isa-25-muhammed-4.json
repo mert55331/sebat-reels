@@ -41,6 +41,16 @@
       "ok": true,
       "got": 1,
       "method": "Kelime eşleşmesi: /^أحمد$/ (simple-clean metin)"
+    },
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^(و|ب|ل|يا)?إبراهيم$",
+        "expected": 69
+      },
+      "ok": true,
+      "got": 69,
+      "method": "Kelime eşleşmesi: /^(و|ب|ل|يا)?إبراهيم$/ (simple-clean metin)"
     }
   ]
 }

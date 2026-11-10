@@ -1,0 +1,89 @@
+{
+  "kind": "fact",
+  "topic": "Rahmân suresinde 31 kez tekrar eden soru",
+  "angle": "Kur'an'ın dilsel özellikleri",
+  "hook": "Bir surede tam otuz bir kez tekrarlanan bir soru var.",
+  "music": "fact-calm",
+  "factId": "rahman-31-tekrar",
+  "scenes": [
+    {
+      "vo": "Bir surede tam otuz bir kez tekrarlanan bir soru var.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "31 KEZ",
+          "TEKRARLANAN SORU"
+        ],
+        "accent": [
+          "31"
+        ]
+      }
+    },
+    {
+      "vo": "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?",
+      "visual": {
+        "type": "ayah",
+        "ref": "55:13",
+        "words": [
+          0,
+          4
+        ],
+        "arabic": "",
+        "meaning": "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?",
+        "label": "Rahmân 55/13 · anlam"
+      }
+    },
+    {
+      "vo": "Rahmân suresinde bu ayet, yetmiş sekiz ayetin otuz birinde geçer.",
+      "visual": {
+        "type": "stat",
+        "value": "31",
+        "label": "kez Rahmân suresinde",
+        "sub": "Surenin tamamı 78 ayet"
+      }
+    },
+    {
+      "vo": "Sure nimetleri tek tek sayar ve araya bu soruyu yerleştirir.",
+      "visual": {
+        "type": "text",
+        "headline": "Nimetler sayılır, soru tekrarlanır",
+        "kicker": "Surenin akışı",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Rahmân 55/13",
+          "TDV İslâm Ansiklopedisi · Rahmân Sûresi"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "\"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\" 🌸\n\nBu ayet Rahmân suresinin 78 ayetinden 31'inde tekrar eder. Sure nimetleri sayar ve araya bu soruyu yerleştirir.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân 55/13 — tanzil.net/#55:13\n• M. Kâmil Yaşaroğlu, \"Rahmân Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/rahman-suresi",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#rahmansuresi"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Rahmân 55/13",
+      "url": "https://tanzil.net/#55:13",
+      "note": "Tekrar sayısı kodla doğrulandı"
+    },
+    {
+      "title": "M. Kâmil Yaşaroğlu, \"Rahmân Sûresi\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/rahman-suresi",
+      "note": "\"sûrede otuz bir defa tekrar edilen\" hitap"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "kind": "ad",
+  "topic": "Tek vakitle başlamak",
+  "angle": "tek-vakit",
+  "hook": "Beş vakit birden zor mu geliyor?",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Beş vakit birden zor mu geliyor?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "BEŞ VAKİT",
+          "ZOR MU GELİYOR?"
+        ],
+        "accent": [
+          "ZOR"
+        ]
+      }
+    },
+    {
+      "vo": "O zaman her şeyi bir kenara bırak ve tek vakitle başla.",
+      "visual": {
+        "type": "text",
+        "headline": "Tek vakitle başla",
+        "kicker": "",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Sebat önce bir vakti oturtur, sonra planına yenisini ekler.",
+      "visual": {
+        "type": "phone",
+        "screen": "planFull",
+        "headline": "Vakitler sırayla eklenir",
+        "cards": [
+          "yolun"
+        ],
+        "scroll": [
+          0.45,
+          0.55
+        ]
+      }
+    },
+    {
+      "vo": "Örneğin akşamla başla, diğer vakitler haftalar içinde sırayla gelsin.",
+      "visual": {
+        "type": "list",
+        "title": "Örnek plan",
+        "items": [
+          "Önce akşam",
+          "Sonra yatsı",
+          "Sonra öğle ve ikindi"
+        ]
+      }
+    },
+    {
+      "vo": "Küçük başla, Sebat'la kalıcı ol.",
+      "visual": {
+        "type": "cta",
+        "headline": "Küçük başla, kalıcı ol",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Beş vakti birden denemek çoğu zaman bırakmakla bitiyor. 🌙\n\nSebat önce tek bir vakti oturtur, sonra diğerlerini sırayla ekler.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

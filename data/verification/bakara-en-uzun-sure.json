@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "longestSurah",
+        "expected": 2
+      },
+      "ok": true,
+      "got": {
+        "s": 2,
+        "n": 286
+      },
+      "method": "Ayet sayısına göre en uzun sure"
+    }
+  ]
+}

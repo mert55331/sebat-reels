@@ -14,13 +14,13 @@ export type TimedScene = {
   words: (Word & { at: number })[]; // at: kelimenin global karesi
 };
 
-export const buildTiming = (ep: Pick<Episode, "scenes" | "audio" | "voRate">) => {
+export const buildTiming = (ep: Pick<Episode, "scenes" | "audio" | "voRate" | "endHold">) => {
   const rate = ep.voRate ?? 1;
   let acc = 0;
   const scenes: TimedScene[] = ep.scenes.map((_, i) => {
     const a = ep.audio[i] ?? { duration: 2, words: [], file: "" };
     const last = i === ep.scenes.length - 1;
-    const sec = Math.max(MIN_SCENE, LEAD + a.duration / rate + (last ? LAST_TAIL : TAIL));
+    const sec = Math.max(MIN_SCENE, LEAD + a.duration / rate + (last ? LAST_TAIL + (ep.endHold ?? 0) : TAIL));
     const dur = Math.ceil(sec * FPS);
     const voAt = acc + Math.round(LEAD * FPS);
     const words = a.words.map((w) => ({ ...w, start: w.start / rate, end: w.end / rate, at: voAt + Math.round((w.start / rate) * FPS) }));

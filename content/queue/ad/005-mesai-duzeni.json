@@ -1,0 +1,81 @@
+{
+  "kind": "ad",
+  "topic": "Yoğun iş temposunda öğle ve ikindi",
+  "angle": "mesai-duzeni",
+  "hook": "İş yoğunluğundan namaza bir türlü vakit kalmıyor mu?",
+  "music": "ad-main",
+  "scenes": [
+    {
+      "vo": "İş yoğunluğundan namaza bir türlü vakit kalmıyor mu?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "İŞTEN NAMAZA",
+          "VAKİT KALMIYOR MU?"
+        ],
+        "accent": [
+          "VAKİT"
+        ]
+      }
+    },
+    {
+      "vo": "Sebat günlük düzenini ve mesai saatlerini öğreniyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "routine",
+        "headline": "Günlük düzenini soruyor",
+        "cards": [],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Sonra iş düzenine göre öğle ve ikindi için bir plan çıkarıyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "planTop",
+        "headline": "İş düzenine göre öğle–ikindi",
+        "cards": [
+          "features"
+        ],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Hayatını plana değil, planı hayatına uydur.",
+      "visual": {
+        "type": "text",
+        "headline": "Planı hayatına uydur",
+        "kicker": "",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Planını ücretsiz oluşturmak için Sebat'ı dene.",
+      "visual": {
+        "type": "cta",
+        "headline": "Planını ücretsiz oluştur",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Mesai varken öğle ve ikindi mi kaçıyor? 💼\n\nSebat günlük düzenini öğrenir ve iş temposuna uygun bir öğle–ikindi planı önerir.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

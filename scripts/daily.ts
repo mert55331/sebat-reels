@@ -26,6 +26,14 @@ const main = async () => {
     if (r.status === "failed") failed++;
     console.log(`${r.status === "failed" ? "✗" : "✓"} ${id}: ${r.status}`);
   }
+  // Kuyruk durumu (GitHub Actions özetinde görünür)
+  const { queueLeft } = await import("./lib/pipeline");
+  const { loadDb } = await import("./lib/db");
+  for (const k of ["ad", "fact"] as const) {
+    const n = queueLeft(k, loadDb().records);
+    console.log(`Kuyrukta kalan ${k}: ${n}`);
+    if (n <= 3) console.log(`::warning::Senaryo kuyruğu azaldı (${k}: ${n} kaldı). Claude'a "yeni senaryolar yaz" deyin.`);
+  }
   // Başarısız video asla paylaşılmaz; hata koduyla çık ki GitHub bildirim göndersin
   if (failed) process.exit(1);
 };

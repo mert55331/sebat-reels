@@ -1,0 +1,93 @@
+{
+  "kind": "ad",
+  "topic": "Her pazartesi yeniden başlamak",
+  "angle": "pazartesi",
+  "hook": "Her pazartesi yeniden mi başlıyorsun?",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Her pazartesi yeniden mi başlıyorsun?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "HER PAZARTESİ",
+          "YENİDEN Mİ?"
+        ],
+        "accent": [
+          "YENİDEN"
+        ]
+      }
+    },
+    {
+      "vo": "Bu sefer yalnız değilsin; plan seninle.",
+      "visual": {
+        "type": "text",
+        "headline": "Bu sefer plan seninle",
+        "kicker": "",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Sebat birkaç kısa soruyla seni tanıyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "welcome",
+        "headline": "Birkaç kısa soru",
+        "cards": [],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Ve sana özel altmış altı günlük bir yol çiziyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "planTop",
+        "headline": "Sana özel 66 günlük yol",
+        "cards": [
+          "yolun"
+        ],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Önce öğren, sonra tek vakitle başla, adım adım ilerle.",
+      "visual": {
+        "type": "list",
+        "title": "Adım adım",
+        "items": [
+          "Önce öğren",
+          "Sonra tek vakit",
+          "Adım adım beş vakit"
+        ]
+      }
+    },
+    {
+      "vo": "Pazartesiyi bekleme, bugün başla.",
+      "visual": {
+        "type": "cta",
+        "headline": "Pazartesiyi bekleme",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Her pazartesi yeniden başlamak yorucu. 📅\n\nBu sefer plan seninle: Sebat sana özel 66 günlük bir yol çizer.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

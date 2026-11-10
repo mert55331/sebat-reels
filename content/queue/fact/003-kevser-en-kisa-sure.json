@@ -1,0 +1,98 @@
+{
+  "kind": "fact",
+  "topic": "Kur'an'ın en kısa suresi: Kevser",
+  "angle": "Kur'an'daki az bilinen ayrıntılar",
+  "hook": "Kur'an'ın en kısa suresi hangisi?",
+  "music": "fact-calm",
+  "factId": "kevser-en-kisa-sure",
+  "scenes": [
+    {
+      "vo": "Kur'an'ın en kısa suresi hangisi?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "EN KISA",
+          "SURE"
+        ],
+        "accent": [
+          "KISA"
+        ]
+      }
+    },
+    {
+      "vo": "Kevser suresi; Kur'an'ın yüz sekizinci suresi.",
+      "visual": {
+        "type": "text",
+        "headline": "Kevser suresi",
+        "kicker": "Cevap",
+        "sub": "Kur'an'ın 108. suresi"
+      }
+    },
+    {
+      "vo": "Sadece üç ayet ve besmele hariç on kelimeden oluşur.",
+      "visual": {
+        "type": "stat",
+        "value": "3",
+        "label": "ayet",
+        "sub": "Besmele hariç yalnızca 10 kelime"
+      }
+    },
+    {
+      "vo": "İlk ayeti: Şüphesiz biz sana Kevser'i verdik.",
+      "visual": {
+        "type": "ayah",
+        "ref": "108:1",
+        "words": [
+          0,
+          3
+        ],
+        "arabic": "",
+        "meaning": "Şüphesiz biz sana Kevser'i verdik.",
+        "label": "Kevser 108/1 · anlam"
+      }
+    },
+    {
+      "vo": "Asr ve Nasr da üç ayettir; ama kelime sayısıyla en kısası Kevser'dir.",
+      "visual": {
+        "type": "text",
+        "headline": "Asr ve Nasr da üç ayettir",
+        "kicker": "Not",
+        "sub": "En kısa: kelime sayısına göre"
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Kevser 108/1-3",
+          "TDV İslâm Ansiklopedisi · Kevser Sûresi"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Kur'an'ın en kısa suresi Kevser'dir. 🌿\n\nSadece 3 ayet ve besmele hariç 10 kelimeden oluşur. Asr ve Nasr sureleri de 3 ayettir; ancak kelime sayısı bakımından en kısası Kevser'dir.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Kevser 108/1-3 — tanzil.net/#108:1\n• İlyas Üzüm, \"Kevser Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/kevser-suresi",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#kevsersuresi"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Kevser 108/1-3",
+      "url": "https://tanzil.net/#108:1",
+      "note": "Tanzil metni, kodla sayıldı"
+    },
+    {
+      "title": "İlyas Üzüm, \"Kevser Sûresi\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/kevser-suresi",
+      "note": "\"Üç âyetten ibaret olup Kur'an'ın en kısa sûresidir.\""
+    }
+  ]
+}

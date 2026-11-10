@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
+  "results": [
+    {
+      "check": {
+        "type": "countToken",
+        "pattern": "^زيد$",
+        "expected": 1
+      },
+      "ok": true,
+      "got": 1,
+      "method": "Kelime eşleşmesi: /^زيد$/ (simple-clean metin)"
+    }
+  ]
+}

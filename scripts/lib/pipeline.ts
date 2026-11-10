@@ -1,5 +1,5 @@
 // Bir videonun uçtan uca üretimi: senaryo → kontroller → seslendirme → render → kalite kontrolü → kayıt
-import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { Episode, Script } from "../../src/episode";
 import { buildTiming, FPS } from "../../src/timing";
@@ -57,9 +57,27 @@ export const ensureMusic = async () => {
   );
 };
 
+// content/queue/<tür>/*.json — dosya adı sırasıyla, daha önce kullanılmamış ilk senaryo
+export const nextFromQueue = (kind: "ad" | "fact", hist: DbRecord[]) => {
+  const dir = join(P.content, "queue", kind);
+  if (!existsSync(dir)) return null;
+  // Önceki günlerde denenmiş (başarısız olsa bile) senaryo tekrar kullanılmaz; kuyruk tıkanmaz
+  const used = new Set(hist.map((r) => r.queueFile));
+  const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
+  const f = files.find((x) => !used.has(`content/queue/${kind}/${x}`));
+  return f ? join(dir, f) : null;
+};
+export const queueLeft = (kind: "ad" | "fact", hist: DbRecord[]) => {
+  const dir = join(P.content, "queue", kind);
+  if (!existsSync(dir)) return 0;
+  const used = new Set(hist.map((r) => r.queueFile));
+  return readdirSync(dir).filter((f) => f.endsWith(".json") && !used.has(`content/queue/${kind}/${f}`)).length;
+};
+
 export type MakeOptions = { kind: "ad" | "fact"; date: string; slot?: string; scriptFile?: string; skipReview?: boolean };
 
-export const produce = async (o: MakeOptions): Promise<DbRecord> => {
+export const produce = async (opts: MakeOptions): Promise<DbRecord> => {
+  let o = opts;
   const s = loadSettings();
   const slot = o.slot ?? o.kind;
   const id = `${o.date}-${slot}`;
@@ -91,6 +109,15 @@ export const produce = async (o: MakeOptions): Promise<DbRecord> => {
     let script: Script | null = null;
     let reference = "";
     let checks: CheckResult[] = [];
+    // Ücretsiz mod: Claude API anahtarı yoksa önceden yazılmış senaryo kuyruğundan sıradakini al
+    const useQueue = !o.scriptFile && (s.writer.mode === "queue" || !process.env.ANTHROPIC_API_KEY);
+    if (useQueue) {
+      const q = nextFromQueue(o.kind, hist);
+      if (!q) throw new Error(`Senaryo kuyruğu boş (content/queue/${o.kind}). Yeni senaryolar eklenmeden video üretilmez.`);
+      o = { ...o, scriptFile: q };
+      rec.queueFile = relative(P.root, q).replace(/\\/g, "/");
+      log(`Kuyruktan senaryo: ${rec.queueFile}`);
+    }
     for (let attempt = 1; attempt <= 3 && !script; attempt++) {
       let sc: Script;
       if (o.scriptFile) {
@@ -171,6 +198,12 @@ export const produce = async (o: MakeOptions): Promise<DbRecord> => {
       const rate = speech / Math.max(1, maxSec - pad);
       ep.voRate = Math.round(Math.min(1.12, rate) * 1000) / 1000;
       log(`Süre ${total0.toFixed(1)} sn > ${maxSec} sn → seslendirme hızı x${ep.voRate}`);
+    }
+    // Kısa kaldıysa son sahneyi (CTA/kaynaklar) en fazla 3 sn uzat
+    const minSec = s.durations[script.kind].min + 0.3;
+    if (total0 < minSec) {
+      ep.endHold = Math.round(Math.min(3, minSec - total0) * 100) / 100;
+      log(`Süre ${total0.toFixed(1)} sn < ${minSec} sn → son sahne +${ep.endHold} sn`);
     }
     writeFileSync(join(outDir, `${id}.episode.json`), JSON.stringify(ep, null, 1));
     writeFileSync(join(P.root, "src", "preview-episode.json"), JSON.stringify(ep, null, 1)); // Studio önizlemesi

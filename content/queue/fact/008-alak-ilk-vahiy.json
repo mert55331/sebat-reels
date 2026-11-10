@@ -1,0 +1,90 @@
+{
+  "kind": "fact",
+  "topic": "İlk inen ayetler: Oku!",
+  "angle": "İslam tarihi",
+  "hook": "Tercih edilen görüşe göre vahiy tek bir emirle başladı: Oku!",
+  "music": "fact-calm",
+  "factId": "alak-ilk-vahiy",
+  "scenes": [
+    {
+      "vo": "Tercih edilen görüşe göre vahiy tek bir emirle başladı: Oku!",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "İLK EMİR:",
+          "OKU!"
+        ],
+        "accent": [
+          "OKU!"
+        ]
+      }
+    },
+    {
+      "vo": "Yaratan Rabbinin adıyla oku!",
+      "visual": {
+        "type": "ayah",
+        "ref": "96:1",
+        "words": [
+          0,
+          5
+        ],
+        "arabic": "",
+        "meaning": "Yaratan Rabbinin adıyla oku!",
+        "label": "Alak 96/1 · anlam"
+      }
+    },
+    {
+      "vo": "Alak suresinin ilk beş ayeti, ilk inen ayetler kabul edilir.",
+      "visual": {
+        "type": "stat",
+        "value": "5",
+        "label": "ayet: Alak 1-5",
+        "sub": "Daha çok tercih edilen görüş"
+      }
+    },
+    {
+      "vo": "Müddessir ya da Fâtiha'nın ilk indiğini söyleyen alimler de vardır.",
+      "visual": {
+        "type": "text",
+        "headline": "Başka görüşler de var",
+        "kicker": "Farklı görüşler",
+        "sub": "Müddessir ve Fâtiha'yı ilk sayanlar"
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Alak 96/1-5",
+          "TDV İslâm Ansiklopedisi · Alak Sûresi"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Daha çok tercih edilen görüşe göre Kur'an'ın ilk inen ayetleri Alak suresinin ilk beş ayetidir ve vahiy \"Oku!\" emriyle başlar. 📖\n\nMüddessir veya Fâtiha'nın ilk indiğini söyleyen görüşler de vardır.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Alak 96/1-5 — tanzil.net/#96:1\n• Emin Işık, \"Alak Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/alak-suresi",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#alaksuresi",
+    "#ilkvahiy"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Alak 96/1-5",
+      "url": "https://tanzil.net/#96:1",
+      "note": ""
+    },
+    {
+      "title": "Emin Işık, \"Alak Sûresi\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/alak-suresi",
+      "note": "\"Daha çok tercih edilen görüşe göre, Alak sûresinin ilk beş âyeti Kur'an'ın ilk nâzil olan âyetleridir.\""
+    }
+  ]
+}

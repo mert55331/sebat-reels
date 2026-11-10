@@ -1,0 +1,83 @@
+{
+  "kind": "ad",
+  "topic": "Nereden başlayacağını bilmek",
+  "angle": "yol-haritasi",
+  "hook": "Namaza nereden başlayacağını bilmiyor musun?",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Namaza nereden başlayacağını bilmiyor musun?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "NEREDEN",
+          "BAŞLAYACAĞINI",
+          "BİLMİYOR MUSUN?"
+        ],
+        "accent": [
+          "BAŞLAYACAĞINI"
+        ]
+      }
+    },
+    {
+      "vo": "Sebat'ta planın için birkaç kısa soruyu cevaplaman yeterli.",
+      "visual": {
+        "type": "phone",
+        "screen": "landing",
+        "headline": "Birkaç kısa soru yeterli",
+        "cards": [],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Sonra ilk adımın ve altmış altı günlük yol haritan hazır.",
+      "visual": {
+        "type": "phone",
+        "screen": "planFull",
+        "headline": "Yol haritan hazır",
+        "cards": [
+          "firstStep",
+          "yolun"
+        ],
+        "scroll": [
+          0,
+          0.08
+        ]
+      }
+    },
+    {
+      "vo": "Böylece her sabah, o gün ne yapacağını net olarak bilirsin.",
+      "visual": {
+        "type": "text",
+        "headline": "Her gün ne yapacağını bil",
+        "kicker": "",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Yol haritanı Sebat'la ücretsiz çıkar.",
+      "visual": {
+        "type": "cta",
+        "headline": "Yol haritanı çıkar",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Nereden başlayacağını bilmemek en büyük engel olabilir. 🧭\n\nSebat birkaç kısa soruyla ilk adımını ve 66 günlük yol haritanı çıkarır.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

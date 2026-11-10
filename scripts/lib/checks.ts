@@ -83,9 +83,9 @@ export const contentChecks = (sc: Script, history: DbRecord[], settings: Setting
   out.push(res("overflow", "Ekran yazıları sınırlar içinde (taşma yok)", over.length === 0, over.length ? over.join(" | ") : "Tüm yazılar sınırlar içinde"));
 
   const words = sc.scenes.reduce((a, s) => a + s.vo.split(/\s+/).length, 0);
-  const est = words / 2.1 + sc.scenes.length * 0.22 + 1.0;
+  const est = words * 0.5 + sc.scenes.length * 0.22 + 1.0; // 10.11.2026 renderlarına göre kalibre
   const d = settings.durations[sc.kind];
-  out.push(res("est-duration", "Tahmini süre uygun", est >= d.min - 3 && est <= d.max + 3, `${words} kelime ≈ ${est.toFixed(1)} sn (hedef ${d.min}-${d.max})`, "warn"));
+  out.push(res("est-duration", "Tahmini süre uygun", est >= d.min - 2.5 && est <= d.max + 1.5, `${words} kelime ≈ ${est.toFixed(1)} sn (hedef ${d.min}-${d.max})`, "warn"));
 
   if (sc.kind === "ad") {
     const last = sc.scenes[sc.scenes.length - 1].visual;

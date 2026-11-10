@@ -1,0 +1,82 @@
+{
+  "kind": "ad",
+  "topic": "Kişiye özel öneriler",
+  "angle": "kisisel-oneriler",
+  "hook": "Herkesin namaz planı aynı olamaz.",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Herkesin namaz planı aynı olamaz.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "HERKESİN PLANI",
+          "AYNI OLAMAZ"
+        ],
+        "accent": [
+          "AYNI"
+        ]
+      }
+    },
+    {
+      "vo": "Sebat önce namazı ne kadar bildiğini soruyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "know",
+        "headline": "Ne kadar bildiğini soruyor",
+        "cards": [],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Neden başlamak istediğini ve gününün nasıl geçtiğini öğreniyor.",
+      "visual": {
+        "type": "phone",
+        "screen": "why",
+        "headline": "Neden başlamak istiyorsun?",
+        "cards": [],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Sonra hatırlatma, ilk on dakika kuralı gibi sana özel öneriler sunuyor.",
+      "visual": {
+        "type": "list",
+        "title": "Sana özel öneriler",
+        "items": [
+          "Hatırlatma + anına bağlama",
+          "İlk 10 dakika kuralı",
+          "Mesai düzenine göre"
+        ]
+      }
+    },
+    {
+      "vo": "Sana özel planını Sebat'ta oluştur.",
+      "visual": {
+        "type": "cta",
+        "headline": "Sana özel planını oluştur",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Herkesin günü, bilgisi ve zorlandığı şey farklı. ✨\n\nSebat birkaç kısa soruyla seni tanır ve sana özel öneriler içeren bir plan hazırlar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

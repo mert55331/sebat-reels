@@ -1,0 +1,88 @@
+{
+  "kind": "fact",
+  "topic": "Kur'an'da adı geçen tek sahabi",
+  "angle": "İslam tarihi",
+  "hook": "Kur'an'da adı geçen tek sahabi kim?",
+  "music": "fact-calm",
+  "factId": "zeyd-tek-sahabi",
+  "scenes": [
+    {
+      "vo": "Kur'an'da adı geçen tek sahabi kim?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "ADI GEÇEN",
+          "TEK SAHABİ"
+        ],
+        "accent": [
+          "SAHABİ"
+        ]
+      }
+    },
+    {
+      "vo": "Zeyd bin Hârise; Peygamberimizin azatlı kölesi ve evlatlığı.",
+      "visual": {
+        "type": "text",
+        "headline": "Zeyd bin Hârise",
+        "kicker": "Cevap",
+        "sub": "Hz. Peygamber'in azatlı kölesi ve evlatlığı"
+      }
+    },
+    {
+      "vo": "Adı Kur'an'da yalnızca bir kez, Ahzâb suresinin otuz yedinci ayetinde geçer.",
+      "visual": {
+        "type": "stat",
+        "value": "1",
+        "label": "kez: Ahzâb 33/37",
+        "sub": "Kur'an'da adı geçen tek sahabi"
+      }
+    },
+    {
+      "vo": "Peygamberimizin yanında büyüdü ve adı, sahabeler arasında yalnızca onunki olarak Kur'an'da anıldı.",
+      "visual": {
+        "type": "list",
+        "title": "Zeyd bin Hârise",
+        "items": [
+          "Azatlı kölesi ve evlatlığı",
+          "Peygamberimizin yanında büyüdü",
+          "Adı Ahzâb 33/37'de geçer"
+        ]
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim, Ahzâb 33/37",
+          "TDV İslâm Ansiklopedisi · Zeyd b. Hârise"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Kur'an'da adı geçen tek sahabi Zeyd bin Hârise'dir. 📜\n\nHz. Peygamber'in azatlı kölesi ve evlatlığı olan Zeyd'in adı, Ahzâb suresinin 37. ayetinde geçer.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Ahzâb 33/37 — tanzil.net/#33:37\n• Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/zeyd-b-harise",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#sahabe",
+    "#islamtarihi"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim, Ahzâb 33/37",
+      "url": "https://tanzil.net/#33:37",
+      "note": "Adın geçtiği tek yer kodla doğrulandı"
+    },
+    {
+      "title": "Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/zeyd-b-harise",
+      "note": "\"Kur'ân-ı Kerîm'de adı geçen tek sahâbî\""
+    }
+  ]
+}

@@ -24,6 +24,7 @@ export type DbRecord = {
   script: unknown; // tam senaryo (sahneler + seslendirme)
   sources: { title: string; url: string; note: string }[];
   factId?: string;
+  queueFile?: string; // ücretsiz modda kullanılan kuyruk senaryosu
   videoFile?: string; // yerel yol veya GitHub Release varlık adı
   videoUrl?: string; // (varsa) herkese açık URL
   caption: string;

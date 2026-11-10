@@ -25,6 +25,8 @@
     "note": "ZsYcqahfiS2dy4J6XYC5 = 'Ahmet — dengeli, güven veren' (önceki reklam çalışmasında seçilen ses)"
   },
   "writer": {
+    "mode": "queue",
+    "note": "queue = ücretsiz: content/queue/ içindeki hazır senaryolar kullanılır. claude = Claude API ile her gün yeni senaryo (ANTHROPIC_API_KEY gerekir).",
     "model": "claude-opus-5-5",
     "effort": "high"
   },

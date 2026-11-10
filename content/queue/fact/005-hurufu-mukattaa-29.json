@@ -1,0 +1,101 @@
+{
+  "kind": "fact",
+  "topic": "Hurûf-ı mukattaa: 29 sure",
+  "angle": "Kur'an'ın dilsel özellikleri",
+  "hook": "Elif, Lâm, Mîm... Bu harfleri hiç merak ettin mi?",
+  "music": "fact-calm",
+  "factId": "hurufu-mukattaa-29",
+  "scenes": [
+    {
+      "vo": "Elif, Lâm, Mîm... Bu harfleri hiç merak ettin mi?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "ELİF LÂM MÎM",
+          "NE DEMEK?"
+        ],
+        "accent": [
+          "NE"
+        ]
+      }
+    },
+    {
+      "vo": "Kur'an'da yirmi dokuz sure böyle kesik harflerle başlar.",
+      "visual": {
+        "type": "stat",
+        "value": "29",
+        "label": "sure bu harflerle başlar",
+        "sub": "Hurûf-ı mukattaa: kesik harfler"
+      }
+    },
+    {
+      "vo": "Bakara suresinin ilk ayeti de böyledir.",
+      "visual": {
+        "type": "ayah",
+        "ref": "2:1",
+        "words": [
+          0,
+          1
+        ],
+        "arabic": "",
+        "meaning": "Elif, Lâm, Mîm.",
+        "label": "Bakara 2/1 · okunuşu"
+      }
+    },
+    {
+      "vo": "Meryem suresi Kâf Hâ Yâ Ayn Sâd ile, Kaf suresi tek bir harfle başlar.",
+      "visual": {
+        "type": "list",
+        "title": "Bazı örnekler",
+        "items": [
+          "Elif Lâm Mîm · Bakara",
+          "Kâf Hâ Yâ Ayn Sâd · Meryem",
+          "Kâf · Kaf suresi"
+        ]
+      }
+    },
+    {
+      "vo": "Anlamları hakkında alimler çok farklı görüşler bildirmiştir.",
+      "visual": {
+        "type": "text",
+        "headline": "Alimler farklı görüşler bildirmiştir",
+        "kicker": "Anlamı",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Kaynaklar açıklamada. Kaydetmeyi unutma.",
+      "visual": {
+        "type": "sources",
+        "title": "Kaynaklar",
+        "items": [
+          "Kur'an-ı Kerim (Tanzil metni)",
+          "TDV İslâm Ansiklopedisi · Hurûf-ı Mukattaa"
+        ],
+        "badge": "Doğrulanmış bilgi"
+      }
+    }
+  ],
+  "caption": "Elif Lâm Mîm, Kâf Hâ Yâ Ayn Sâd, Kâf... 🔤\n\nKur'an'da 29 sure \"hurûf-ı mukattaa\" denilen kesik harflerle başlar. Anlamları hakkında alimler farklı görüşler bildirmiştir.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#2:1\n• M. Zeki Duman, Mustafa Altundağ, \"Hurûf-ı Mukattaa\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/huruf-i-mukattaa",
+  "hashtags": [
+    "#kuran",
+    "#kuranıkerim",
+    "#dinibilgi",
+    "#islam",
+    "#ayet",
+    "#sebat",
+    "#hurufumukattaa"
+  ],
+  "sources": [
+    {
+      "title": "Kur'an-ı Kerim (Tanzil metni)",
+      "url": "https://tanzil.net/#2:1",
+      "note": "Sure başları kodla sayıldı"
+    },
+    {
+      "title": "M. Zeki Duman, Mustafa Altundağ, \"Hurûf-ı Mukattaa\", TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/huruf-i-mukattaa",
+      "note": "29 surenin başında; anlamları hakkında çok farklı görüşler"
+    }
+  ]
+}

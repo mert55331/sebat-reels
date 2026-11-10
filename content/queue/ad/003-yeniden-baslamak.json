@@ -1,0 +1,81 @@
+{
+  "kind": "ad",
+  "topic": "Ara verdikten sonra yeniden başlamak",
+  "angle": "yeniden-baslamak",
+  "hook": "Ara verdin diye her şey bitmedi.",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Ara verdin diye her şey bitmedi.",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "ARA VERDİN DİYE",
+          "HER ŞEY BİTMEDİ"
+        ],
+        "accent": [
+          "BİTMEDİ"
+        ]
+      }
+    },
+    {
+      "vo": "Zincir kopabilir; önemli olan yeniden başlayabilmek.",
+      "visual": {
+        "type": "streak",
+        "days": 10,
+        "breakAt": 5,
+        "label": "Kopan zincir yeniden kurulur."
+      }
+    },
+    {
+      "vo": "Sebat seni en çok neyin zorladığını sorar ve planı ona göre kurar.",
+      "visual": {
+        "type": "phone",
+        "screen": "struggle",
+        "headline": "Zorlandığın yeri soruyor",
+        "cards": [],
+        "scroll": [
+          0,
+          0.15
+        ]
+      }
+    },
+    {
+      "vo": "Sonra altmış altı günlük yolunu adım adım önüne koyar.",
+      "visual": {
+        "type": "phone",
+        "screen": "planFull",
+        "headline": "66 günlük yolun adım adım",
+        "cards": [
+          "yolun"
+        ],
+        "scroll": [
+          0.45,
+          0.6
+        ]
+      }
+    },
+    {
+      "vo": "Yeniden başlamak için bugün iyi bir gün.",
+      "visual": {
+        "type": "cta",
+        "headline": "Bugün yeniden başla",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Ara vermek bir son değil. 🤍\n\nSebat seni zorlayan şeyleri sorar ve 66 günlük yolunu adım adım yeniden kurar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}

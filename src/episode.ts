@@ -108,4 +108,4 @@ export type Script = z.infer<typeof Script>;
 export type Word = { text: string; start: number; end: number };
 export type SceneAudio = { file: string; duration: number; words: Word[]; lead?: number };
 // voRate: süre sınırını aşınca seslendirme bu oranda hızlandırılır (perde korunur), en fazla 1.12
-export type Episode = Script & { id: string; date: string; audio: SceneAudio[]; voRate?: number };
+export type Episode = Script & { id: string; date: string; audio: SceneAudio[]; voRate?: number; endHold?: number };

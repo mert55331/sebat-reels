@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { allAyahs, ayahText, letters, surahs, words } from "./lib/quran";
 import { P } from "./lib/paths";
 
-type Check = { type: string; expected?: unknown; pattern?: string; page?: number; surah?: number };
+type Check = { type: string; expected?: unknown; pattern?: string; page?: number; surah?: number; text?: string };
 type Fact = { id: string; status: string; presentable: boolean; checks: Check[]; lastVerified?: string; verification?: unknown };
 
 const ED = "quran-simple-clean" as const;
@@ -52,6 +52,15 @@ const run = (c: Check): { ok: boolean; got: unknown; method: string } => {
       const list: number[] = [];
       for (let s = 1; s <= 114; s++) if (M.has(ayahText(`${s}:1`, ED).text.split(/\s+/)[0])) list.push(s);
       return { ok: list.length === c.expected, got: { count: list.length, surahs: list }, method: "İlk ayetin ilk kelimesi kesik harf mi" };
+    }
+    case "refrainCount": {
+      const su = surahs(ED)[(c.surah ?? 1) - 1];
+      const n = su.ayahs.filter((_, i) => ayahText(`${su.number}:${i + 1}`, ED).text.trim() === (c as { text?: string }).text).length;
+      return { ok: n === c.expected, got: n, method: `${c.surah}. surede tekrar eden ayet sayısı` };
+    }
+    case "longestSurah": {
+      const top = surahs(ED).map((s) => ({ s: s.number, n: s.ayahs.length })).sort((a, b) => b.n - a.n)[0];
+      return { ok: top.s === c.expected, got: top, method: "Ayet sayısına göre en uzun sure" };
     }
     case "countToken":
     case "report": {

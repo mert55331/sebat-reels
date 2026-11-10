@@ -1,0 +1,80 @@
+{
+  "kind": "ad",
+  "topic": "Namazı sıfırdan öğrenmek",
+  "angle": "namaz-ogrenmek",
+  "hook": "Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?",
+  "music": "ad-reels",
+  "scenes": [
+    {
+      "vo": "Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?",
+      "visual": {
+        "type": "hook",
+        "lines": [
+          "NAMAZ KILMAYI",
+          "BİLMİYOR MUSUN?"
+        ],
+        "accent": [
+          "BİLMİYOR"
+        ]
+      }
+    },
+    {
+      "vo": "Bunda utanacak hiçbir şey yok; herkes bir yerden başlar.",
+      "visual": {
+        "type": "text",
+        "headline": "Herkes bir yerden başlar",
+        "kicker": "",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Sebat'ta ilk adım belli: abdest almayı öğren.",
+      "visual": {
+        "type": "phone",
+        "screen": "planTop",
+        "headline": "İlk adım: abdest",
+        "cards": [
+          "firstStep"
+        ],
+        "scroll": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "vo": "Günde beş dakikalık derslerle, on dört derste kılmaya başla.",
+      "visual": {
+        "type": "list",
+        "title": "Adım adım öğren",
+        "items": [
+          "Günde 5 dakikalık dersler",
+          "14 derste kılmaya başla",
+          "İlk namaz: akşam"
+        ]
+      }
+    },
+    {
+      "vo": "Namazı öğrenmeye bugün, Sebat'la başla.",
+      "visual": {
+        "type": "cta",
+        "headline": "Öğrenmeye bugün başla",
+        "sub": "Planını ücretsiz oluştur",
+        "button": "Planımı oluştur"
+      }
+    }
+  ],
+  "caption": "Namazı bilmemek başlamana engel değil. 📖\n\nSebat'ta günde 5 dakikalık derslerle abdestten başlarsın; 14 dersin sonunda akşam namazıyla kılmaya başlarsın.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "sources": [],
+  "factId": ""
+}
