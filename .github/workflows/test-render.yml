@@ -24,7 +24,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           RENDER_CONCURRENCY: "2"
-        run: npm run make -- --kind ad --date 2000-01-01 --slot bulut-testi --script content/scripts/ilk-reklam-66-gun.json
+        run: npm run make -- --kind fact --date 2000-01-01 --slot bulut-testi --script content/queue/fact/001-meryem-34.json
       - name: Sonucu sakla
         if: always()
         uses: actions/upload-artifact@v4
