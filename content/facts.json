@@ -212,7 +212,7 @@
       "id": "meryem-34",
       "category": "Az bilinen kelime ve isim ayrıntıları",
       "title": "Kur'an'da adı geçen tek kadın",
-      "claim": "Hz. Meryem, Kur'an'da adıyla anılan tek kadındır; adı 34 kez geçer ve bir sure onun adını taşır. Doğum sancısı sırasında \"Keşke bundan önce ölseydim de unutulup gitseydim\" demiştir (Meryem 19/23). Adı 31 ayette, 12 farklı surede geçer. Doğum sancısı sırasında uzak bir yere çekilmiş, bir hurma ağacının dibindeydi (19/22-23).",
+      "claim": "Hz. Meryem, Kur'an'da adıyla anılan tek kadındır; adı 34 kez geçer ve bir sure onun adını taşır. Doğum sancısı sırasında \"Keşke bundan önce ölseydim de unutulup gitseydim\" demiştir (Meryem 19/23). Adı 31 ayette, 12 farklı surede geçer. Doğum sancısı sırasında uzak bir yere çekilmiş, bir hurma ağacının dibindeydi (19/22-23). İlgili ayet: \"Siz beni anın ki ben de sizi anayım\" (Bakara 2/152).",
       "status": "verified",
       "presentable": true,
       "checks": [
@@ -225,7 +225,9 @@
       "refs": [
         "19:16",
         "3:42",
-        "66:12"
+        "66:12",
+        "2:152",
+        "19:23"
       ],
       "sources": [
         {

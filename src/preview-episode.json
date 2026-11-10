@@ -1,236 +1,164 @@
 {
  "kind": "fact",
- "topic": "Derdini Allah'a anlatan kadın ve Mücâdele suresi",
- "angle": "Kur'an'daki az bilinen ayrıntılar",
- "hook": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı.",
+ "topic": "Unutulmak isteyen ama unutulmayan: Hz. Meryem",
+ "angle": "Az bilinen isim ayrıntıları",
+ "hook": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
  "scenes": [
   {
-   "vo": "Gece herkes uyurken, içindekini kimseye anlatamadığın oldu mu?",
+   "vo": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
    "visual": {
     "type": "story",
     "set": "room-night",
     "figure": "sitting",
     "place": "",
     "lightFrom": 0,
-    "lightTo": 0.05,
+    "lightTo": 0,
     "pan": "none"
    }
   },
   {
-   "vo": "Bin dört yüz yıl önce Medine'de, bir kadın da böyle bir derdi taşıyordu.",
+   "vo": "Bir kadın da öyle hissetti. Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.",
    "visual": {
     "type": "story",
-    "set": "old-city",
+    "set": "palm-alone",
     "figure": "none",
-    "place": "1400 yıl önce · Medine",
-    "lightFrom": 0.2,
-    "lightTo": 0.9,
-    "pan": "left"
+    "place": "Uzak bir yer",
+    "lightFrom": 0,
+    "lightTo": 0.3,
+    "pan": "none"
    }
   },
   {
-   "vo": "Eşiyle yaşadığı sıkıntıyı Peygamberimize anlattı; sonra derdini Allah'a açtı.",
-   "visual": {
-    "type": "illustration",
-    "art": "ear",
-    "headline": "Derdini Allah'a açtı",
-    "sub": ""
-   }
-  },
-  {
-   "vo": "Ve bir ayet indi: Allah, o kadının sözünü işitti.",
+   "vo": "Ve şöyle dedi: Keşke bundan önce ölseydim de unutulup gitseydim.",
    "visual": {
     "type": "ayah",
-    "ref": "58:1",
+    "ref": "19:23",
     "words": [
-     0,
-     11
+     5,
+     13
     ],
-    "arabic": "قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى تُجَٰدِلُكَ فِى زَوْجِهَا وَتَشْتَكِىٓ إِلَى ٱللَّهِ",
-    "meaning": "Allah, eşi hakkında seninle tartışan ve Allah'a şikâyette bulunan kadının sözünü işitti.",
-    "label": "Mücâdele 58/1 · anlam"
+    "arabic": "قَالَتْ يَٰلَيْتَنِى مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًۭا مَّنسِيًّۭا",
+    "meaning": "Keşke bundan önce ölseydim de unutulup gitseydim!",
+    "label": "Meryem 19/23 · anlam"
    }
   },
   {
-   "vo": "O ayetle başlayan surenin, yirmi iki ayetinin her birinde Allah adı geçer; tam kırk kez.",
+   "vo": "Bu söz, Hz. İsa'nın annesi Hz. Meryem'e ait.",
    "visual": {
-    "type": "ayahCounts",
-    "surah": 58,
-    "word": "allah",
-    "label": "Mücâdele: ayet ayet 'Allah'",
-    "counts": [
-     4,
-     1,
-     1,
-     2,
-     1,
-     3,
-     2,
-     2,
-     1,
-     2,
-     3,
-     1,
-     3,
-     1,
-     1,
-     1,
-     1,
-     1,
-     1,
-     1,
-     2,
-     5
-    ]
+    "type": "text",
+    "kicker": "O kadın",
+    "headline": "Hz. Meryem",
+    "sub": "Hz. İsa'nın annesi"
    }
   },
   {
-   "vo": "Kur'an'ın yüz on dört suresi içinde, bunu taşıyan tek sure.",
+   "vo": "Unutulmak isteyen o kadının adı, Kur'an'da tam otuz dört kez geçer.",
    "visual": {
-    "type": "surahBars",
+    "type": "stat",
+    "value": "34",
+    "label": "kez adı geçiyor",
+    "sub": "19. sure de onun adını taşır"
+   }
+  },
+  {
+   "vo": "Otuz bir ayette, on iki farklı surede; Kur'an'da adıyla anılan tek kadın.",
+   "visual": {
+    "type": "ayahGrid",
     "highlight": [
-     58
+     "2:87",
+     "2:253",
+     "3:36",
+     "3:37",
+     "3:42",
+     "3:43",
+     "3:44",
+     "3:45",
+     "4:156",
+     "4:157",
+     "4:171",
+     "5:17",
+     "5:46",
+     "5:72",
+     "5:75",
+     "5:78",
+     "5:110",
+     "5:112",
+     "5:114",
+     "5:116",
+     "9:31",
+     "19:16",
+     "19:27",
+     "19:34",
+     "23:50",
+     "33:7",
+     "43:57",
+     "57:27",
+     "61:6",
+     "61:14",
+     "66:12"
     ],
-    "match": "allahEveryAyah",
-    "label": "Her ayetinde 'Allah' geçen sure",
-    "sub": "114 sure içinde tek bir altın çubuk",
-    "lengths": [
-     7,
-     286,
-     200,
-     176,
-     120,
-     165,
-     206,
-     75,
-     129,
-     109,
-     123,
-     111,
-     43,
-     52,
-     99,
-     128,
-     111,
-     110,
-     98,
-     135,
-     112,
-     78,
-     118,
-     64,
-     77,
-     227,
+    "label": "Adının geçtiği ayetler",
+    "sub": "Her nokta bir ayet",
+    "idx": [
      93,
-     88,
-     69,
-     60,
-     34,
-     30,
-     73,
-     54,
-     45,
-     83,
-     182,
-     88,
-     75,
-     85,
-     54,
-     53,
-     89,
-     59,
-     37,
-     35,
-     38,
-     29,
-     18,
-     45,
-     60,
-     49,
-     62,
-     55,
-     78,
-     96,
-     29,
-     22,
-     24,
-     13,
-     14,
-     11,
-     11,
-     18,
-     12,
-     12,
-     30,
-     52,
-     52,
-     44,
-     28,
-     28,
-     20,
-     56,
-     40,
-     31,
-     50,
-     40,
-     46,
-     42,
-     29,
-     19,
-     36,
-     25,
-     22,
-     17,
-     19,
-     26,
-     30,
-     20,
-     15,
-     21,
-     11,
-     8,
-     8,
-     19,
-     5,
-     8,
-     8,
-     11,
-     11,
-     8,
-     3,
-     9,
-     5,
-     4,
-     7,
-     3,
-     6,
-     3,
-     5,
-     4,
-     5,
-     6
-    ]
+     259,
+     328,
+     329,
+     334,
+     335,
+     336,
+     337,
+     648,
+     649,
+     663,
+     685,
+     714,
+     740,
+     743,
+     746,
+     778,
+     780,
+     782,
+     784,
+     1265,
+     2265,
+     2276,
+     2283,
+     2722,
+     3539,
+     4381,
+     5101,
+     5168,
+     5176,
+     5240
+    ],
+    "total": 6236
    }
   },
   {
-   "vo": "Şimdi sen; kimseye söyleyemediğin o şeyi taşırken...",
+   "vo": "Unutulduğunu sandığı o gece, en çok hatırlandığı geceydi.",
    "visual": {
     "type": "story",
-    "set": "room-night",
-    "figure": "sitting",
+    "set": "palm-alone",
+    "figure": "none",
     "place": "",
-    "lightFrom": 0.1,
+    "lightFrom": 0.3,
     "lightTo": 1,
     "pan": "none"
    }
   },
   {
-   "vo": "Bil ki O da işitiyor. Sadece anlat.",
+   "vo": "Ve Kur'an sana da şöyle der: Siz beni anın ki, ben de sizi anayım.",
    "visual": {
-    "type": "text",
-    "kicker": "",
-    "headline": "O seni de işitiyor",
-    "sub": ""
+    "type": "ayah",
+    "ref": "2:152",
+    "words": [
+     0,
+     2
+    ],
+    "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ",
+    "meaning": "Siz beni anın ki, ben de sizi anayım.",
+    "label": "Bakara 2/152 · anlam"
    }
   },
   {
@@ -239,14 +167,14 @@
     "type": "sources",
     "title": "Kaynaklar",
     "items": [
-     "Kur'an-ı Kerim, Mücâdele suresi (58)",
-     "TDV İslâm Ansiklopedisi · Mücâdile Sûresi"
+     "Kur'an-ı Kerim (Tanzil metni)",
+     "TDV İslâm Ansiklopedisi · Meryem"
     ],
     "badge": "Doğrulanmış bilgi"
    }
   }
  ],
- "caption": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. 🤍\n\nMücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; bu kısa surede toplam 40 kez geçer. 114 sureyi kodla tek tek taradık.\n\nKimseye söyleyemediğin derdini O da işitiyor.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Mücâdele suresi (58) — tanzil.net/#58:1\n• M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mucadile-suresi",
+ "caption": "Hiç \"keşke kimse beni hatırlamasa\" dediğin oldu mu? 🤍\n\nHz. Meryem en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). Oysa adı Kur'an'da 34 kez, 31 ayette ve 12 farklı surede geçer; Kur'an'da adıyla anılan tek kadındır.\n\n\"Siz beni anın ki ben de sizi anayım.\" (Bakara 2/152)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
  "hashtags": [
   "#kuran",
   "#kuranıkerim",
@@ -254,139 +182,215 @@
   "#islam",
   "#ayet",
   "#sebat",
-  "#mücadelesuresi",
-  "#dua"
+  "#hzmeryem"
  ],
  "sources": [
   {
-   "title": "Kur'an-ı Kerim, Mücâdele suresi (58)",
-   "url": "https://tanzil.net/#58:1",
-   "note": "114 sure kodla tarandı"
+   "title": "Kur'an-ı Kerim (Tanzil metni)",
+   "url": "https://tanzil.net/#19:16",
+   "note": "Geçiş sayısı kodla sayıldı"
   },
   {
-   "title": "M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi",
-   "url": "https://islamansiklopedisi.org.tr/mucadile-suresi",
-   "note": "Sure hakkında genel bilgi (22 ayet)"
+   "title": "Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi",
+   "url": "https://islamansiklopedisi.org.tr/meryem",
+   "note": "\"Kur'an'da ismiyle anılan yegâne kadındır\"; adı 34 yerde geçer, 23'ü \"Îsâ b. Meryem\" şeklinde"
   }
  ],
- "factId": "mucadele-her-ayet",
+ "factId": "meryem-34",
  "music": "fact-calm",
- "id": "2026-11-06-ornek",
- "date": "2026-11-06",
+ "id": "2026-11-05-ornek",
+ "date": "2026-11-05",
  "audio": [
   {
-   "file": "episodes/2026-11-06-ornek/vo-01.mp3",
-   "duration": 4.16,
+   "file": "episodes/2026-11-05-ornek/vo-01.mp3",
+   "duration": 4.4,
    "words": [
     {
-     "text": "Gece",
+     "text": "Hiç",
      "start": 0,
-     "end": 0.32
+     "end": 0.24
     },
     {
-     "text": "herkes",
-     "start": 0.48,
+     "text": "öyle",
+     "start": 0.36,
+     "end": 0.48
+    },
+    {
+     "text": "yalnız",
+     "start": 0.56,
      "end": 0.88
     },
     {
-     "text": "uyurken,",
-     "start": 0.96,
-     "end": 1.68
+     "text": "hissettin",
+     "start": 0.987,
+     "end": 1.36
     },
     {
-     "text": "içindekini",
-     "start": 1.76,
-     "end": 2.4
+     "text": "mi",
+     "start": 1.44,
+     "end": 1.52
     },
     {
-     "text": "kimseye",
-     "start": 2.52,
+     "text": "ki,",
+     "start": 1.6,
+     "end": 2.08
+    },
+    {
+     "text": "keşke",
+     "start": 2.16,
+     "end": 2.48
+    },
+    {
+     "text": "kimse",
+     "start": 2.56,
      "end": 2.88
     },
     {
-     "text": "anlatamadığın",
+     "text": "beni",
      "start": 2.96,
-     "end": 3.6
+     "end": 3.16
     },
     {
-     "text": "oldu",
-     "start": 3.68,
+     "text": "hatırlamasa",
+     "start": 3.2,
      "end": 3.84
     },
     {
-     "text": "mu?",
+     "text": "dedin?",
      "start": 3.92,
-     "end": 4.16
+     "end": 4.4
     }
    ],
    "lead": 0
   },
   {
-   "file": "episodes/2026-11-06-ornek/vo-02.mp3",
-   "duration": 4.88,
+   "file": "episodes/2026-11-05-ornek/vo-02.mp3",
+   "duration": 6.08,
    "words": [
     {
-     "text": "Bin",
+     "text": "Bir",
      "start": 0,
      "end": 0.16
     },
     {
-     "text": "dört",
-     "start": 0.24,
-     "end": 0.4
-    },
-    {
-     "text": "yüz",
-     "start": 0.48,
-     "end": 0.64
-    },
-    {
-     "text": "yıl",
-     "start": 0.68,
-     "end": 0.8
-    },
-    {
-     "text": "önce",
-     "start": 0.88,
-     "end": 1.2
-    },
-    {
-     "text": "Medine'de,",
-     "start": 1.36,
-     "end": 2.293
-    },
-    {
-     "text": "bir",
-     "start": 2.347,
-     "end": 2.4
-    },
-    {
      "text": "kadın",
-     "start": 2.48,
-     "end": 2.72
+     "start": 0.24,
+     "end": 0.48
     },
     {
      "text": "da",
-     "start": 2.8,
-     "end": 2.96
+     "start": 0.56,
+     "end": 0.64
     },
     {
-     "text": "böyle",
-     "start": 3.04,
-     "end": 3.28
+     "text": "öyle",
+     "start": 0.76,
+     "end": 0.88
     },
     {
-     "text": "bir",
-     "start": 3.36,
+     "text": "hissetti.",
+     "start": 0.92,
+     "end": 1.76
+    },
+    {
+     "text": "Doğum",
+     "start": 2,
+     "end": 2.24
+    },
+    {
+     "text": "sancısıyla,",
+     "start": 2.28,
+     "end": 3.08
+    },
+    {
+     "text": "uzak",
+     "start": 3.2,
      "end": 3.44
     },
     {
-     "text": "derdi",
+     "text": "bir",
      "start": 3.52,
+     "end": 3.68
+    },
+    {
+     "text": "yerde,",
+     "start": 3.8,
+     "end": 4.16
+    },
+    {
+     "text": "bir",
+     "start": 4.4,
+     "end": 4.48
+    },
+    {
+     "text": "hurma",
+     "start": 4.56,
+     "end": 4.88
+    },
+    {
+     "text": "ağacının",
+     "start": 4.92,
+     "end": 5.28
+    },
+    {
+     "text": "dibindeydi.",
+     "start": 5.36,
+     "end": 6.08
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-05-ornek/vo-03.mp3",
+   "duration": 4.88,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 0,
+     "end": 0.08
+    },
+    {
+     "text": "şöyle",
+     "start": 0.16,
+     "end": 0.48
+    },
+    {
+     "text": "dedi:",
+     "start": 0.56,
+     "end": 1.28
+    },
+    {
+     "text": "Keşke",
+     "start": 1.36,
+     "end": 1.68
+    },
+    {
+     "text": "bundan",
+     "start": 1.72,
+     "end": 2
+    },
+    {
+     "text": "önce",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "text": "ölseydim",
+     "start": 2.4,
+     "end": 2.88
+    },
+    {
+     "text": "de",
+     "start": 3.08,
+     "end": 3.28
+    },
+    {
+     "text": "unutulup",
+     "start": 3.36,
      "end": 3.76
     },
     {
-     "text": "taşıyordu.",
+     "text": "gitseydim.",
      "start": 3.84,
      "end": 4.88
     }
@@ -394,60 +398,231 @@
    "lead": 0
   },
   {
-   "file": "episodes/2026-11-06-ornek/vo-03.mp3",
-   "duration": 5.68,
+   "file": "episodes/2026-11-05-ornek/vo-04.mp3",
+   "duration": 4,
    "words": [
     {
-     "text": "Eşiyle",
+     "text": "Bu",
      "start": 0,
-     "end": 0.4
+     "end": 0.16
     },
     {
-     "text": "yaşadığı",
-     "start": 0.48,
-     "end": 0.88
+     "text": "söz,",
+     "start": 0.24,
+     "end": 0.72
     },
     {
-     "text": "sıkıntıyı",
-     "start": 0.92,
-     "end": 1.52
+     "text": "Hz.",
+     "start": 0.84,
+     "end": 1.16
     },
     {
-     "text": "Peygamberimize",
-     "start": 1.56,
-     "end": 2.24
+     "text": "İsa'nın",
+     "start": 1.2,
+     "end": 1.68
     },
     {
-     "text": "anlattı;",
-     "start": 2.32,
-     "end": 3.24
+     "text": "annesi",
+     "start": 1.76,
+     "end": 2.32
     },
     {
-     "text": "sonra",
+     "text": "Hz.",
+     "start": 2.4,
+     "end": 2.76
+    },
+    {
+     "text": "Meryem'e",
+     "start": 2.8,
+     "end": 3.2
+    },
+    {
+     "text": "ait.",
      "start": 3.28,
-     "end": 3.76
-    },
-    {
-     "text": "derdini",
-     "start": 3.84,
-     "end": 4.32
-    },
-    {
-     "text": "Allah'a",
-     "start": 4.4,
-     "end": 4.8
-    },
-    {
-     "text": "açtı.",
-     "start": 4.88,
-     "end": 5.68
+     "end": 4
     }
    ],
    "lead": 0
   },
   {
-   "file": "episodes/2026-11-06-ornek/vo-04.mp3",
-   "duration": 4.64,
+   "file": "episodes/2026-11-05-ornek/vo-05.mp3",
+   "duration": 4.8,
+   "words": [
+    {
+     "text": "Unutulmak",
+     "start": 0,
+     "end": 0.48
+    },
+    {
+     "text": "isteyen",
+     "start": 0.56,
+     "end": 1.04
+    },
+    {
+     "text": "o",
+     "start": 1.08,
+     "end": 1.12
+    },
+    {
+     "text": "kadının",
+     "start": 1.2,
+     "end": 1.6
+    },
+    {
+     "text": "adı,",
+     "start": 1.68,
+     "end": 2.187
+    },
+    {
+     "text": "Kur'an'da",
+     "start": 2.213,
+     "end": 2.72
+    },
+    {
+     "text": "tam",
+     "start": 2.88,
+     "end": 3.04
+    },
+    {
+     "text": "otuz",
+     "start": 3.12,
+     "end": 3.36
+    },
+    {
+     "text": "dört",
+     "start": 3.44,
+     "end": 3.6
+    },
+    {
+     "text": "kez",
+     "start": 3.68,
+     "end": 3.88
+    },
+    {
+     "text": "geçer.",
+     "start": 3.92,
+     "end": 4.8
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-05-ornek/vo-06.mp3",
+   "duration": 5.84,
+   "words": [
+    {
+     "text": "Otuz",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "bir",
+     "start": 0.4,
+     "end": 0.48
+    },
+    {
+     "text": "ayette,",
+     "start": 0.56,
+     "end": 1.36
+    },
+    {
+     "text": "on",
+     "start": 1.44,
+     "end": 1.52
+    },
+    {
+     "text": "iki",
+     "start": 1.6,
+     "end": 1.68
+    },
+    {
+     "text": "farklı",
+     "start": 1.76,
+     "end": 2.08
+    },
+    {
+     "text": "surede;",
+     "start": 2.16,
+     "end": 3.04
+    },
+    {
+     "text": "Kur'an'da",
+     "start": 3.08,
+     "end": 3.76
+    },
+    {
+     "text": "adıyla",
+     "start": 3.84,
+     "end": 4.16
+    },
+    {
+     "text": "anılan",
+     "start": 4.24,
+     "end": 4.64
+    },
+    {
+     "text": "tek",
+     "start": 4.8,
+     "end": 5.04
+    },
+    {
+     "text": "kadın.",
+     "start": 5.12,
+     "end": 5.84
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-05-ornek/vo-07.mp3",
+   "duration": 4.16,
+   "words": [
+    {
+     "text": "Unutulduğunu",
+     "start": 0,
+     "end": 0.72
+    },
+    {
+     "text": "sandığı",
+     "start": 0.88,
+     "end": 1.2
+    },
+    {
+     "text": "o",
+     "start": 1.28,
+     "end": 1.36
+    },
+    {
+     "text": "gece,",
+     "start": 1.48,
+     "end": 2.08
+    },
+    {
+     "text": "en",
+     "start": 2.2,
+     "end": 2.32
+    },
+    {
+     "text": "çok",
+     "start": 2.36,
+     "end": 2.56
+    },
+    {
+     "text": "hatırlandığı",
+     "start": 2.64,
+     "end": 3.28
+    },
+    {
+     "text": "geceydi.",
+     "start": 3.36,
+     "end": 4.16
+    }
+   ],
+   "lead": 0
+  },
+  {
+   "file": "episodes/2026-11-05-ornek/vo-08.mp3",
+   "duration": 5.28,
    "words": [
     {
      "text": "Ve",
@@ -455,274 +630,76 @@
      "end": 0.16
     },
     {
-     "text": "bir",
+     "text": "Kur'an",
      "start": 0.24,
-     "end": 0.48
-    },
-    {
-     "text": "ayet",
-     "start": 0.56,
-     "end": 0.88
-    },
-    {
-     "text": "indi:",
-     "start": 0.96,
-     "end": 1.84
-    },
-    {
-     "text": "Allah,",
-     "start": 1.92,
-     "end": 2.56
-    },
-    {
-     "text": "o",
-     "start": 2.6,
-     "end": 2.64
-    },
-    {
-     "text": "kadının",
-     "start": 2.72,
-     "end": 3.12
-    },
-    {
-     "text": "sözünü",
-     "start": 3.2,
-     "end": 3.6
-    },
-    {
-     "text": "işitti.",
-     "start": 3.68,
-     "end": 4.64
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-06-ornek/vo-05.mp3",
-   "duration": 6.88,
-   "words": [
-    {
-     "text": "O",
-     "start": 0,
-     "end": 0.08
-    },
-    {
-     "text": "ayetle",
-     "start": 0.16,
      "end": 0.64
     },
     {
-     "text": "başlayan",
-     "start": 0.72,
+     "text": "sana",
+     "start": 0.88,
      "end": 1.12
-    },
-    {
-     "text": "surenin,",
-     "start": 1.2,
-     "end": 1.96
-    },
-    {
-     "text": "yirmi",
-     "start": 2,
-     "end": 2.2
-    },
-    {
-     "text": "iki",
-     "start": 2.24,
-     "end": 2.4
-    },
-    {
-     "text": "ayetinin",
-     "start": 2.48,
-     "end": 3.12
-    },
-    {
-     "text": "her",
-     "start": 3.2,
-     "end": 3.36
-    },
-    {
-     "text": "birinde",
-     "start": 3.44,
-     "end": 4
-    },
-    {
-     "text": "Allah",
-     "start": 4.08,
-     "end": 4.32
-    },
-    {
-     "text": "adı",
-     "start": 4.4,
-     "end": 4.52
-    },
-    {
-     "text": "geçer;",
-     "start": 4.56,
-     "end": 5.32
-    },
-    {
-     "text": "tam",
-     "start": 5.36,
-     "end": 5.68
-    },
-    {
-     "text": "kırk",
-     "start": 5.76,
-     "end": 6
-    },
-    {
-     "text": "kez.",
-     "start": 6.08,
-     "end": 6.88
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-06-ornek/vo-06.mp3",
-   "duration": 4.16,
-   "words": [
-    {
-     "text": "Kur'an'ın",
-     "start": 0,
-     "end": 0.56
-    },
-    {
-     "text": "yüz",
-     "start": 0.64,
-     "end": 0.72
-    },
-    {
-     "text": "on",
-     "start": 0.8,
-     "end": 0.88
-    },
-    {
-     "text": "dört",
-     "start": 0.96,
-     "end": 1.12
-    },
-    {
-     "text": "suresi",
-     "start": 1.2,
-     "end": 1.56
-    },
-    {
-     "text": "içinde,",
-     "start": 1.6,
-     "end": 2.24
-    },
-    {
-     "text": "bunu",
-     "start": 2.28,
-     "end": 2.48
-    },
-    {
-     "text": "taşıyan",
-     "start": 2.56,
-     "end": 2.96
-    },
-    {
-     "text": "tek",
-     "start": 3.04,
-     "end": 3.2
-    },
-    {
-     "text": "sure.",
-     "start": 3.28,
-     "end": 4.16
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-06-ornek/vo-07.mp3",
-   "duration": 4.16,
-   "words": [
-    {
-     "text": "Şimdi",
-     "start": 0,
-     "end": 0.32
-    },
-    {
-     "text": "sen;",
-     "start": 0.4,
-     "end": 0.92
-    },
-    {
-     "text": "kimseye",
-     "start": 1.12,
-     "end": 1.6
-    },
-    {
-     "text": "söyleyemediğin",
-     "start": 1.68,
-     "end": 2.56
-    },
-    {
-     "text": "o",
-     "start": 2.6,
-     "end": 2.64
-    },
-    {
-     "text": "şeyi",
-     "start": 2.72,
-     "end": 2.96
-    },
-    {
-     "text": "taşırken...",
-     "start": 3.08,
-     "end": 4.16
-    }
-   ],
-   "lead": 0
-  },
-  {
-   "file": "episodes/2026-11-06-ornek/vo-08.mp3",
-   "duration": 3.44,
-   "words": [
-    {
-     "text": "Bil",
-     "start": 0,
-     "end": 0.24
-    },
-    {
-     "text": "ki",
-     "start": 0.32,
-     "end": 0.56
-    },
-    {
-     "text": "O",
-     "start": 0.8,
-     "end": 0.88
     },
     {
      "text": "da",
-     "start": 0.96,
-     "end": 1.04
+     "start": 1.2,
+     "end": 1.28
     },
     {
-     "text": "işitiyor.",
-     "start": 1.12,
-     "end": 1.76
+     "text": "şöyle",
+     "start": 1.32,
+     "end": 1.6
     },
     {
-     "text": "Sadece",
-     "start": 2.16,
-     "end": 2.64
+     "text": "der:",
+     "start": 1.76,
+     "end": 2.2
     },
     {
-     "text": "anlat.",
+     "text": "Siz",
+     "start": 2.48,
+     "end": 2.72
+    },
+    {
+     "text": "beni",
      "start": 2.8,
+     "end": 2.96
+    },
+    {
+     "text": "anın",
+     "start": 3.04,
      "end": 3.44
+    },
+    {
+     "text": "ki,",
+     "start": 3.52,
+     "end": 3.76
+    },
+    {
+     "text": "ben",
+     "start": 4.08,
+     "end": 4.24
+    },
+    {
+     "text": "de",
+     "start": 4.32,
+     "end": 4.4
+    },
+    {
+     "text": "sizi",
+     "start": 4.44,
+     "end": 4.72
+    },
+    {
+     "text": "anayım.",
+     "start": 4.8,
+     "end": 5.28
     }
    ],
    "lead": 0
   },
   {
-   "file": "episodes/2026-11-06-ornek/vo-09.mp3",
-   "duration": 4.24,
+   "file": "episodes/2026-11-05-ornek/vo-09.mp3",
+   "duration": 4.16,
    "words": [
     {
      "text": "Kaynaklar",
@@ -731,12 +708,12 @@
     },
     {
      "text": "açıklamada.",
-     "start": 0.64,
-     "end": 1.52
+     "start": 0.72,
+     "end": 1.76
     },
     {
      "text": "Her",
-     "start": 1.76,
+     "start": 1.84,
      "end": 1.92
     },
     {
@@ -752,22 +729,22 @@
     {
      "text": "bilgi",
      "start": 2.64,
-     "end": 2.96
+     "end": 2.88
     },
     {
      "text": "için",
-     "start": 3,
+     "start": 2.96,
      "end": 3.2
     },
     {
      "text": "takip",
      "start": 3.28,
-     "end": 3.68
+     "end": 3.6
     },
     {
      "text": "et.",
-     "start": 3.8,
-     "end": 4.24
+     "start": 3.68,
+     "end": 4.16
     }
    ],
    "lead": 0

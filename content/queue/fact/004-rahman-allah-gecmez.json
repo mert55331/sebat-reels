@@ -1,27 +1,25 @@
 {
   "kind": "fact",
-  "topic": "Rahmân suresi: 'Allah' kelimesi yok, nimetler var",
+  "topic": "Rahmân: Allah kelimesi yok, nimetler var",
   "angle": "Kur'an'daki az bilinen ayrıntılar",
-  "hook": "Bu surede Allah kelimesi bir kez bile geçmez.",
+  "hook": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi?",
   "music": "fact-calm",
   "factId": "rahman-allah-gecmez",
   "scenes": [
     {
-      "vo": "Bu surede Allah kelimesi bir kez bile geçmez.",
+      "vo": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi?",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "BU SUREDE",
-          "'ALLAH' KELİMESİ",
-          "HİÇ GEÇMEZ"
-        ],
-        "accent": [
-          "HİÇ"
-        ]
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0.3,
+        "lightTo": 0.7,
+        "pan": "none"
       }
     },
     {
-      "vo": "Rahmân suresi; adı, Allah'ın güzel isimlerinden biri.",
+      "vo": "Kur'an'da bir sure var; adı Rahmân, yani çok merhametli olan.",
       "visual": {
         "type": "ayah",
         "ref": "55:1",
@@ -35,7 +33,7 @@
       }
     },
     {
-      "vo": "Yetmiş sekiz ayet; ama Allah kelimesi bir kez bile yok.",
+      "vo": "Ama bu surede, Allah kelimesi bir kez bile geçmez.",
       "visual": {
         "type": "stat",
         "value": "0",
@@ -54,7 +52,7 @@
       }
     },
     {
-      "vo": "Bunun yerine sure; Kur'an'ı öğretmeyi, konuşmayı, güneşi, ayı ve denizleri tek tek sayar.",
+      "vo": "Bunun yerine sure, nimetleri tek tek sayar: Kur'an'ı, konuşmayı, güneşi, ayı, denizleri.",
       "visual": {
         "type": "list",
         "title": "Surede sayılan nimetlerden",
@@ -67,7 +65,7 @@
       }
     },
     {
-      "vo": "Ve araya otuz bir kez şu soruyu koyar: Rabbinizin hangi nimetini yalanlayabilirsiniz?",
+      "vo": "Ve otuz bir kez sorar: Rabbinizin hangi nimetini yalanlayabilirsiniz?",
       "visual": {
         "type": "ayah",
         "ref": "55:13",
@@ -81,12 +79,15 @@
       }
     },
     {
-      "vo": "Peki sen bugün, kaç nimeti fark ettin?",
+      "vo": "Belki O'nu, verdiği nimetlerde fark etmeliyiz. Sen bugün kaç tanesini fark ettin?",
       "visual": {
-        "type": "text",
-        "headline": "Bugün kaç nimeti fark ettin?",
-        "kicker": "Sana",
-        "sub": ""
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0.6,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
@@ -101,7 +102,7 @@
       }
     }
   ],
-  "caption": "Rahmân suresinde \"Allah\" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. 🌸\n\nBunun yerine sure, Kur'an'ı ve konuşmayı öğretmesinden güneşe, aya ve denizlere kadar nimetleri tek tek sayar; araya 31 kez aynı soruyu koyar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nPeki sen bugün kaç nimeti fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
+  "caption": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi? 🌸\n\nRahmân suresinde \"Allah\" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. Bunun yerine sure nimetleri tek tek sayar ve 31 kez sorar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nSen bugün kaç tanesini fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

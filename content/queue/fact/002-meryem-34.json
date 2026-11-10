@@ -1,35 +1,37 @@
 {
   "kind": "fact",
-  "topic": "Hz. Meryem: unutulmak isteyen, unutulmayan",
+  "topic": "Unutulmak isteyen ama unutulmayan: Hz. Meryem",
   "angle": "Az bilinen isim ayrıntıları",
-  "hook": "Kur'an'da adıyla anılan tek kadın, en zor anında şöyle dedi:",
+  "hook": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
   "music": "fact-calm",
   "factId": "meryem-34",
   "scenes": [
     {
-      "vo": "Kur'an'da adıyla anılan tek kadın, en zor anında şöyle dedi:",
+      "vo": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "ADIYLA ANILAN",
-          "TEK KADIN"
-        ],
-        "accent": [
-          "TEK"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.",
+      "vo": "Bir kadın da öyle hissetti. Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.",
       "visual": {
-        "type": "illustration",
-        "art": "palm",
-        "headline": "Bir hurma ağacının dibinde",
-        "sub": "Meryem 19/22-23"
+        "type": "story",
+        "set": "palm-alone",
+        "figure": "none",
+        "place": "Uzak bir yer",
+        "lightFrom": 0,
+        "lightTo": 0.3,
+        "pan": "none"
       }
     },
     {
-      "vo": "Keşke bundan önce ölseydim de unutulup gitseydim.",
+      "vo": "Ve şöyle dedi: Keşke bundan önce ölseydim de unutulup gitseydim.",
       "visual": {
         "type": "ayah",
         "ref": "19:23",
@@ -47,7 +49,7 @@
       "visual": {
         "type": "text",
         "headline": "Hz. Meryem",
-        "kicker": "Kim söyledi?",
+        "kicker": "O kadın",
         "sub": "Hz. İsa'nın annesi"
       }
     },
@@ -61,7 +63,7 @@
       }
     },
     {
-      "vo": "Otuz bir ayette, on iki farklı surede; Kur'an'ın dört bir yanında.",
+      "vo": "Otuz bir ayette, on iki farklı surede; Kur'an'da adıyla anılan tek kadın.",
       "visual": {
         "type": "ayahGrid",
         "highlight": [
@@ -102,12 +104,29 @@
       }
     },
     {
-      "vo": "Bazen unutulduğunu sandığın an, en çok hatırlandığın andır.",
+      "vo": "Unutulduğunu sandığı o gece, en çok hatırlandığı geceydi.",
       "visual": {
-        "type": "text",
-        "headline": "Unutulmadın",
-        "kicker": "Sana",
-        "sub": ""
+        "type": "story",
+        "set": "palm-alone",
+        "figure": "none",
+        "place": "",
+        "lightFrom": 0.3,
+        "lightTo": 1,
+        "pan": "none"
+      }
+    },
+    {
+      "vo": "Ve Kur'an sana da şöyle der: Siz beni anın ki, ben de sizi anayım.",
+      "visual": {
+        "type": "ayah",
+        "ref": "2:152",
+        "words": [
+          0,
+          2
+        ],
+        "arabic": "",
+        "meaning": "Siz beni anın ki, ben de sizi anayım.",
+        "label": "Bakara 2/152 · anlam"
       }
     },
     {
@@ -123,7 +142,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adıyla anılan tek kadın Hz. Meryem, en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). 🤍\n\nOysa adı Kur'an'da tam 34 kez, 31 ayette ve 12 farklı surede geçer; 19. sure de onun adını taşır.\n\nBazen unutulduğunu sandığın an, en çok hatırlandığın andır.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
+  "caption": "Hiç \"keşke kimse beni hatırlamasa\" dediğin oldu mu? 🤍\n\nHz. Meryem en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). Oysa adı Kur'an'da 34 kez, 31 ayette ve 12 farklı surede geçer; Kur'an'da adıyla anılan tek kadındır.\n\n\"Siz beni anın ki ben de sizi anayım.\" (Bakara 2/152)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

@@ -61,7 +61,12 @@ const sfxPlan = (ep: Episode, T: Timing): Hit[] => {
     if (v.type === "timeline") v.steps.forEach((_, j) => hits.push({ at: s.from + 4 + Math.round(j * (s.dur * 0.75) / v.steps.length), k: "pop", rel: 0.8 }));
     if (v.type === "sources") hits.push({ at: s.from + 2, k: "pop" }, { at: s.from + 30, k: "shimmer" });
   });
-  return hits.filter((h) => h.at >= 0 && h.at < T.total);
+  // Dini videolarda efekt sesi yok (yalnızca ses + müzik). Reklamlarda parıltı/kayma/geçiş sesleri yok, vuruş ve tıklamalar kısık.
+  if (ep.kind === "fact") return [];
+  const BANNED = new Set(["shimmer", "riser", "whoosh", "swoosh", "zoom"]);
+  return hits
+    .filter((h) => h.at >= 0 && h.at < T.total && !BANNED.has(h.k))
+    .map((h) => ({ ...h, rel: (h.rel ?? 1) * 0.7 }));
 };
 
 // Konuşma sırasında müziği kıs

@@ -1,35 +1,46 @@
 {
   "kind": "fact",
-  "topic": "Derdini Allah'a anlatan kadın ve Mücâdele suresi",
+  "topic": "Kimseye anlatamadığın dert: Mücâdele suresi",
   "angle": "Kur'an'daki az bilinen ayrıntılar",
-  "hook": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı.",
+  "hook": "Gece herkes uyurken, içindekini kimseye anlatamadığın oldu mu?",
   "music": "fact-calm",
   "factId": "mucadele-her-ayet",
   "scenes": [
     {
-      "vo": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı.",
+      "vo": "Gece herkes uyurken, içindekini kimseye anlatamadığın oldu mu?",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "KİMSEYE",
-          "ANLATAMADIĞI DERT"
-        ],
-        "accent": [
-          "DERT"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0.05,
+        "pan": "none"
       }
     },
     {
-      "vo": "Peygamberimize gelip eşinden yakındı; sonra derdini Allah'a açtı.",
+      "vo": "Bin dört yüz yıl önce Medine'de, bir kadın da böyle bir derdi taşıyordu.",
+      "visual": {
+        "type": "story",
+        "set": "old-city",
+        "figure": "none",
+        "place": "1400 yıl önce · Medine",
+        "lightFrom": 0.2,
+        "lightTo": 0.9,
+        "pan": "left"
+      }
+    },
+    {
+      "vo": "Eşiyle yaşadığı sıkıntıyı Peygamberimize anlattı; sonra derdini Allah'a açtı.",
       "visual": {
         "type": "illustration",
         "art": "ear",
-        "headline": "Bir kadının şikâyeti",
+        "headline": "Derdini Allah'a açtı",
         "sub": ""
       }
     },
     {
-      "vo": "Ve bir sure, şu sözle başladı: Allah, o kadının sözünü işitti.",
+      "vo": "Ve bir ayet indi: Allah, o kadının sözünü işitti.",
       "visual": {
         "type": "ayah",
         "ref": "58:1",
@@ -43,7 +54,16 @@
       }
     },
     {
-      "vo": "Bu sure, Kur'an'daki yüz on dört sure içinde, her ayetinde Allah adı geçen tek sure.",
+      "vo": "O ayetle başlayan surenin, yirmi iki ayetinin her birinde Allah adı geçer; tam kırk kez.",
+      "visual": {
+        "type": "ayahCounts",
+        "surah": 58,
+        "word": "allah",
+        "label": "Mücâdele: ayet ayet 'Allah'"
+      }
+    },
+    {
+      "vo": "Kur'an'ın yüz on dört suresi içinde, bunu taşıyan tek sure.",
       "visual": {
         "type": "surahBars",
         "match": "allahEveryAyah",
@@ -53,20 +73,23 @@
       }
     },
     {
-      "vo": "Yirmi iki ayetin her birinde; toplam tam kırk kez.",
+      "vo": "Şimdi sen; kimseye söyleyemediğin o şeyi taşırken...",
       "visual": {
-        "type": "ayahCounts",
-        "surah": 58,
-        "word": "allah",
-        "label": "Mücâdele: ayet ayet 'Allah'"
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0.1,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
-      "vo": "Kimseye söyleyemediğin derdini, O da işitiyor. Sadece anlat.",
+      "vo": "Bil ki O da işitiyor. Sadece anlat.",
       "visual": {
         "type": "text",
         "headline": "O seni de işitiyor",
-        "kicker": "Sana",
+        "kicker": "",
         "sub": ""
       }
     },
@@ -83,7 +106,7 @@
       }
     }
   ],
-  "caption": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. 🤍\n\nMücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; bu kısa surede toplam 40 kez geçer. 114 sureyi kodla tek tek taradık.\n\nKimseye söyleyemediğin derdini O da işitiyor.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Mücâdele suresi (58) — tanzil.net/#58:1\n• M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mucadile-suresi",
+  "caption": "Gece herkes uyurken, içindekini kimseye anlatamadığın oldu mu? 🤍\n\n1400 yıl önce Medine'de bir kadın derdini Allah'a açtı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. Mücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; toplam 40 kez.\n\nBil ki O da işitiyor. Sadece anlat.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Mücâdele suresi (58) — tanzil.net/#58:1\n• M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mucadile-suresi",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

@@ -1,27 +1,25 @@
 {
   "kind": "fact",
-  "topic": "28 harfin buluştuğu ayet secde edenleri anlatır",
+  "topic": "Söz bulamadığında: 28 harfin buluştuğu ayet",
   "angle": "Kur'an'ın dilsel özellikleri",
-  "hook": "Arap alfabesinin bütün harfleri, sadece iki ayette bir araya gelir.",
+  "hook": "Bazen dua ederken, ne diyeceğini bilemezsin.",
   "music": "fact-calm",
   "factId": "28-harf-iki-ayet",
   "scenes": [
     {
-      "vo": "Arap alfabesinin bütün harfleri, sadece iki ayette bir araya gelir.",
+      "vo": "Bazen dua ederken, ne diyeceğini bilemezsin.",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "28 HARFİN",
-          "HEPSİ",
-          "TEK AYETTE"
-        ],
-        "accent": [
-          "28"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Altı bin iki yüz otuz altı ayeti tek tek taradık; sadece iki tanesi parlıyor.",
+      "vo": "Kur'an'da altı bin iki yüz otuz altı ayet var; sadece ikisi, Arap alfabesinin yirmi sekiz harfinin hepsini taşır.",
       "visual": {
         "type": "ayahGrid",
         "highlight": [
@@ -33,7 +31,7 @@
       }
     },
     {
-      "vo": "Biri Fetih suresinin son ayeti; yirmi sekiz harfin hepsi bu ayette.",
+      "vo": "Biri Fetih suresinin son ayeti; bütün harfler bu ayette buluşur.",
       "visual": {
         "type": "letters",
         "ref": "48:29",
@@ -41,21 +39,15 @@
       }
     },
     {
-      "vo": "Diğeri ise Âl-i İmrân suresinin yüz elli dördüncü ayeti.",
+      "vo": "Ve bu ayet, secde eden insanları anlatır.",
       "visual": {
-        "type": "text",
-        "headline": "Âl-i İmrân 3/154",
-        "kicker": "İkinci ayet",
-        "sub": ""
-      }
-    },
-    {
-      "vo": "Ve bütün harflerin buluştuğu Fetih ayeti, secde eden insanları anlatır.",
-      "visual": {
-        "type": "illustration",
-        "art": "mat",
-        "headline": "Secde edenler",
-        "sub": ""
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sujood",
+        "place": "",
+        "lightFrom": 0.3,
+        "lightTo": 0.7,
+        "pan": "none"
       }
     },
     {
@@ -73,12 +65,15 @@
       }
     },
     {
-      "vo": "Peki senin bugün, alnın secdeye değdi mi?",
+      "vo": "Söz bulamadığında secdeye kapan; secde, kelimelere sığmayanı anlatır.",
       "visual": {
-        "type": "text",
-        "headline": "Bugün secdeye kapandın mı?",
-        "kicker": "Sana",
-        "sub": ""
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sujood",
+        "place": "",
+        "lightFrom": 0.7,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
@@ -93,7 +88,7 @@
       }
     }
   ],
-  "caption": "Arap alfabesinin 28 harfinin tamamı yalnızca iki ayette bir araya gelir: Âl-i İmrân 3/154 ve Fetih 48/29. 🔤 6.236 ayeti kodla tek tek taradık.\n\nFetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nPeki senin bugün alnın secdeye değdi mi?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29 — tanzil.net/#48:29",
+  "caption": "Bazen dua ederken ne diyeceğini bilemezsin. 🤲\n\nKur'an'daki 6.236 ayetten yalnızca ikisi Arap alfabesinin 28 harfinin hepsini taşır: Âl-i İmrân 3/154 ve Fetih 48/29. Fetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nSöz bulamadığında secdeye kapan.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29 — tanzil.net/#48:29",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

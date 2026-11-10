@@ -1,35 +1,37 @@
 {
   "kind": "fact",
-  "topic": "Peygamberin amcası bile: mal da akrabalık da yetmedi",
+  "topic": "Bir yere ait olmak yetmez: Peygamberin amcası",
   "angle": "İslam tarihi",
-  "hook": "Peygamberimizin öz amcasının adı Kur'an'da geçer; ama övgüyle değil.",
+  "hook": "Bazen insan, bir yere ait olmanın onu kurtaracağını sanır.",
   "music": "fact-calm",
   "factId": "ebu-leheb-amca",
   "scenes": [
     {
-      "vo": "Peygamberimizin öz amcasının adı Kur'an'da geçer; ama övgüyle değil.",
+      "vo": "Bazen insan, bir yere ait olmanın onu kurtaracağını sanır.",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "ÖZ AMCASININ",
-          "ADI KUR'AN'DA"
-        ],
-        "accent": [
-          "AMCASININ"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Ebû Leheb; Peygamberimizin amcası, ama ona en sert karşı çıkanlardan biri.",
+      "vo": "Peygamberimizin öz amcası, ona en sert karşı çıkanlardan biriydi.",
       "visual": {
-        "type": "text",
-        "headline": "Ebû Leheb",
-        "kicker": "Kim?",
-        "sub": ""
+        "type": "story",
+        "set": "old-city",
+        "figure": "none",
+        "place": "Mekke",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Bir sure, onun adıyla başlar: Ebû Leheb'in iki eli kurusun.",
+      "vo": "Ve bir sure, onun adıyla başladı: Ebû Leheb'in iki eli kurusun.",
       "visual": {
         "type": "ayah",
         "ref": "111:1",
@@ -52,7 +54,7 @@
       }
     },
     {
-      "vo": "Ve şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.",
+      "vo": "Ne malı ona fayda verdi, ne de kazandıkları.",
       "visual": {
         "type": "ayah",
         "ref": "111:2",
@@ -66,12 +68,15 @@
       }
     },
     {
-      "vo": "Peygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.",
+      "vo": "Peygambere akraba olmak bile yetmedi. Asıl olan, kalpteki iman.",
       "visual": {
-        "type": "text",
-        "headline": "Asıl olan kalpteki iman",
-        "kicker": "Sana",
-        "sub": ""
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0.3,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
@@ -88,7 +93,7 @@
       }
     }
   ],
-  "caption": "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜\n\nTebbet suresi onun adıyla başlar ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nPeygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
+  "caption": "Bazen insan bir yere ait olmanın onu kurtaracağını sanır. 📜\n\nPeygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. Tebbet suresi onun adıyla başlar ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nAsıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

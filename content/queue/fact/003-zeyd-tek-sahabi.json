@@ -1,57 +1,67 @@
 {
   "kind": "fact",
-  "topic": "Adı Kur'an'da geçen tek sahabi bir zamanlar köleydi",
+  "topic": "Köle olarak satılan çocuk, Kur'an'da adı geçen tek sahabi oldu",
   "angle": "İslam tarihi",
-  "hook": "Kur'an'da adı geçen tek sahabi, bir zamanlar köleydi.",
+  "hook": "Hiç kendini değersiz hissettin mi?",
   "music": "fact-calm",
   "factId": "zeyd-tek-sahabi",
   "scenes": [
     {
-      "vo": "Kur'an'da adı geçen tek sahabi, bir zamanlar köleydi.",
+      "vo": "Hiç kendini değersiz hissettin mi?",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "ADI GEÇEN TEK SAHABİ",
-          "BİR ZAMANLAR KÖLEYDİ"
-        ],
-        "accent": [
-          "KÖLEYDİ"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Henüz çocukken kaçırıldı ve Ukâz panayırında köle olarak satıldı.",
+      "vo": "Bir çocuk, ailesinden koparıldı ve bu panayırda köle olarak satıldı.",
       "visual": {
-        "type": "illustration",
-        "art": "chain",
-        "headline": "Çocukken kaçırıldı",
-        "sub": "Zeyd bin Hârise"
+        "type": "story",
+        "set": "market",
+        "figure": "none",
+        "place": "Ukâz panayırı",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldi; ama Zeyd, Peygamberimizin yanında kalmayı seçti.",
+      "vo": "Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldi.",
       "visual": {
-        "type": "timeline",
-        "title": "Zeyd bin Hârise",
-        "steps": [
-          "Hz. Hatice'ye hediye edildi",
-          "Peygamberimize verildi",
-          "Babası onu almaya geldi",
-          "O, Peygamberimizi seçti"
-        ]
+        "type": "story",
+        "set": "road",
+        "figure": "none",
+        "place": "Yıllar sonra",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Peygamberimiz onu azat etti ve evlat edindi.",
+      "vo": "Ama o çocuk, Peygamberimizin yanında kalmayı seçti.",
       "visual": {
         "type": "text",
-        "headline": "Azat edildi, evlat edinildi",
-        "kicker": "Sonra",
+        "headline": "O, kalmayı seçti",
+        "kicker": "Ama",
         "sub": ""
       }
     },
     {
-      "vo": "Ve adı, Kur'an'a geçen tek sahabe adı oldu; ayette ondan, Allah'ın nimet verdiği kişi diye söz edilir.",
+      "vo": "Peygamberimiz onu azat etti ve evlat edindi. Adı Zeyd'di.",
+      "visual": {
+        "type": "illustration",
+        "art": "chain",
+        "headline": "Azat edildi, evlat edinildi",
+        "sub": "Zeyd bin Hârise"
+      }
+    },
+    {
+      "vo": "Ve o köle çocuk, Kur'an'da adı geçen tek sahabe oldu.",
       "visual": {
         "type": "ayah",
         "ref": "33:37",
@@ -69,8 +79,20 @@
       "visual": {
         "type": "text",
         "headline": "Değer soyda değil, takvada",
-        "kicker": "Sana",
+        "kicker": "",
         "sub": "Hucurât 49/13"
+      }
+    },
+    {
+      "vo": "Kimse seni görmese de, O görüyor.",
+      "visual": {
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0.1,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
@@ -86,7 +108,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adı geçen tek sahabi Zeyd bin Hârise, bir zamanlar köleydi. 📜\n\nÇocukken kaçırılıp Ukâz panayırında satıldı; Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldiğinde, Zeyd Peygamberimizin yanında kalmayı seçti. Peygamberimiz onu azat etti ve evlat edindi. Ahzâb 33/37'de ondan \"Allah'ın nimet verdiği, senin de iyilik ettiğin kişi\" diye söz edilir.\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Ahzâb 33/37 — tanzil.net/#33:37\n• Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/zeyd-b-harise",
+  "caption": "Hiç kendini değersiz hissettin mi? 📜\n\nZeyd bin Hârise çocukken kaçırılıp Ukâz panayırında köle olarak satıldı. Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldiğinde, Zeyd Peygamberimizin yanında kalmayı seçti; Peygamberimiz onu azat edip evlat edindi. Ve o köle çocuk, Kur'an'da adı geçen tek sahabi oldu (Ahzâb 33/37).\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Ahzâb 33/37 — tanzil.net/#33:37\n• Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/zeyd-b-harise",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

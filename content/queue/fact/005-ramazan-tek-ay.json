@@ -1,35 +1,37 @@
 {
   "kind": "fact",
-  "topic": "Adı geçen tek ay ve o ayetteki cümle",
+  "topic": "Her şey zor geldiğinde: Ramazan ayetindeki cümle",
   "angle": "Kur'an'daki az bilinen ayrıntılar",
-  "hook": "On iki aydan sadece birinin adı Kur'an'da geçer.",
+  "hook": "Hayat bazen öyle ağırlaşır ki, her şey zor gelir.",
   "music": "fact-calm",
   "factId": "ramazan-tek-ay",
   "scenes": [
     {
-      "vo": "On iki aydan sadece birinin adı Kur'an'da geçer.",
+      "vo": "Hayat bazen öyle ağırlaşır ki, her şey zor gelir.",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "12 AYDAN",
-          "SADECE BİRİ"
-        ],
-        "accent": [
-          "BİRİ"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Ne Recep geçer, ne Şaban; Kur'an'da adı geçen tek bir ay var.",
+      "vo": "Kur'an'da on iki ayın sadece birinin adı geçer.",
       "visual": {
-        "type": "illustration",
-        "art": "crescent",
-        "headline": "Tek bir ay",
-        "sub": ""
+        "type": "story",
+        "set": "desert-night",
+        "figure": "none",
+        "place": "Tek bir ay",
+        "lightFrom": 0,
+        "lightTo": 0.3,
+        "pan": "none"
       }
     },
     {
-      "vo": "O ay Ramazan; Kur'an'ın indirildiği ay olarak.",
+      "vo": "Ramazan; Kur'an'ın indirildiği ay.",
       "visual": {
         "type": "ayah",
         "ref": "2:185",
@@ -43,7 +45,7 @@
       }
     },
     {
-      "vo": "Altı bin iki yüz otuz altı ayetin içinde, adı sadece bu ayette geçer.",
+      "vo": "Altı bin iki yüz otuz altı ayet içinde, adı yalnızca bu ayette geçer.",
       "visual": {
         "type": "ayahGrid",
         "highlight": [
@@ -54,7 +56,7 @@
       }
     },
     {
-      "vo": "Ve aynı ayette şu cümle var: Allah sizin için kolaylık ister, zorluk istemez.",
+      "vo": "Ve tam o ayette şu cümle saklıdır: Allah sizin için kolaylık ister, zorluk istemez.",
       "visual": {
         "type": "ayah",
         "ref": "2:185",
@@ -68,12 +70,15 @@
       }
     },
     {
-      "vo": "Zorlandığın her an, bu cümleyi hatırla.",
+      "vo": "Zorlandığın her an bunu hatırla: O senin için kolaylık istiyor.",
       "visual": {
-        "type": "text",
-        "headline": "Zorlandığında bunu hatırla",
-        "kicker": "Sana",
-        "sub": ""
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0.4,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
@@ -89,7 +94,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adı geçen tek ay Ramazan'dır; adı 6.236 ayet içinde yalnızca bir kez, Bakara 2/185'te geçer. 🌙\n\nVe aynı ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bu cümleyi hatırla.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
+  "caption": "Hayat bazen öyle ağırlaşır ki her şey zor gelir. 🌙\n\nKur'an'da adı geçen tek ay Ramazan'dır; adı 6.236 ayet içinde yalnızca Bakara 2/185'te geçer. Ve tam o ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bunu hatırla.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

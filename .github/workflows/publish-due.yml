@@ -1,9 +1,9 @@
-# Güvenlik ağı: onaylanmış ama saatinde paylaşılamamış videoları 3 saatte bir yeniden dener.
+# Güvenlik ağı: onaylanmış ama saatinde paylaşılamamış videoları 2 saatte bir (saat başı yoğunluğundan kaçınarak :23'te) yeniden dener.
 name: Bekleyenleri Paylas
 
 on:
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "23 */2 * * *"
   workflow_dispatch:
 
 concurrency:

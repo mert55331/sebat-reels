@@ -1,35 +1,37 @@
 {
   "kind": "fact",
-  "topic": "Her gün yöneldiğin şehrin adı bir kez geçer",
+  "topic": "Kaybolmuş hissettiğinde: her gün döndüğün yön",
   "angle": "İslam tarihi",
-  "hook": "Her gün yöneldiğin şehrin adı, Kur'an'da sadece bir kez geçer.",
+  "hook": "Kaybolmuş gibi hissettiğin oldu mu?",
   "music": "fact-calm",
   "factId": "mekke-bir-kez",
   "scenes": [
     {
-      "vo": "Her gün yöneldiğin şehrin adı, Kur'an'da sadece bir kez geçer.",
+      "vo": "Kaybolmuş gibi hissettiğin oldu mu?",
       "visual": {
-        "type": "hook",
-        "lines": [
-          "HER GÜN YÖNELDİĞİN",
-          "ŞEHİR"
-        ],
-        "accent": [
-          "ŞEHİR"
-        ]
+        "type": "story",
+        "set": "room-night",
+        "figure": "sitting",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Dünyanın dört bir yanında milyonlarca insan, her namazda aynı noktaya döner.",
+      "vo": "Dünyanın dört bir yanında milyonlarca insan, her gün aynı noktaya döner.",
       "visual": {
-        "type": "illustration",
-        "art": "kaaba",
-        "headline": "Dünyanın her yerinden tek yöne",
-        "sub": ""
+        "type": "story",
+        "set": "kaaba",
+        "figure": "none",
+        "place": "",
+        "lightFrom": 0,
+        "lightTo": 0,
+        "pan": "none"
       }
     },
     {
-      "vo": "Ama Mekke adı Kur'an'da yalnızca bir kez geçer; Fetih suresinde.",
+      "vo": "Ama o şehrin adı, Mekke, Kur'an'da sadece bir kez geçer.",
       "visual": {
         "type": "stat",
         "value": "1",
@@ -38,7 +40,7 @@
       }
     },
     {
-      "vo": "Bir kez de Bekke adıyla anılır.",
+      "vo": "Bir kez de Bekke adıyla.",
       "visual": {
         "type": "ayahGrid",
         "highlight": [
@@ -64,12 +66,15 @@
       }
     },
     {
-      "vo": "Ve sen her namazda, yüzünü oraya çeviriyorsun.",
+      "vo": "Ve sen her namazda yüzünü oraya çeviriyorsun. Yönünü hiç kaybetmedin.",
       "visual": {
-        "type": "text",
-        "headline": "Günde beş kez oraya dönüyorsun",
-        "kicker": "Sana",
-        "sub": ""
+        "type": "story",
+        "set": "room-dawn",
+        "figure": "sujood",
+        "place": "",
+        "lightFrom": 0.4,
+        "lightTo": 1,
+        "pan": "none"
       }
     },
     {
@@ -85,7 +90,7 @@
       }
     }
   ],
-  "caption": "Her gün yöneldiğin şehrin adı, Kur'an'da yalnızca bir kez geçer: \"Mekke\" (Fetih 48/24). 🕋\n\nBir ayette de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96)\n\nVe sen her namazda yüzünü oraya çeviriyorsun.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 — tanzil.net/#48:24\n• Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mekke",
+  "caption": "Kaybolmuş gibi hissettiğin oldu mu? 🕋\n\nDünyanın dört bir yanında milyonlarca insan her gün aynı noktaya döner. Ama \"Mekke\" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24); bir kez de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96)\n\nVe sen her namazda yüzünü oraya çeviriyorsun.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 — tanzil.net/#48:24\n• Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mekke",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",
