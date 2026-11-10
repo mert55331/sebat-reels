@@ -432,10 +432,16 @@
         "#islam",
         "#sebat"
       ],
-      "status": "approved",
-      "errors": [],
+      "status": "publish_failed",
+      "errors": [
+        {
+          "at": "2026-11-10T17:31:04.451Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        }
+      ],
       "createdAt": "2026-11-10T14:16:28.090Z",
-      "updatedAt": "2026-11-10T16:01:26.478Z",
+      "updatedAt": "2026-11-10T17:31:04.452Z",
       "factId": "bakara-282-en-uzun-ayet",
       "videoFile": "output/2026-11-10/2026-11-10-fact.mp4",
       "qc": {
@@ -580,6 +586,11 @@
       "approval": {
         "by": "kuisp",
         "at": "2026-11-10T16:01:26.475Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17905963542395096",
+        "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
       }
     }
   ]
