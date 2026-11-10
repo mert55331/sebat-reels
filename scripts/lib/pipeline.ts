@@ -117,6 +117,8 @@ export const produce = async (opts: MakeOptions): Promise<DbRecord> => {
       o = { ...o, scriptFile: q };
       rec.queueFile = relative(P.root, q).replace(/\\/g, "/");
       log(`Kuyruktan senaryo: ${rec.queueFile}`);
+      const raw = JSON.parse(readFileSync(q, "utf8"));
+      if (raw.prebuilt) return await publishPrebuilt(rec, raw, hist, s, o.date);
     }
     for (let attempt = 1; attempt <= 3 && !script; attempt++) {
       let sc: Script;
@@ -269,4 +271,54 @@ const writeReport = (rec: DbRecord, checks: CheckResult[], stills: string[], dir
   ].join("\n");
   writeFileSync(join(dir, `${rec.id}-rapor.md`), md);
   copyFileSync(join(dir, `${rec.id}-rapor.md`), join(dir, `${rec.id}-rapor.txt`));
+};
+
+// Önceden render edilmiş (eski reklam testlerinden seçilmiş) video: seslendirme/render yapılmaz,
+// metin ve medya kontrollerinden geçip doğrudan paylaşım sırasına girer.
+type Prebuilt = { kind: "ad" | "fact"; prebuilt: string; topic: string; angle: string; hook: string; lines: string[]; caption: string; hashtags: string[] };
+const publishPrebuilt = async (rec: DbRecord, p: Prebuilt, hist: DbRecord[], s: Settings, date: string): Promise<DbRecord> => {
+  const src = join(P.root, p.prebuilt);
+  const outDir = join(P.output, date);
+  mkdirSync(outDir, { recursive: true });
+  const mp4 = join(outDir, `${rec.id}.mp4`);
+  copyFileSync(src, mp4);
+  // İçerik kontrolleri için metni tek sahneli bir senaryo gibi değerlendir
+  const pseudo = {
+    kind: p.kind,
+    topic: p.topic,
+    angle: p.angle,
+    hook: p.hook,
+    scenes: [
+      ...p.lines.slice(0, -1).map((l) => ({ vo: l, visual: { type: "text" as const, headline: "", kicker: "", sub: "" } })),
+      { vo: p.lines[p.lines.length - 1], visual: { type: "cta" as const, headline: "Sebat", sub: "", button: "Sebat" } },
+      { vo: "x", visual: { type: "phone" as const, screen: "planTop" as const, headline: "", cards: [], scroll: [0, 0] } },
+    ],
+    caption: p.caption,
+    hashtags: p.hashtags,
+    sources: [],
+    factId: "",
+    music: "ad-main" as const,
+  } as Script;
+  const content = contentChecks(pseudo, hist, s, date).filter((c) => ["promises", "miracle", "repeat-hook", "repeat-angle"].includes(c.id));
+  const fake: Episode = { ...pseudo, id: rec.id, date, audio: [] };
+  const media = mediaChecks(mp4, fake, s).filter((c) => !["speech", "captions"].includes(c.id));
+  const all = [...content, ...media];
+  const sum = summarize(all);
+  Object.assign(rec, {
+    category: "Sebat reklamı (hazır video)",
+    topic: p.topic,
+    angle: p.angle,
+    hook: p.hook,
+    script: { prebuilt: p.prebuilt, lines: p.lines },
+    caption: p.caption,
+    hashtags: p.hashtags,
+    videoFile: relative(P.root, mp4).replace(/\\/g, "/"),
+    qc: { passed: sum.passed, checks: all, at: new Date().toISOString() },
+    status: !sum.passed ? "failed" : s.publishing.requireApproval ? "awaiting_approval" : "approved",
+  });
+  if (!sum.passed) addError(rec, "qc", sum.errors.map((e) => `${e.label}: ${e.detail}`).join(" | "));
+  upsert(rec);
+  writeFileSync(join(outDir, `${rec.id}-rapor.md`), [`# ${rec.id} — hazır video`, "", ...all.map((c) => `- ${c.ok ? "✅" : "❌"} ${c.label} — ${c.detail}`)].join("\n"));
+  log(sum.passed ? `✓ ${rec.id} hazır video (${rec.status})` : `✗ ${rec.id} hazır video kontrolü geçemedi`);
+  return rec;
 };

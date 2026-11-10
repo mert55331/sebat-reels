@@ -1,0 +1,25 @@
+{
+  "kind": "ad",
+  "hashtags": [
+    "#sebat",
+    "#namaz",
+    "#namazkılmak",
+    "#namazdüzeni",
+    "#alışkanlık",
+    "#66gün",
+    "#manevigelişim",
+    "#müslüman"
+  ],
+  "prebuilt": "content/queue/ad/hazir/bugun-kac-vakit-kildin.mp4",
+  "topic": "Günlük telaşta kaçan vakitler",
+  "angle": "hazir-kac-vakit",
+  "hook": "Bugün kaç vakit kıldın?",
+  "lines": [
+    "Bugün kaç vakit kıldın?",
+    "İş, okul, telaş... Günler geçiyor, vakitler kaçıyor.",
+    "Sebat, seninle birlikte bir plan kurar.",
+    "Vakit girince hatırlatır. Kaçırırsan, yargılamaz.",
+    "Sebat. Bugün, ilk adımı at."
+  ],
+  "caption": "İş, okul, telaş... Günler geçiyor, vakitler kaçıyor. ⏳\n\nSebat seninle birlikte bir plan kurar; kaçırırsan yargılamaz.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun."
+}
