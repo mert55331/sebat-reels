@@ -20,7 +20,16 @@
       }
     },
     {
-      "vo": "Ve bir sure şu sözle başladı: Allah, o kadının sözünü işitti.",
+      "vo": "Peygamberimize gelip eşinden yakındı; sonra derdini Allah'a açtı.",
+      "visual": {
+        "type": "illustration",
+        "art": "ear",
+        "headline": "Bir kadının şikâyeti",
+        "sub": ""
+      }
+    },
+    {
+      "vo": "Ve bir sure, şu sözle başladı: Allah, o kadının sözünü işitti.",
       "visual": {
         "type": "ayah",
         "ref": "58:1",
@@ -34,25 +43,26 @@
       }
     },
     {
-      "vo": "Bu sure, yirmi iki ayetinin her birinde Allah adı geçen tek sure.",
+      "vo": "Bu sure, Kur'an'daki yüz on dört sure içinde, her ayetinde Allah adı geçen tek sure.",
       "visual": {
-        "type": "text",
-        "headline": "Her ayetinde Allah adı geçen tek sure",
-        "kicker": "Az bilinen ayrıntı",
-        "sub": "Mücâdele suresi · 22 ayet"
+        "type": "surahBars",
+        "match": "allahEveryAyah",
+        "highlight": [],
+        "label": "Her ayetinde 'Allah' geçen sure",
+        "sub": "114 sure içinde tek bir altın çubuk"
       }
     },
     {
-      "vo": "Kısacık bir surede, tam kırk kez.",
+      "vo": "Yirmi iki ayetin her birinde; toplam tam kırk kez.",
       "visual": {
-        "type": "stat",
-        "value": "40",
-        "label": "kez 'Allah' adı geçiyor",
-        "sub": "114 sure kodla tek tek tarandı"
+        "type": "ayahCounts",
+        "surah": 58,
+        "word": "allah",
+        "label": "Mücâdele: ayet ayet 'Allah'"
       }
     },
     {
-      "vo": "Kimseye söyleyemediğin derdini, O da işitiyor.",
+      "vo": "Kimseye söyleyemediğin derdini, O da işitiyor. Sadece anlat.",
       "visual": {
         "type": "text",
         "headline": "O seni de işitiyor",
@@ -73,7 +83,7 @@
       }
     }
   ],
-  "caption": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. 🤍\n\nMücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; bu kısa surede toplam 40 kez geçer.\n\nKimseye söyleyemediğin derdini O da işitiyor.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Mücâdele suresi (58) — tanzil.net/#58:1\n• M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mucadile-suresi",
+  "caption": "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. 🤍\n\nMücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; bu kısa surede toplam 40 kez geçer. 114 sureyi kodla tek tek taradık.\n\nKimseye söyleyemediğin derdini O da işitiyor.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Mücâdele suresi (58) — tanzil.net/#58:1\n• M. Kâmil Yaşaroğlu, \"Mücâdile Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mucadile-suresi",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

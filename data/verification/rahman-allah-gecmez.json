@@ -11,6 +11,48 @@
       "ok": true,
       "got": 0,
       "method": "55. surede /الله|لله/ geçen ayet sayısı (alt dizi, en katı)"
+    },
+    {
+      "check": {
+        "type": "noAllahSurahs",
+        "expected": 29
+      },
+      "ok": true,
+      "got": {
+        "sayi": 29,
+        "sureler": [
+          54,
+          55,
+          56,
+          68,
+          75,
+          77,
+          78,
+          80,
+          83,
+          86,
+          89,
+          90,
+          92,
+          93,
+          94,
+          97,
+          99,
+          100,
+          101,
+          102,
+          103,
+          105,
+          106,
+          107,
+          108,
+          109,
+          111,
+          113,
+          114
+        ]
+      },
+      "method": "'Allah' kelimesi (kelime düzeyinde) hiç geçmeyen sureler"
     }
   ]
 }

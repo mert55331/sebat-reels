@@ -138,62 +138,84 @@ const ADS = [
   ], "Nereden başlayacağını bilmemek en büyük engel olabilir. 🧭\n\nSebat birkaç kısa soruyla ilk adımını ve 66 günlük yol haritanı çıkarır."),
 ];
 
-// Akış: şaşırtan bilgi → kanıt → ayetin kendi anlamındaki hikâye/mesaj → izleyiciye dokunan soru.
-// Duygu uydurulmaz: her mesaj ayetin kendi anlamına dayanır (meal özetleri Diyanet mealine uygundur).
+// Akış (35-50 sn): şaşırtan bilgi → 2D çizim/hikâye → kanıt (infografik, veriler Kur'an metninden hesaplanır)
+//                 → ayetin kendi mesajı → izleyiciye dokunan kapanış. Duygu uydurulmaz; her mesaj ayetin anlamına dayanır.
+const MERYEM_REFS = ["2:87", "2:253", "3:36", "3:37", "3:42", "3:43", "3:44", "3:45", "4:156", "4:157", "4:171", "5:17", "5:46", "5:72", "5:75", "5:78", "5:110", "5:112", "5:114", "5:116", "9:31", "19:16", "19:27", "19:34", "23:50", "33:7", "43:57", "57:27", "61:6", "61:14", "66:12"];
+const grid = (vo: string, highlight: string[], label: string, sub = "") => ({ vo, visual: { type: "ayahGrid", highlight, label, sub } });
+const bars = (vo: string, match: "noAllah" | "allahEveryAyah", label: string, sub = "") => ({ vo, visual: { type: "surahBars", match, highlight: [], label, sub } });
+const counts = (vo: string, surah: number, label: string) => ({ vo, visual: { type: "ayahCounts", surah, word: "allah", label } });
+const letters = (vo: string, ref: string, label: string) => ({ vo, visual: { type: "letters", ref, label } });
+const art = (vo: string, a: string, headline = "", sub = "") => ({ vo, visual: { type: "illustration", art: a, headline, sub } });
+const timeline = (vo: string, title: string, steps: string[]) => ({ vo, visual: { type: "timeline", title, steps } });
+
 const FACTS = [
   fact("mucadele-her-ayet", "Derdini Allah'a anlatan kadın ve Mücâdele suresi", "Kur'an'daki az bilinen ayrıntılar", [
     hook("Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı.", ["KİMSEYE", "ANLATAMADIĞI DERT"], ["DERT"]),
-    ayah("Ve bir sure şu sözle başladı: Allah, o kadının sözünü işitti.", "58:1", [0, 11], "Allah, eşi hakkında seninle tartışan ve Allah'a şikâyette bulunan kadının sözünü işitti.", "Mücâdele 58/1 · anlam"),
-    text("Bu sure, yirmi iki ayetinin her birinde Allah adı geçen tek sure.", "Her ayetinde Allah adı geçen tek sure", "Az bilinen ayrıntı", "Mücâdele suresi · 22 ayet"),
-    stat("Kısacık bir surede, tam kırk kez.", "40", "kez 'Allah' adı geçiyor", "114 sure kodla tek tek tarandı"),
-    text("Kimseye söyleyemediğin derdini, O da işitiyor.", "O seni de işitiyor", "Sana"),
-  ], "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. 🤍\n\nMücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; bu kısa surede toplam 40 kez geçer.\n\nKimseye söyleyemediğin derdini O da işitiyor.", ["#mücadelesuresi", "#dua"]),
+    art("Peygamberimize gelip eşinden yakındı; sonra derdini Allah'a açtı.", "ear", "Bir kadının şikâyeti"),
+    ayah("Ve bir sure, şu sözle başladı: Allah, o kadının sözünü işitti.", "58:1", [0, 11], "Allah, eşi hakkında seninle tartışan ve Allah'a şikâyette bulunan kadının sözünü işitti.", "Mücâdele 58/1 · anlam"),
+    bars("Bu sure, Kur'an'daki yüz on dört sure içinde, her ayetinde Allah adı geçen tek sure.", "allahEveryAyah", "Her ayetinde 'Allah' geçen sure", "114 sure içinde tek bir altın çubuk"),
+    counts("Yirmi iki ayetin her birinde; toplam tam kırk kez.", 58, "Mücâdele: ayet ayet 'Allah'"),
+    text("Kimseye söyleyemediğin derdini, O da işitiyor. Sadece anlat.", "O seni de işitiyor", "Sana"),
+  ], "Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure \"Allah o kadının sözünü işitti\" diye başladı. 🤍\n\nMücâdele suresi, 22 ayetinin her birinde \"Allah\" adı geçen tek suredir; bu kısa surede toplam 40 kez geçer. 114 sureyi kodla tek tek taradık.\n\nKimseye söyleyemediğin derdini O da işitiyor.", ["#mücadelesuresi", "#dua"]),
   fact("meryem-34", "Hz. Meryem: unutulmak isteyen, unutulmayan", "Az bilinen isim ayrıntıları", [
     hook("Kur'an'da adıyla anılan tek kadın, en zor anında şöyle dedi:", ["ADIYLA ANILAN", "TEK KADIN"], ["TEK"]),
+    art("Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.", "palm", "Bir hurma ağacının dibinde", "Meryem 19/22-23"),
     ayah("Keşke bundan önce ölseydim de unutulup gitseydim.", "19:23", [5, 13], "Keşke bundan önce ölseydim de unutulup gitseydim!", "Meryem 19/23 · anlam"),
     text("Bu söz, Hz. İsa'nın annesi Hz. Meryem'e ait.", "Hz. Meryem", "Kim söyledi?", "Hz. İsa'nın annesi"),
-    stat("Unutulmak isteyen o kadının adı, Kur'an'da tam otuz dört kez geçer.", "34", "kez adı geçiyor", "Bir sure de onun adını taşır"),
+    stat("Unutulmak isteyen o kadının adı, Kur'an'da tam otuz dört kez geçer.", "34", "kez adı geçiyor", "19. sure de onun adını taşır"),
+    grid("Otuz bir ayette, on iki farklı surede; Kur'an'ın dört bir yanında.", MERYEM_REFS, "Adının geçtiği ayetler", "Her nokta bir ayet"),
     text("Bazen unutulduğunu sandığın an, en çok hatırlandığın andır.", "Unutulmadın", "Sana"),
-  ], "Kur'an'da adıyla anılan tek kadın Hz. Meryem, en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). 🤍\n\nOysa adı Kur'an'da tam 34 kez geçer ve 19. sure onun adını taşır.\n\nBazen unutulduğunu sandığın an, en çok hatırlandığın andır.", ["#hzmeryem"]),
+  ], "Kur'an'da adıyla anılan tek kadın Hz. Meryem, en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). 🤍\n\nOysa adı Kur'an'da tam 34 kez, 31 ayette ve 12 farklı surede geçer; 19. sure de onun adını taşır.\n\nBazen unutulduğunu sandığın an, en çok hatırlandığın andır.", ["#hzmeryem"]),
   fact("zeyd-tek-sahabi", "Adı Kur'an'da geçen tek sahabi bir zamanlar köleydi", "İslam tarihi", [
     hook("Kur'an'da adı geçen tek sahabi, bir zamanlar köleydi.", ["ADI GEÇEN TEK SAHABİ", "BİR ZAMANLAR KÖLEYDİ"], ["KÖLEYDİ"]),
-    text("Zeyd bin Hârise; Peygamberimiz onu azat etti ve evlat edindi.", "Zeyd bin Hârise", "Kim?", "Azat edilip evlat edinilen genç"),
-    ayah("Ayette ondan, Allah'ın nimet verdiği ve senin iyilik ettiğin kişi diye söz edilir.", "33:37", [0, 8], "Allah'ın nimet verdiği, senin de iyilik ettiğin kişiye…", "Ahzâb 33/37 · anlam"),
-    stat("Binlerce sahabe içinde, adı Kur'an'a geçen tek kişi o oldu.", "1", "sahabi: Zeyd bin Hârise", "Ahzâb 33/37"),
+    art("Henüz çocukken kaçırıldı ve Ukâz panayırında köle olarak satıldı.", "chain", "Çocukken kaçırıldı", "Zeyd bin Hârise"),
+    timeline("Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldi; ama Zeyd, Peygamberimizin yanında kalmayı seçti.", "Zeyd bin Hârise", ["Hz. Hatice'ye hediye edildi", "Peygamberimize verildi", "Babası onu almaya geldi", "O, Peygamberimizi seçti"]),
+    text("Peygamberimiz onu azat etti ve evlat edindi.", "Azat edildi, evlat edinildi", "Sonra"),
+    ayah("Ve adı, Kur'an'a geçen tek sahabe adı oldu; ayette ondan, Allah'ın nimet verdiği kişi diye söz edilir.", "33:37", [0, 8], "Allah'ın nimet verdiği, senin de iyilik ettiğin kişiye…", "Ahzâb 33/37 · anlam"),
     text("Allah katında üstünlük; soyda, makamda değil, takvadadır.", "Değer soyda değil, takvada", "Sana", "Hucurât 49/13"),
-  ], "Kur'an'da adı geçen tek sahabi Zeyd bin Hârise, bir zamanlar köleydi. 📜\n\nPeygamberimiz onu azat etti ve evlat edindi; Ahzâb 33/37'de ondan \"Allah'ın nimet verdiği, senin de iyilik ettiğin kişi\" diye söz edilir.\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)", ["#sahabe", "#islamtarihi"]),
+  ], "Kur'an'da adı geçen tek sahabi Zeyd bin Hârise, bir zamanlar köleydi. 📜\n\nÇocukken kaçırılıp Ukâz panayırında satıldı; Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldiğinde, Zeyd Peygamberimizin yanında kalmayı seçti. Peygamberimiz onu azat etti ve evlat edindi. Ahzâb 33/37'de ondan \"Allah'ın nimet verdiği, senin de iyilik ettiğin kişi\" diye söz edilir.\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)", ["#sahabe", "#islamtarihi"]),
   fact("rahman-allah-gecmez", "Rahmân suresi: 'Allah' kelimesi yok, nimetler var", "Kur'an'daki az bilinen ayrıntılar", [
     hook("Bu surede Allah kelimesi bir kez bile geçmez.", ["BU SUREDE", "'ALLAH' KELİMESİ", "HİÇ GEÇMEZ"], ["HİÇ"]),
     ayah("Rahmân suresi; adı, Allah'ın güzel isimlerinden biri.", "55:1", [0, 1], "Er-Rahmân (Çok merhametli olan).", "Rahmân 55/1 · anlam"),
     stat("Yetmiş sekiz ayet; ama Allah kelimesi bir kez bile yok.", "0", "kez 'Allah' kelimesi", "78 ayet kodla tek tek tarandı"),
-    ayah("Onun yerine otuz bir kez şu soru tekrar eder: Rabbinizin hangi nimetini yalanlayabilirsiniz?", "55:13", [0, 4], "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?", "31 kez tekrar eder"),
+    bars("Kur'an'da böyle tam yirmi dokuz sure var.", "noAllah", "'Allah' kelimesi geçmeyen sureler", "Altın çubuklar · 114 sure"),
+    list("Bunun yerine sure; Kur'an'ı öğretmeyi, konuşmayı, güneşi, ayı ve denizleri tek tek sayar.", "Surede sayılan nimetlerden", ["Kur'an'ı öğretmesi", "Konuşmayı öğretmesi", "Güneş ve ay", "Denizler, inci ve mercan"]),
+    ayah("Ve araya otuz bir kez şu soruyu koyar: Rabbinizin hangi nimetini yalanlayabilirsiniz?", "55:13", [0, 4], "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?", "31 kez tekrar eder"),
     text("Peki sen bugün, kaç nimeti fark ettin?", "Bugün kaç nimeti fark ettin?", "Sana"),
-  ], "Rahmân suresinde \"Allah\" kelimesi bir kez bile geçmez. 🌸\n\nOnun yerine sure nimetleri tek tek sayar ve 31 kez aynı soruyu sorar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nPeki sen bugün kaç nimeti fark ettin?", ["#rahmansuresi", "#şükür"]),
+  ], "Rahmân suresinde \"Allah\" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. 🌸\n\nBunun yerine sure, Kur'an'ı ve konuşmayı öğretmesinden güneşe, aya ve denizlere kadar nimetleri tek tek sayar; araya 31 kez aynı soruyu koyar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nPeki sen bugün kaç nimeti fark ettin?", ["#rahmansuresi", "#şükür"]),
   fact("ramazan-tek-ay", "Adı geçen tek ay ve o ayetteki cümle", "Kur'an'daki az bilinen ayrıntılar", [
     hook("On iki aydan sadece birinin adı Kur'an'da geçer.", ["12 AYDAN", "SADECE BİRİ"], ["BİRİ"]),
+    art("Ne Recep geçer, ne Şaban; Kur'an'da adı geçen tek bir ay var.", "crescent", "Tek bir ay"),
     ayah("O ay Ramazan; Kur'an'ın indirildiği ay olarak.", "2:185", [0, 6], "Ramazan ayı, içinde Kur'an'ın indirildiği aydır.", "Bakara 2/185 · anlam"),
+    grid("Altı bin iki yüz otuz altı ayetin içinde, adı sadece bu ayette geçer.", ["2:185"], "6236 ayet içinde tek bir yer", "Her nokta bir ayet"),
     ayah("Ve aynı ayette şu cümle var: Allah sizin için kolaylık ister, zorluk istemez.", "2:185", [27, 35], "Allah sizin için kolaylık ister, zorluk istemez.", "Aynı ayetten"),
     text("Zorlandığın her an, bu cümleyi hatırla.", "Zorlandığında bunu hatırla", "Sana"),
-  ], "Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara 2/185'te geçer. 🌙\n\nVe aynı ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bu cümleyi hatırla.", ["#ramazan"]),
+  ], "Kur'an'da adı geçen tek ay Ramazan'dır; adı 6.236 ayet içinde yalnızca bir kez, Bakara 2/185'te geçer. 🌙\n\nVe aynı ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bu cümleyi hatırla.", ["#ramazan"]),
   fact("28-harf-iki-ayet", "28 harfin buluştuğu ayet secde edenleri anlatır", "Kur'an'ın dilsel özellikleri", [
     hook("Arap alfabesinin bütün harfleri, sadece iki ayette bir araya gelir.", ["28 HARFİN", "HEPSİ", "TEK AYETTE"], ["28"]),
-    stat("Altı bin iki yüz otuz altı ayet içinde, sadece iki.", "2", "ayet, 6236 ayet içinde", "Kodla tek tek tarandı"),
-    ayah("Biri Fetih suresinin son ayeti ve secde edenleri anlatır: yüzlerinde secde izi vardır.", "48:29", [18, 24], "Yüzlerinde secde izinden nişanları vardır.", "Fetih 48/29 · anlam"),
-    text("Bütün harflerin buluştuğu ayet, secde eden insanları anlatıyor.", "Bütün harfler, secde edenler için", "Düşündürücü"),
+    grid("Altı bin iki yüz otuz altı ayeti tek tek taradık; sadece iki tanesi parlıyor.", ["3:154", "48:29"], "6236 ayet, tek tek tarandı", "Her nokta bir ayet"),
+    letters("Biri Fetih suresinin son ayeti; yirmi sekiz harfin hepsi bu ayette.", "48:29", "Fetih 48/29: 28 harf"),
+    text("Diğeri ise Âl-i İmrân suresinin yüz elli dördüncü ayeti.", "Âl-i İmrân 3/154", "İkinci ayet"),
+    art("Ve bütün harflerin buluştuğu Fetih ayeti, secde eden insanları anlatır.", "mat", "Secde edenler"),
+    ayah("Yüzlerinde secde izinden nişanları vardır.", "48:29", [18, 24], "Yüzlerinde secde izinden nişanları vardır.", "Fetih 48/29 · anlam"),
     text("Peki senin bugün, alnın secdeye değdi mi?", "Bugün secdeye kapandın mı?", "Sana"),
-  ], "Arap alfabesinin 28 harfinin tamamı yalnızca iki ayette bir araya gelir: Âl-i İmrân 3/154 ve Fetih 48/29. 🔤\n\nFetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nPeki senin bugün alnın secdeye değdi mi?", ["#secde", "#namaz"]),
+  ], "Arap alfabesinin 28 harfinin tamamı yalnızca iki ayette bir araya gelir: Âl-i İmrân 3/154 ve Fetih 48/29. 🔤 6.236 ayeti kodla tek tek taradık.\n\nFetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nPeki senin bugün alnın secdeye değdi mi?", ["#secde", "#namaz"]),
   fact("mekke-bir-kez", "Her gün yöneldiğin şehrin adı bir kez geçer", "İslam tarihi", [
     hook("Her gün yöneldiğin şehrin adı, Kur'an'da sadece bir kez geçer.", ["HER GÜN YÖNELDİĞİN", "ŞEHİR"], ["ŞEHİR"]),
-    stat("Mekke adı yalnızca bir kez geçer; Fetih suresinde.", "1", "kez: Fetih 48/24"),
-    ayah("Bir ayette ise Bekke diye anılır: İnsanlar için kurulan ilk ev oradadır.", "3:96", [0, 10], "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek ve âlemlere yol gösteren evdir.", "Âl-i İmrân 3/96 · anlam"),
+    art("Dünyanın dört bir yanında milyonlarca insan, her namazda aynı noktaya döner.", "kaaba", "Dünyanın her yerinden tek yöne"),
+    stat("Ama Mekke adı Kur'an'da yalnızca bir kez geçer; Fetih suresinde.", "1", "kez: Fetih 48/24"),
+    grid("Bir kez de Bekke adıyla anılır.", ["3:96", "48:24"], "Mekke ve Bekke", "6236 ayet içinde iki nokta"),
+    ayah("İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.", "3:96", [0, 10], "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek ve âlemlere yol gösteren evdir.", "Âl-i İmrân 3/96 · anlam"),
     text("Ve sen her namazda, yüzünü oraya çeviriyorsun.", "Günde beş kez oraya dönüyorsun", "Sana"),
-  ], "\"Mekke\" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24); bir ayette de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96) 🕋\n\nVe sen her namazda yüzünü oraya çeviriyorsun.", ["#mekke", "#kabe"]),
+  ], "Her gün yöneldiğin şehrin adı, Kur'an'da yalnızca bir kez geçer: \"Mekke\" (Fetih 48/24). 🕋\n\nBir ayette de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96)\n\nVe sen her namazda yüzünü oraya çeviriyorsun.", ["#mekke", "#kabe"]),
   fact("ebu-leheb-amca", "Peygamberin amcası bile: mal da akrabalık da yetmedi", "İslam tarihi", [
     hook("Peygamberimizin öz amcasının adı Kur'an'da geçer; ama övgüyle değil.", ["ÖZ AMCASININ", "ADI KUR'AN'DA"], ["AMCASININ"]),
-    text("Ebû Leheb; Peygamberimizin amcası ve ona en sert karşı çıkanlardan biri.", "Ebû Leheb", "Kim?"),
-    ayah("Ayet şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.", "111:2", [0, 6], "Ne malı ona fayda verdi, ne de kazandıkları.", "Tebbet 111/2 · anlam"),
+    text("Ebû Leheb; Peygamberimizin amcası, ama ona en sert karşı çıkanlardan biri.", "Ebû Leheb", "Kim?"),
+    ayah("Bir sure, onun adıyla başlar: Ebû Leheb'in iki eli kurusun.", "111:1", [0, 5], "Ebû Leheb'in iki eli kurusun; kurudu da.", "Tebbet 111/1 · anlam"),
+    text("Vahiy sırasına göre, bir müşrikin adıyla anıldığı ilk ayetler bunlardır.", "Adıyla anılan ilk müşrik", "Tarihî not", "Vahiy sırasına göre"),
+    ayah("Ve şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.", "111:2", [0, 6], "Ne malı ona fayda verdi, ne de kazandıkları.", "Tebbet 111/2 · anlam"),
     text("Peygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.", "Asıl olan kalpteki iman", "Sana"),
-  ], "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜\n\nTebbet suresi onun hakkındadır: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nPeygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.", ["#tebbetsuresi"]),
+  ], "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜\n\nTebbet suresi onun adıyla başlar ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nPeygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.", ["#tebbetsuresi"]),
 ];
 
 const write = (kind: string, list: unknown[]) => {

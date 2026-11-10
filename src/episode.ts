@@ -79,7 +79,49 @@ const Sources = z.object({
   badge: z.string().default("Doğrulanmış bilgi"),
 });
 
-export const Visual = z.discriminatedUnion("type", [Hook, Streak, Phone, Stat, Ayah, Mushaf, Text, List, Cta, Sources]);
+// ---------- İnfografikler: veriler yazar tarafından değil, pipeline tarafından Kur'an metninden hesaplanır ----------
+const AyahGrid = z.object({
+  type: z.literal("ayahGrid"),
+  highlight: z.array(z.string().regex(/^\d{1,3}:\d{1,3}$/)).max(40).describe("Parlatılacak ayetler"),
+  label: z.string(),
+  sub: z.string().default(""),
+  idx: z.array(z.number()).default([]).describe("Pipeline doldurur"),
+  total: z.number().default(0),
+});
+const SurahBars = z.object({
+  type: z.literal("surahBars"),
+  highlight: z.array(z.number().int().min(1).max(114)).default([]).describe("Vurgulanacak sureler (boşsa 'match' kullanılır)"),
+  match: z.enum(["", "noAllah", "allahEveryAyah"]).default("").describe("Vurgulanacak sureleri Kur'an'dan hesapla"),
+  label: z.string(),
+  sub: z.string().default(""),
+  lengths: z.array(z.number()).default([]),
+});
+const AyahCounts = z.object({
+  type: z.literal("ayahCounts"),
+  surah: z.number().int().min(1).max(114),
+  word: z.enum(["allah"]).default("allah"),
+  label: z.string(),
+  counts: z.array(z.number()).default([]),
+});
+const Letters = z.object({
+  type: z.literal("letters"),
+  ref: z.string().regex(/^\d{1,3}:\d{1,3}$/),
+  label: z.string(),
+  found: z.array(z.boolean()).default([]),
+});
+const Illustration = z.object({
+  type: z.literal("illustration"),
+  art: z.enum(["palm", "kaaba", "crescent", "mat", "book", "chain", "ear"]),
+  headline: z.string().default(""),
+  sub: z.string().default(""),
+});
+const Timeline = z.object({
+  type: z.literal("timeline"),
+  title: z.string().default(""),
+  steps: z.array(z.string()).min(2).max(5),
+});
+
+export const Visual = z.discriminatedUnion("type", [Hook, Streak, Phone, Stat, Ayah, Mushaf, Text, List, Cta, Sources, AyahGrid, SurahBars, AyahCounts, Letters, Illustration, Timeline]);
 export type Visual = z.infer<typeof Visual>;
 
 export const SceneSpec = z.object({
@@ -93,7 +135,7 @@ export const Script = z.object({
   topic: z.string(),
   angle: z.string().describe("Reklamda kullanılan açı veya bilginin kategorisi"),
   hook: z.string().describe("İlk 2 saniyede söylenen cümle"),
-  scenes: z.array(SceneSpec).min(4).max(9),
+  scenes: z.array(SceneSpec).min(4).max(12),
   caption: z.string().describe("Instagram açıklaması (kaynaklar fact videosunda burada da yer alır)"),
   hashtags: z.array(z.string()).min(3).max(12),
   sources: z

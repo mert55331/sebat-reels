@@ -4,7 +4,7 @@
 // Bir kontrol başarısız olursa kaydın durumu 'failed' olur ve o bilgi videoya giremez.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { allAyahs, ayahText, letters, surahs, words } from "./lib/quran";
+import { allAyahs, allahCount, ayahText, letters, surahs, words } from "./lib/quran";
 import { P } from "./lib/paths";
 
 type Check = { type: string; expected?: unknown; pattern?: string; page?: number; surah?: number; text?: string };
@@ -88,6 +88,10 @@ const run = (c: Check): { ok: boolean; got: unknown; method: string } => {
     case "phrase": {
       const refs = allAyahs(ED).filter((a) => a.text.includes(c.text!)).map((a) => a.ref);
       return { ok: JSON.stringify(refs) === JSON.stringify(c.expected), got: refs, method: `"${c.text}" ifadesinin geçtiği ayetler` };
+    }
+    case "noAllahSurahs": {
+      const list = surahs(ED).map((s) => s.number).filter((n) => surahs(ED)[n - 1].ayahs.every((_, i) => allahCount(ayahText(`${n}:${i + 1}`, ED).text) === 0));
+      return { ok: list.length === c.expected, got: { sayi: list.length, sureler: list }, method: "'Allah' kelimesi (kelime düzeyinde) hiç geçmeyen sureler" };
     }
     case "countToken":
     case "report": {

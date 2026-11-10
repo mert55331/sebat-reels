@@ -20,6 +20,15 @@
       }
     },
     {
+      "vo": "Ne Recep geçer, ne Şaban; Kur'an'da adı geçen tek bir ay var.",
+      "visual": {
+        "type": "illustration",
+        "art": "crescent",
+        "headline": "Tek bir ay",
+        "sub": ""
+      }
+    },
+    {
       "vo": "O ay Ramazan; Kur'an'ın indirildiği ay olarak.",
       "visual": {
         "type": "ayah",
@@ -31,6 +40,17 @@
         "arabic": "",
         "meaning": "Ramazan ayı, içinde Kur'an'ın indirildiği aydır.",
         "label": "Bakara 2/185 · anlam"
+      }
+    },
+    {
+      "vo": "Altı bin iki yüz otuz altı ayetin içinde, adı sadece bu ayette geçer.",
+      "visual": {
+        "type": "ayahGrid",
+        "highlight": [
+          "2:185"
+        ],
+        "label": "6236 ayet içinde tek bir yer",
+        "sub": "Her nokta bir ayet"
       }
     },
     {
@@ -69,7 +89,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara 2/185'te geçer. 🌙\n\nVe aynı ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bu cümleyi hatırla.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
+  "caption": "Kur'an'da adı geçen tek ay Ramazan'dır; adı 6.236 ayet içinde yalnızca bir kez, Bakara 2/185'te geçer. 🌙\n\nVe aynı ayette şu cümle vardır: \"Allah sizin için kolaylık ister, zorluk istemez.\"\n\nZorlandığın her an bu cümleyi hatırla.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Bakara 2/185 — tanzil.net/#2:185\n• Hacı Mehmet Günay, \"Ramazan\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ramazan",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

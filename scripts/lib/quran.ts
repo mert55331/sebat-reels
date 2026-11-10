@@ -61,3 +61,8 @@ export const allAyahs = (ed: Edition = "quran-simple-clean") => {
     }
   return out;
 };
+
+// "Allah" kelimesini kelime düzeyinde say (ön ekler: و ف ب ل ت أ; "Allahümme" dahil).
+// Alt dizi araması yanlıştır: "اللهب" (alev) ve "للهدى" (hidayet için) da "الله" içerir.
+export const ALLAH_WORD = /^[وفبلتأ]{0,3}(الله|لله)م?$/;
+export const allahCount = (text: string) => text.split(/\s+/).filter((w) => ALLAH_WORD.test(w)).length;

@@ -44,7 +44,30 @@
       }
     },
     {
-      "vo": "Onun yerine otuz bir kez şu soru tekrar eder: Rabbinizin hangi nimetini yalanlayabilirsiniz?",
+      "vo": "Kur'an'da böyle tam yirmi dokuz sure var.",
+      "visual": {
+        "type": "surahBars",
+        "match": "noAllah",
+        "highlight": [],
+        "label": "'Allah' kelimesi geçmeyen sureler",
+        "sub": "Altın çubuklar · 114 sure"
+      }
+    },
+    {
+      "vo": "Bunun yerine sure; Kur'an'ı öğretmeyi, konuşmayı, güneşi, ayı ve denizleri tek tek sayar.",
+      "visual": {
+        "type": "list",
+        "title": "Surede sayılan nimetlerden",
+        "items": [
+          "Kur'an'ı öğretmesi",
+          "Konuşmayı öğretmesi",
+          "Güneş ve ay",
+          "Denizler, inci ve mercan"
+        ]
+      }
+    },
+    {
+      "vo": "Ve araya otuz bir kez şu soruyu koyar: Rabbinizin hangi nimetini yalanlayabilirsiniz?",
       "visual": {
         "type": "ayah",
         "ref": "55:13",
@@ -78,7 +101,7 @@
       }
     }
   ],
-  "caption": "Rahmân suresinde \"Allah\" kelimesi bir kez bile geçmez. 🌸\n\nOnun yerine sure nimetleri tek tek sayar ve 31 kez aynı soruyu sorar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nPeki sen bugün kaç nimeti fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
+  "caption": "Rahmân suresinde \"Allah\" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. 🌸\n\nBunun yerine sure, Kur'an'ı ve konuşmayı öğretmesinden güneşe, aya ve denizlere kadar nimetleri tek tek sayar; araya 31 kez aynı soruyu koyar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nPeki sen bugün kaç nimeti fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

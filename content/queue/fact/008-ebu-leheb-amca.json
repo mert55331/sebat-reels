@@ -20,7 +20,7 @@
       }
     },
     {
-      "vo": "Ebû Leheb; Peygamberimizin amcası ve ona en sert karşı çıkanlardan biri.",
+      "vo": "Ebû Leheb; Peygamberimizin amcası, ama ona en sert karşı çıkanlardan biri.",
       "visual": {
         "type": "text",
         "headline": "Ebû Leheb",
@@ -29,7 +29,30 @@
       }
     },
     {
-      "vo": "Ayet şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.",
+      "vo": "Bir sure, onun adıyla başlar: Ebû Leheb'in iki eli kurusun.",
+      "visual": {
+        "type": "ayah",
+        "ref": "111:1",
+        "words": [
+          0,
+          5
+        ],
+        "arabic": "",
+        "meaning": "Ebû Leheb'in iki eli kurusun; kurudu da.",
+        "label": "Tebbet 111/1 · anlam"
+      }
+    },
+    {
+      "vo": "Vahiy sırasına göre, bir müşrikin adıyla anıldığı ilk ayetler bunlardır.",
+      "visual": {
+        "type": "text",
+        "headline": "Adıyla anılan ilk müşrik",
+        "kicker": "Tarihî not",
+        "sub": "Vahiy sırasına göre"
+      }
+    },
+    {
+      "vo": "Ve şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.",
       "visual": {
         "type": "ayah",
         "ref": "111:2",
@@ -65,7 +88,7 @@
       }
     }
   ],
-  "caption": "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜\n\nTebbet suresi onun hakkındadır: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nPeygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
+  "caption": "Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜\n\nTebbet suresi onun adıyla başlar ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nPeygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

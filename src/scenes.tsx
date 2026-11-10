@@ -3,6 +3,7 @@ import type { Visual } from "./episode";
 import { Flash, LightSweep, Logo, shake, SlamWord, sp, isKey } from "./fx";
 import { C, clamp, easeInOut, easeOut, fontFamily, goldGradient, gradText, priGradient, quranFont, SAFE, serif } from "./theme";
 import { FPS, TimedScene, wordAt } from "./timing";
+import { AyahCountsScene, AyahGridScene, IllustrationScene, LettersScene, SurahBarsScene, TimelineScene } from "./infographics";
 
 type Kind = "ad" | "fact";
 type P<T extends Visual["type"]> = { v: Extract<Visual, { type: T }>; s: TimedScene; kind: Kind };
@@ -740,6 +741,18 @@ export const SceneView: React.FC<{ v: Visual; s: TimedScene; kind: Kind }> = ({ 
       return <CtaScene v={v} s={s} kind={kind} />;
     case "sources":
       return <SourcesScene v={v} s={s} kind={kind} />;
+    case "ayahGrid":
+      return <AyahGridScene v={v} s={s} />;
+    case "surahBars":
+      return <SurahBarsScene v={v} s={s} />;
+    case "ayahCounts":
+      return <AyahCountsScene v={v} s={s} />;
+    case "letters":
+      return <LettersScene v={v} s={s} />;
+    case "illustration":
+      return <IllustrationScene v={v} s={s} />;
+    case "timeline":
+      return <TimelineScene v={v} s={s} />;
   }
 };
 

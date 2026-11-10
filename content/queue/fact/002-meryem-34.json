@@ -20,6 +20,15 @@
       }
     },
     {
+      "vo": "Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.",
+      "visual": {
+        "type": "illustration",
+        "art": "palm",
+        "headline": "Bir hurma ağacının dibinde",
+        "sub": "Meryem 19/22-23"
+      }
+    },
+    {
       "vo": "Keşke bundan önce ölseydim de unutulup gitseydim.",
       "visual": {
         "type": "ayah",
@@ -48,7 +57,48 @@
         "type": "stat",
         "value": "34",
         "label": "kez adı geçiyor",
-        "sub": "Bir sure de onun adını taşır"
+        "sub": "19. sure de onun adını taşır"
+      }
+    },
+    {
+      "vo": "Otuz bir ayette, on iki farklı surede; Kur'an'ın dört bir yanında.",
+      "visual": {
+        "type": "ayahGrid",
+        "highlight": [
+          "2:87",
+          "2:253",
+          "3:36",
+          "3:37",
+          "3:42",
+          "3:43",
+          "3:44",
+          "3:45",
+          "4:156",
+          "4:157",
+          "4:171",
+          "5:17",
+          "5:46",
+          "5:72",
+          "5:75",
+          "5:78",
+          "5:110",
+          "5:112",
+          "5:114",
+          "5:116",
+          "9:31",
+          "19:16",
+          "19:27",
+          "19:34",
+          "23:50",
+          "33:7",
+          "43:57",
+          "57:27",
+          "61:6",
+          "61:14",
+          "66:12"
+        ],
+        "label": "Adının geçtiği ayetler",
+        "sub": "Her nokta bir ayet"
       }
     },
     {
@@ -73,7 +123,7 @@
       }
     }
   ],
-  "caption": "Kur'an'da adıyla anılan tek kadın Hz. Meryem, en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). 🤍\n\nOysa adı Kur'an'da tam 34 kez geçer ve 19. sure onun adını taşır.\n\nBazen unutulduğunu sandığın an, en çok hatırlandığın andır.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
+  "caption": "Kur'an'da adıyla anılan tek kadın Hz. Meryem, en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). 🤍\n\nOysa adı Kur'an'da tam 34 kez, 31 ayette ve 12 farklı surede geçer; 19. sure de onun adını taşır.\n\nBazen unutulduğunu sandığın an, en çok hatırlandığın andır.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
   "hashtags": [
     "#kuran",
     "#kuranıkerim",

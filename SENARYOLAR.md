@@ -210,15 +210,17 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı.**  
    _Ekranda: KİMSEYE / ANLATAMADIĞI DERT_
-2. **Ve bir sure şu sözle başladı: Allah, o kadının sözünü işitti.**  
+2. **Peygamberimize gelip eşinden yakındı; sonra derdini Allah'a açtı.**  
+   _illustration_
+3. **Ve bir sure, şu sözle başladı: Allah, o kadının sözünü işitti.**  
    _Ayet (58:1): "Allah, eşi hakkında seninle tartışan ve Allah'a şikâyette bulunan kadının sözünü işitti."_
-3. **Bu sure, yirmi iki ayetinin her birinde Allah adı geçen tek sure.**  
-   _Yazı: "Her ayetinde Allah adı geçen tek sure"_
-4. **Kısacık bir surede, tam kırk kez.**  
-   _Büyük sayı: 40 — kez 'Allah' adı geçiyor_
-5. **Kimseye söyleyemediğin derdini, O da işitiyor.**  
+4. **Bu sure, Kur'an'daki yüz on dört sure içinde, her ayetinde Allah adı geçen tek sure.**  
+   _surahBars_
+5. **Yirmi iki ayetin her birinde; toplam tam kırk kez.**  
+   _ayahCounts_
+6. **Kimseye söyleyemediğin derdini, O da işitiyor. Sadece anlat.**  
    _Yazı: "O seni de işitiyor"_
-6. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+7. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Mücâdele suresi (58) · TDV İslâm Ansiklopedisi · Mücâdile Sûresi_
 
 **Açıklama:** Bir kadın, kimseye anlatamadığı derdini Allah'a anlattı; ve bir sure "Allah o kadının sözünü işitti" diye başladı. 🤍
@@ -229,15 +231,19 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **Kur'an'da adıyla anılan tek kadın, en zor anında şöyle dedi:**  
    _Ekranda: ADIYLA ANILAN / TEK KADIN_
-2. **Keşke bundan önce ölseydim de unutulup gitseydim.**  
+2. **Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.**  
+   _illustration_
+3. **Keşke bundan önce ölseydim de unutulup gitseydim.**  
    _Ayet (19:23): "Keşke bundan önce ölseydim de unutulup gitseydim!"_
-3. **Bu söz, Hz. İsa'nın annesi Hz. Meryem'e ait.**  
+4. **Bu söz, Hz. İsa'nın annesi Hz. Meryem'e ait.**  
    _Yazı: "Hz. Meryem"_
-4. **Unutulmak isteyen o kadının adı, Kur'an'da tam otuz dört kez geçer.**  
+5. **Unutulmak isteyen o kadının adı, Kur'an'da tam otuz dört kez geçer.**  
    _Büyük sayı: 34 — kez adı geçiyor_
-5. **Bazen unutulduğunu sandığın an, en çok hatırlandığın andır.**  
+6. **Otuz bir ayette, on iki farklı surede; Kur'an'ın dört bir yanında.**  
+   _ayahGrid_
+7. **Bazen unutulduğunu sandığın an, en çok hatırlandığın andır.**  
    _Yazı: "Unutulmadın"_
-6. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+8. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim (Tanzil metni) · TDV İslâm Ansiklopedisi · Meryem_
 
 **Açıklama:** Kur'an'da adıyla anılan tek kadın Hz. Meryem, en zor anında "Keşke bundan önce ölseydim de unutulup gitseydim" dedi (Meryem 19/23). 🤍
@@ -248,15 +254,17 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **Kur'an'da adı geçen tek sahabi, bir zamanlar köleydi.**  
    _Ekranda: ADI GEÇEN TEK SAHABİ / BİR ZAMANLAR KÖLEYDİ_
-2. **Zeyd bin Hârise; Peygamberimiz onu azat etti ve evlat edindi.**  
-   _Yazı: "Zeyd bin Hârise"_
-3. **Ayette ondan, Allah'ın nimet verdiği ve senin iyilik ettiğin kişi diye söz edilir.**  
+2. **Henüz çocukken kaçırıldı ve Ukâz panayırında köle olarak satıldı.**  
+   _illustration_
+3. **Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldi; ama Zeyd, Peygamberimizin yanında kalmayı seçti.**  
+   _timeline_
+4. **Peygamberimiz onu azat etti ve evlat edindi.**  
+   _Yazı: "Azat edildi, evlat edinildi"_
+5. **Ve adı, Kur'an'a geçen tek sahabe adı oldu; ayette ondan, Allah'ın nimet verdiği kişi diye söz edilir.**  
    _Ayet (33:37): "Allah'ın nimet verdiği, senin de iyilik ettiğin kişiye…"_
-4. **Binlerce sahabe içinde, adı Kur'an'a geçen tek kişi o oldu.**  
-   _Büyük sayı: 1 — sahabi: Zeyd bin Hârise_
-5. **Allah katında üstünlük; soyda, makamda değil, takvadadır.**  
+6. **Allah katında üstünlük; soyda, makamda değil, takvadadır.**  
    _Yazı: "Değer soyda değil, takvada"_
-6. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+7. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Ahzâb 33/37 · TDV İslâm Ansiklopedisi · Zeyd b. Hârise_
 
 **Açıklama:** Kur'an'da adı geçen tek sahabi Zeyd bin Hârise, bir zamanlar köleydi. 📜
@@ -271,14 +279,18 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
    _Ayet (55:1): "Er-Rahmân (Çok merhametli olan)."_
 3. **Yetmiş sekiz ayet; ama Allah kelimesi bir kez bile yok.**  
    _Büyük sayı: 0 — kez 'Allah' kelimesi_
-4. **Onun yerine otuz bir kez şu soru tekrar eder: Rabbinizin hangi nimetini yalanlayabilirsiniz?**  
+4. **Kur'an'da böyle tam yirmi dokuz sure var.**  
+   _surahBars_
+5. **Bunun yerine sure; Kur'an'ı öğretmeyi, konuşmayı, güneşi, ayı ve denizleri tek tek sayar.**  
+   _Liste: Kur'an'ı öğretmesi · Konuşmayı öğretmesi · Güneş ve ay · Denizler, inci ve mercan_
+6. **Ve araya otuz bir kez şu soruyu koyar: Rabbinizin hangi nimetini yalanlayabilirsiniz?**  
    _Ayet (55:13): "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?"_
-5. **Peki sen bugün, kaç nimeti fark ettin?**  
+7. **Peki sen bugün, kaç nimeti fark ettin?**  
    _Yazı: "Bugün kaç nimeti fark ettin?"_
-6. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+8. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Rahmân suresi (55)_
 
-**Açıklama:** Rahmân suresinde "Allah" kelimesi bir kez bile geçmez. 🌸
+**Açıklama:** Rahmân suresinde "Allah" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. 🌸
 
 ---
 
@@ -286,16 +298,20 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **On iki aydan sadece birinin adı Kur'an'da geçer.**  
    _Ekranda: 12 AYDAN / SADECE BİRİ_
-2. **O ay Ramazan; Kur'an'ın indirildiği ay olarak.**  
+2. **Ne Recep geçer, ne Şaban; Kur'an'da adı geçen tek bir ay var.**  
+   _illustration_
+3. **O ay Ramazan; Kur'an'ın indirildiği ay olarak.**  
    _Ayet (2:185): "Ramazan ayı, içinde Kur'an'ın indirildiği aydır."_
-3. **Ve aynı ayette şu cümle var: Allah sizin için kolaylık ister, zorluk istemez.**  
+4. **Altı bin iki yüz otuz altı ayetin içinde, adı sadece bu ayette geçer.**  
+   _ayahGrid_
+5. **Ve aynı ayette şu cümle var: Allah sizin için kolaylık ister, zorluk istemez.**  
    _Ayet (2:185): "Allah sizin için kolaylık ister, zorluk istemez."_
-4. **Zorlandığın her an, bu cümleyi hatırla.**  
+6. **Zorlandığın her an, bu cümleyi hatırla.**  
    _Yazı: "Zorlandığında bunu hatırla"_
-5. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+7. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Bakara 2/185 · TDV İslâm Ansiklopedisi · Ramazan_
 
-**Açıklama:** Kur'an'da adı geçen tek ay Ramazan'dır; adı yalnızca bir kez, Bakara 2/185'te geçer. 🌙
+**Açıklama:** Kur'an'da adı geçen tek ay Ramazan'dır; adı 6.236 ayet içinde yalnızca bir kez, Bakara 2/185'te geçer. 🌙
 
 ---
 
@@ -303,18 +319,22 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **Arap alfabesinin bütün harfleri, sadece iki ayette bir araya gelir.**  
    _Ekranda: 28 HARFİN / HEPSİ / TEK AYETTE_
-2. **Altı bin iki yüz otuz altı ayet içinde, sadece iki.**  
-   _Büyük sayı: 2 — ayet, 6236 ayet içinde_
-3. **Biri Fetih suresinin son ayeti ve secde edenleri anlatır: yüzlerinde secde izi vardır.**  
+2. **Altı bin iki yüz otuz altı ayeti tek tek taradık; sadece iki tanesi parlıyor.**  
+   _ayahGrid_
+3. **Biri Fetih suresinin son ayeti; yirmi sekiz harfin hepsi bu ayette.**  
+   _letters_
+4. **Diğeri ise Âl-i İmrân suresinin yüz elli dördüncü ayeti.**  
+   _Yazı: "Âl-i İmrân 3/154"_
+5. **Ve bütün harflerin buluştuğu Fetih ayeti, secde eden insanları anlatır.**  
+   _illustration_
+6. **Yüzlerinde secde izinden nişanları vardır.**  
    _Ayet (48:29): "Yüzlerinde secde izinden nişanları vardır."_
-4. **Bütün harflerin buluştuğu ayet, secde eden insanları anlatıyor.**  
-   _Yazı: "Bütün harfler, secde edenler için"_
-5. **Peki senin bugün, alnın secdeye değdi mi?**  
+7. **Peki senin bugün, alnın secdeye değdi mi?**  
    _Yazı: "Bugün secdeye kapandın mı?"_
-6. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+8. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29_
 
-**Açıklama:** Arap alfabesinin 28 harfinin tamamı yalnızca iki ayette bir araya gelir: Âl-i İmrân 3/154 ve Fetih 48/29. 🔤
+**Açıklama:** Arap alfabesinin 28 harfinin tamamı yalnızca iki ayette bir araya gelir: Âl-i İmrân 3/154 ve Fetih 48/29. 🔤 6.236 ayeti kodla tek tek taradık.
 
 ---
 
@@ -322,16 +342,20 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **Her gün yöneldiğin şehrin adı, Kur'an'da sadece bir kez geçer.**  
    _Ekranda: HER GÜN YÖNELDİĞİN / ŞEHİR_
-2. **Mekke adı yalnızca bir kez geçer; Fetih suresinde.**  
+2. **Dünyanın dört bir yanında milyonlarca insan, her namazda aynı noktaya döner.**  
+   _illustration_
+3. **Ama Mekke adı Kur'an'da yalnızca bir kez geçer; Fetih suresinde.**  
    _Büyük sayı: 1 — kez: Fetih 48/24_
-3. **Bir ayette ise Bekke diye anılır: İnsanlar için kurulan ilk ev oradadır.**  
+4. **Bir kez de Bekke adıyla anılır.**  
+   _ayahGrid_
+5. **İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.**  
    _Ayet (3:96): "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek ve âlemlere yol gösteren evdir."_
-4. **Ve sen her namazda, yüzünü oraya çeviriyorsun.**  
+6. **Ve sen her namazda, yüzünü oraya çeviriyorsun.**  
    _Yazı: "Günde beş kez oraya dönüyorsun"_
-5. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+7. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 · TDV İslâm Ansiklopedisi · Mekke_
 
-**Açıklama:** "Mekke" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24); bir ayette de "Bekke" diye anılır: "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir." (Âl-i İmrân 3/96) 🕋
+**Açıklama:** Her gün yöneldiğin şehrin adı, Kur'an'da yalnızca bir kez geçer: "Mekke" (Fetih 48/24). 🕋
 
 ---
 
@@ -339,13 +363,17 @@ Her gün 12:30'da sıradaki **reklam**, 20:30'da sıradaki **dini bilgi** videos
 
 1. **Peygamberimizin öz amcasının adı Kur'an'da geçer; ama övgüyle değil.**  
    _Ekranda: ÖZ AMCASININ / ADI KUR'AN'DA_
-2. **Ebû Leheb; Peygamberimizin amcası ve ona en sert karşı çıkanlardan biri.**  
+2. **Ebû Leheb; Peygamberimizin amcası, ama ona en sert karşı çıkanlardan biri.**  
    _Yazı: "Ebû Leheb"_
-3. **Ayet şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.**  
+3. **Bir sure, onun adıyla başlar: Ebû Leheb'in iki eli kurusun.**  
+   _Ayet (111:1): "Ebû Leheb'in iki eli kurusun; kurudu da."_
+4. **Vahiy sırasına göre, bir müşrikin adıyla anıldığı ilk ayetler bunlardır.**  
+   _Yazı: "Adıyla anılan ilk müşrik"_
+5. **Ve şöyle der: Ne malı ona fayda verdi, ne de kazandıkları.**  
    _Ayet (111:2): "Ne malı ona fayda verdi, ne de kazandıkları."_
-4. **Peygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.**  
+6. **Peygambere akraba olmak bile yetmedi; asıl olan kalpteki iman.**  
    _Yazı: "Asıl olan kalpteki iman"_
-5. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
+7. **Kaynaklar açıklamada. Her gün bir bilgi için takip et.**  
    _Kaynaklar: Kur'an-ı Kerim, Tebbet 111/1 · TDV İslâm Ansiklopedisi · Ebû Leheb · TDV İslâm Ansiklopedisi · Tebbet Sûresi_
 
 **Açıklama:** Peygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. 📜

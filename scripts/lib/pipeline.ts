@@ -6,7 +6,7 @@ import { buildTiming, FPS } from "../../src/timing";
 import { CheckResult, contentChecks, mediaChecks, summarize } from "./checks";
 import { addError, DbRecord, loadDb, upsert } from "./db";
 import { P } from "./paths";
-import { ayahSlice, ayahText } from "./quran";
+import { allAyahs, allahCount, ayahSlice, ayahText, surahs } from "./quran";
 import { renderEpisode, renderStills } from "./render";
 import { loadSettings, Settings } from "./settings";
 import { makeMusic, speak } from "./tts";
@@ -21,6 +21,29 @@ export const fillQuran = (sc: Script): Script => ({
     const v = s.visual;
     if (v.type === "ayah") return { ...s, visual: { ...v, arabic: ayahSlice(v.ref, v.words) } };
     if (v.type === "mushaf") return { ...s, visual: { ...v, arabic: ayahText(v.ref).text } };
+    if (v.type === "ayahGrid") {
+      const refs = allAyahs("quran-simple-clean").map((a) => a.ref);
+      return { ...s, visual: { ...v, total: refs.length, idx: v.highlight.map((r) => refs.indexOf(r)).filter((i) => i >= 0) } };
+    }
+    if (v.type === "surahBars") {
+      const su = surahs("quran-simple-clean");
+      const text = (n: number) => su[n - 1].ayahs.map((_, i) => ayahText(`${n}:${i + 1}`, "quran-simple-clean").text);
+      let hl = v.highlight;
+      if (v.match === "noAllah") hl = su.map((x) => x.number).filter((n) => !text(n).some((t) => allahCount(t) > 0));
+      if (v.match === "allahEveryAyah") hl = su.map((x) => x.number).filter((n) => text(n).every((t) => allahCount(t) > 0));
+      return { ...s, visual: { ...v, highlight: hl, lengths: su.map((x) => x.ayahs.length) } };
+    }
+    if (v.type === "ayahCounts") {
+      const su = surahs("quran-simple-clean")[v.surah - 1];
+      const counts = su.ayahs.map((_, i) => allahCount(ayahText(`${v.surah}:${i + 1}`, "quran-simple-clean").text));
+      return { ...s, visual: { ...v, counts } };
+    }
+    if (v.type === "letters") {
+      const norm = (t: string) => t.replace(/[أإآٱ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").replace(/ؤ/g, "و").replace(/ئ/g, "ي");
+      const t = norm(ayahText(v.ref, "quran-simple-clean").text);
+      const found = "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("").map((ch) => t.includes(ch));
+      return { ...s, visual: { ...v, found } };
+    }
     return s;
   }),
 });
