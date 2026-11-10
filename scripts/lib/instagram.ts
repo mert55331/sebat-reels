@@ -75,7 +75,8 @@ export const publishReel = async (
       body: readFileSync(file),
     });
     const uj = (await up.json().catch(() => ({}))) as { success?: boolean; debug_info?: { message?: string } };
-    if (!up.ok || !uj.success) throw new IgError(`Video yüklenemedi (${up.status}): ${JSON.stringify(uj).slice(0, 200)}`, up.status >= 500);
+    // Meta bazen geçici "ProcessingFailedError" döner; yeni container ile tekrar denenir
+    if (!up.ok || !uj.success) throw new IgError(`Video yüklenemedi (${up.status}): ${JSON.stringify(uj).slice(0, 200)}`, true);
     onStep({ containerId, step: "uploaded" });
   } else {
     if (!c.publicBase) throw new IgError("graph.instagram.com için VIDEO_PUBLIC_URL_BASE (herkese açık video adresi) gerekli", false);
