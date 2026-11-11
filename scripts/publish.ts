@@ -95,6 +95,9 @@ const main = async () => {
         break;
       } catch (e) {
         const retry = e instanceof IgError && e.retryable && k < 2;
+        // Yetki/erişim hatası (Meta engeli, geçersiz token): videonun suçu değil, deneme hakkı tüketilmez
+        const authError = /code (190|200|10)\)|OAuthException|API access blocked/.test(e instanceof Error ? e.message : String(e));
+        if (authError && r.publish) r.publish.attempts = Math.max(0, (r.publish.attempts ?? 1) - 1);
         addError(r, "publish", e);
         r.publish = { ...r.publish!, lastError: e instanceof Error ? e.message : String(e) };
         r.status = "publish_failed";
