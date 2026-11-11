@@ -594,6 +594,261 @@
         "permalink": "https://www.instagram.com/reel/Dfkc2xSA_Gt/",
         "publishedAt": "2026-11-10T17:33:43+0000"
       }
+    },
+    {
+      "id": "2026-11-11-ad",
+      "date": "2026-11-11",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Kalkış saatine göre sabah planı",
+      "angle": "sabah-rutini",
+      "hook": "Sabah namazına bir türlü uyanamıyor musun?",
+      "script": {
+        "kind": "ad",
+        "topic": "Kalkış saatine göre sabah planı",
+        "angle": "sabah-rutini",
+        "hook": "Sabah namazına bir türlü uyanamıyor musun?",
+        "scenes": [
+          {
+            "vo": "Sabah namazına bir türlü uyanamıyor musun?",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "SABAH NAMAZINA",
+                "UYANAMIYOR MUSUN?"
+              ],
+              "accent": [
+                "UYANAMIYOR"
+              ]
+            }
+          },
+          {
+            "vo": "Sorun sende değil; plan senin saatine göre kurulmalı.",
+            "visual": {
+              "type": "text",
+              "kicker": "",
+              "headline": "Plan senin saatine göre kurulmalı",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Sebat kalkış saatini soruyor ve sabah planını ona göre hazırlıyor.",
+            "visual": {
+              "type": "phone",
+              "screen": "wake",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Kalkış saatine göre sabah planı",
+              "cards": []
+            }
+          },
+          {
+            "vo": "Hatırlatmalar ve küçük adımlarla sabah, rutinin parçası oluyor.",
+            "visual": {
+              "type": "phone",
+              "screen": "planTop",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Hatırlatma ve küçük adımlar",
+              "cards": [
+                "features"
+              ]
+            }
+          },
+          {
+            "vo": "Sabah planını Sebat'la bugün oluştur.",
+            "visual": {
+              "type": "cta",
+              "headline": "Sabah planını bugün oluştur",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Sabah namazına uyanmak zor geliyorsa, sorun irade değil plan olabilir. ☀️\n\nSebat kalkış saatini sorar ve sabah planını senin saatine göre kurar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-reels"
+      },
+      "sources": [],
+      "caption": "Sabah namazına uyanmak zor geliyorsa, sorun irade değil plan olabilir. ☀️\n\nSebat kalkış saatini sorar ve sabah planını senin saatine göre kurar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "published",
+      "errors": [],
+      "createdAt": "2026-11-11T10:44:26.899Z",
+      "updatedAt": "2026-11-11T10:55:46.406Z",
+      "queueFile": "content/queue/ad/001-sabah-rutini.json",
+      "videoFile": "output/2026-11-11/2026-11-11-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "37 kelime ≈ 20.6 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"Sabah planını bugün oluştur\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-10 \"Namaza başlıyorsun, ama birkaç gün sonra bırakıyor musun?\" (benzerlik 22%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "20.4 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -14.9 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-14.9 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "610 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.4 / 2.0 / 2.2 / 1.8 / 1.8"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-11T10:54:33.962Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17906169579395096",
+        "mediaId": "17997410708841472",
+        "permalink": "https://www.instagram.com/reel/DfmUG0CBwxX/",
+        "publishedAt": "2026-11-11T10:55:39+0000"
+      }
     }
   ]
 }
