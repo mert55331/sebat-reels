@@ -1167,10 +1167,15 @@
           "at": "2026-11-11T17:51:24.347Z",
           "step": "publish",
           "message": "Instagram API 400: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (code 190)"
+        },
+        {
+          "at": "2026-11-11T17:56:36.910Z",
+          "step": "publish",
+          "message": "Instagram API 400: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (code 190)"
         }
       ],
       "createdAt": "2026-11-11T16:39:39.495Z",
-      "updatedAt": "2026-11-11T17:51:24.348Z",
+      "updatedAt": "2026-11-11T17:56:36.910Z",
       "queueFile": "content/queue/fact/001-mucadele-her-ayet.json",
       "factId": "mucadele-her-ayet",
       "videoFile": "output/2026-11-11/2026-11-11-fact.mp4",
@@ -1314,7 +1319,7 @@
         "at": "2026-11-11T16:57:41.967Z"
       },
       "publish": {
-        "attempts": 2,
+        "attempts": 3,
         "lastError": "Instagram API 400: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (code 190)"
       }
     }
