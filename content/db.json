@@ -1325,6 +1325,385 @@
         "permalink": "https://www.instagram.com/reel/DfnUAoaPQiY/",
         "publishedAt": "2026-11-11T20:14:07+0000"
       }
+    },
+    {
+      "id": "2026-11-12-fact",
+      "date": "2026-11-12",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "Az bilinen kelime ve isim ayrıntıları",
+      "topic": "Unutulmak isteyen ama unutulmayan: Hz. Meryem",
+      "angle": "Az bilinen isim ayrıntıları",
+      "hook": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
+      "script": {
+        "kind": "fact",
+        "topic": "Unutulmak isteyen ama unutulmayan: Hz. Meryem",
+        "angle": "Az bilinen isim ayrıntıları",
+        "hook": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
+        "scenes": [
+          {
+            "vo": "Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?",
+            "visual": {
+              "type": "story",
+              "set": "room-night",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Bir kadın da öyle hissetti. Doğum sancısıyla, uzak bir yerde, bir hurma ağacının dibindeydi.",
+            "visual": {
+              "type": "story",
+              "set": "palm-alone",
+              "figure": "none",
+              "place": "Uzak bir yer",
+              "lightFrom": 0,
+              "lightTo": 0.3,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Ve şöyle dedi: Keşke bundan önce ölseydim de unutulup gitseydim.",
+            "visual": {
+              "type": "ayah",
+              "ref": "19:23",
+              "words": [
+                5,
+                13
+              ],
+              "arabic": "قَالَتْ يَٰلَيْتَنِى مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًۭا مَّنسِيًّۭا",
+              "meaning": "Keşke bundan önce ölseydim de unutulup gitseydim!",
+              "label": "Meryem 19/23 · anlam"
+            }
+          },
+          {
+            "vo": "Bu söz, Hz. İsa'nın annesi Hz. Meryem'e ait.",
+            "visual": {
+              "type": "text",
+              "kicker": "O kadın",
+              "headline": "Hz. Meryem",
+              "sub": "Hz. İsa'nın annesi"
+            }
+          },
+          {
+            "vo": "Unutulmak isteyen o kadının adı, Kur'an'da tam otuz dört kez geçer.",
+            "visual": {
+              "type": "stat",
+              "value": "34",
+              "label": "kez adı geçiyor",
+              "sub": "19. sure de onun adını taşır"
+            }
+          },
+          {
+            "vo": "Otuz bir ayette, on iki farklı surede; Kur'an'da adıyla anılan tek kadın.",
+            "visual": {
+              "type": "ayahGrid",
+              "highlight": [
+                "2:87",
+                "2:253",
+                "3:36",
+                "3:37",
+                "3:42",
+                "3:43",
+                "3:44",
+                "3:45",
+                "4:156",
+                "4:157",
+                "4:171",
+                "5:17",
+                "5:46",
+                "5:72",
+                "5:75",
+                "5:78",
+                "5:110",
+                "5:112",
+                "5:114",
+                "5:116",
+                "9:31",
+                "19:16",
+                "19:27",
+                "19:34",
+                "23:50",
+                "33:7",
+                "43:57",
+                "57:27",
+                "61:6",
+                "61:14",
+                "66:12"
+              ],
+              "label": "Adının geçtiği ayetler",
+              "sub": "Her nokta bir ayet",
+              "idx": [
+                93,
+                259,
+                328,
+                329,
+                334,
+                335,
+                336,
+                337,
+                648,
+                649,
+                663,
+                685,
+                714,
+                740,
+                743,
+                746,
+                778,
+                780,
+                782,
+                784,
+                1265,
+                2265,
+                2276,
+                2283,
+                2722,
+                3539,
+                4381,
+                5101,
+                5168,
+                5176,
+                5240
+              ],
+              "total": 6236
+            }
+          },
+          {
+            "vo": "Unutulduğunu sandığı o gece, en çok hatırlandığı geceydi.",
+            "visual": {
+              "type": "story",
+              "set": "palm-alone",
+              "figure": "none",
+              "place": "",
+              "lightFrom": 0.3,
+              "lightTo": 1,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Ve Kur'an sana da şöyle der: Siz beni anın ki, ben de sizi anayım.",
+            "visual": {
+              "type": "ayah",
+              "ref": "2:152",
+              "words": [
+                0,
+                2
+              ],
+              "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ",
+              "meaning": "Siz beni anın ki, ben de sizi anayım.",
+              "label": "Bakara 2/152 · anlam"
+            }
+          },
+          {
+            "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+            "visual": {
+              "type": "sources",
+              "title": "Kaynaklar",
+              "items": [
+                "Kur'an-ı Kerim (Tanzil metni)",
+                "TDV İslâm Ansiklopedisi · Meryem"
+              ],
+              "badge": "Doğrulanmış bilgi"
+            }
+          }
+        ],
+        "caption": "Hiç \"keşke kimse beni hatırlamasa\" dediğin oldu mu? 🤍\n\nHz. Meryem en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). Oysa adı Kur'an'da 34 kez, 31 ayette ve 12 farklı surede geçer; Kur'an'da adıyla anılan tek kadındır.\n\n\"Siz beni anın ki ben de sizi anayım.\" (Bakara 2/152)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
+        "hashtags": [
+          "#kuran",
+          "#kuranıkerim",
+          "#dinibilgi",
+          "#islam",
+          "#ayet",
+          "#sebat",
+          "#hzmeryem"
+        ],
+        "sources": [
+          {
+            "title": "Kur'an-ı Kerim (Tanzil metni)",
+            "url": "https://tanzil.net/#19:16",
+            "note": "Geçiş sayısı kodla sayıldı"
+          },
+          {
+            "title": "Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi",
+            "url": "https://islamansiklopedisi.org.tr/meryem",
+            "note": "\"Kur'an'da ismiyle anılan yegâne kadındır\"; adı 34 yerde geçer, 23'ü \"Îsâ b. Meryem\" şeklinde"
+          }
+        ],
+        "factId": "meryem-34",
+        "music": "fact-calm"
+      },
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim (Tanzil metni)",
+          "url": "https://tanzil.net/#19:16",
+          "note": "Geçiş sayısı kodla sayıldı"
+        },
+        {
+          "title": "Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/meryem",
+          "note": "\"Kur'an'da ismiyle anılan yegâne kadındır\"; adı 34 yerde geçer, 23'ü \"Îsâ b. Meryem\" şeklinde"
+        }
+      ],
+      "caption": "Hiç \"keşke kimse beni hatırlamasa\" dediğin oldu mu? 🤍\n\nHz. Meryem en zor anında \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi (Meryem 19/23). Oysa adı Kur'an'da 34 kez, 31 ayette ve 12 farklı surede geçer; Kur'an'da adıyla anılan tek kadındır.\n\n\"Siz beni anın ki ben de sizi anayım.\" (Bakara 2/152)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim (Tanzil metni) — tanzil.net/#19:16\n• Ömer Faruk Harman, \"Meryem\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/meryem",
+      "hashtags": [
+        "#kuran",
+        "#kuranıkerim",
+        "#dinibilgi",
+        "#islam",
+        "#ayet",
+        "#sebat",
+        "#hzmeryem"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-11T23:04:21.534Z",
+      "updatedAt": "2026-11-11T23:23:43.349Z",
+      "queueFile": "content/queue/fact/002-meryem-34.json",
+      "factId": "meryem-34",
+      "videoFile": "output/2026-11-12/2026-11-12-fact.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "97 kelime ≈ 51.5 sn (hedef 30-55)"
+          },
+          {
+            "id": "fact-verified",
+            "label": "Dini bilgi doğrulanmış kaynaktan",
+            "ok": true,
+            "severity": "error",
+            "detail": "durum=verified, sunulabilir=true, kod doğrulaması=true, kaynaklar incelendi=true"
+          },
+          {
+            "id": "sources",
+            "label": "Kaynaklar açıklamada",
+            "ok": true,
+            "severity": "error",
+            "detail": "2 kaynak"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-11 \"Gece herkes uyurken, içindekini kimseye anlatamadığın oldu mu?\" (benzerlik 6%)"
+          },
+          {
+            "id": "repeat-fact",
+            "label": "Bilgi son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "47.4 sn (hedef 30-55)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -14.9 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-14.9 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "1421 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.5 / 2.2 / 2.1 / 1.9 / 2.3 / 2.1 / 1.9 / 2.6 / 2.1"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-11T23:23:43.348Z"
+      }
     }
   ]
 }
