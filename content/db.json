@@ -1319,8 +1319,8 @@
         "at": "2026-11-11T16:57:41.967Z"
       },
       "publish": {
-        "attempts": 3,
-        "lastError": "Instagram API 400: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (code 190)"
+        "attempts": 0,
+        "lastError": "Meta API erişimi engellendi; engel kalkınca yeniden denenecek"
       }
     }
   ]
