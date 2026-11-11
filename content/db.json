@@ -1156,7 +1156,7 @@
         "#mücadelesuresi",
         "#dua"
       ],
-      "status": "publish_failed",
+      "status": "published",
       "errors": [
         {
           "at": "2026-11-11T17:31:02.120Z",
@@ -1175,7 +1175,7 @@
         }
       ],
       "createdAt": "2026-11-11T16:39:39.495Z",
-      "updatedAt": "2026-11-11T17:56:36.910Z",
+      "updatedAt": "2026-11-11T20:14:11.812Z",
       "queueFile": "content/queue/fact/001-mucadele-her-ayet.json",
       "factId": "mucadele-her-ayet",
       "videoFile": "output/2026-11-11/2026-11-11-fact.mp4",
@@ -1319,8 +1319,11 @@
         "at": "2026-11-11T16:57:41.967Z"
       },
       "publish": {
-        "attempts": 0,
-        "lastError": "Meta API erişimi engellendi; engel kalkınca yeniden denenecek"
+        "attempts": 1,
+        "containerId": "17906313507395096",
+        "mediaId": "17964016505997069",
+        "permalink": "https://www.instagram.com/reel/DfnUAoaPQiY/",
+        "publishedAt": "2026-11-11T20:14:07+0000"
       }
     }
   ]
