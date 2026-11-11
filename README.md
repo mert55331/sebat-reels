@@ -97,6 +97,8 @@ Otomatik testler görsel ve işitsel kalitenin tamamını ölçemez. Bu yüzden 
 
 ## Günlük çalışma (bilgisayar kapalıyken)
 
+**Ana tetikleyici: cron-job.org** (ücretsiz) her gün 11:45 ve 19:45'te iş akışını başlatır; GitHub'ın kendi zamanlaması güvenilmez olduğu için yalnızca yedektir. Kurulum ve anahtar yenileme: docs/ZAMANLAMA.md (GitHub anahtarının süresi ~1 yıl sonra dolar).
+
 GitHub Actions (`.github/workflows/`):
 
 - **`daily-reels.yml`:** 12:00 TR'de reklamı, 20:00 TR'de dini bilgiyi üretir. MP4 ve raporu `reels-<tarih>` adlı GitHub Release'e yükler. Paylaşım açıksa ve onay gerekmiyorsa saatinde paylaşır.
