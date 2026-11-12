@@ -3,7 +3,22 @@
 //  A) Facebook Login for Business (host: graph.facebook.com) → MP4 doğrudan yüklenir (resumable upload), barındırma gerekmez.
 //  B) Instagram Login (host: graph.instagram.com) → Meta yalnızca herkese açık bir video_url kabul eder (VIDEO_PUBLIC_URL_BASE gerekir).
 // Kullanıcı adı/şifre ile tarayıcı botu KULLANILMAZ.
-import { readFileSync, statSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { ffmpeg } from "./media";
+
+// Instagram Reels yükleme şartları: AAC ses ≤128 kbps, 48 kHz; "moov" dizini dosyanın başında (faststart).
+// Görüntü yeniden kodlanmaz (kalite kaybı yok), yalnızca ses yeniden kodlanır ve dosya yeniden paketlenir.
+export const prepareForInstagram = (file: string) => {
+  const out = join(tmpdir(), `ig-${Date.now()}-${file.split(/[\/]/).pop()}`);
+  const r = ffmpeg(["-v", "error", "-y", "-i", file, "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]);
+  if (r.code !== 0 || !existsSync(out)) {
+    console.log(`! Instagram için hazırlama başarısız, özgün dosya yüklenecek: ${r.err.slice(0, 200)}`);
+    return file;
+  }
+  return out;
+};
 
 export type IgConfig = { userId: string; token: string; version: string; host: string; publicBase?: string };
 
@@ -68,11 +83,12 @@ export const publishReel = async (
     containerId = String(j.id);
     onStep({ containerId, step: "container" });
     // 2) MP4'ü doğrudan yükle
-    const size = statSync(file).size;
+    const upFile = prepareForInstagram(file);
+    const size = statSync(upFile).size;
     const up = await fetch(`https://rupload.facebook.com/ig-api-upload/${c.version}/${containerId}`, {
       method: "POST",
       headers: { Authorization: `OAuth ${c.token}`, offset: "0", file_size: String(size) },
-      body: readFileSync(file),
+      body: readFileSync(upFile),
     });
     const uj = (await up.json().catch(() => ({}))) as { success?: boolean; debug_info?: { message?: string } };
     // Meta bazen geçici "ProcessingFailedError" döner; yeni container ile tekrar denenir
