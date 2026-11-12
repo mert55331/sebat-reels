@@ -2029,6 +2029,319 @@
         "lastError": "Meta yükleme hatası (ProcessingFailedError). Kullanıcıya elle paylaşım için verildi; otomatik deneme durduruldu.",
         "containerId": "17906616375395096"
       }
+    },
+    {
+      "id": "2026-11-13-fact",
+      "date": "2026-11-13",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "İslam tarihi",
+      "topic": "Köle olarak satılan çocuk, Kur'an'da adı geçen tek sahabi oldu",
+      "angle": "İslam tarihi",
+      "hook": "Hiç kendini değersiz hissettin mi?",
+      "script": {
+        "kind": "fact",
+        "topic": "Köle olarak satılan çocuk, Kur'an'da adı geçen tek sahabi oldu",
+        "angle": "İslam tarihi",
+        "hook": "Hiç kendini değersiz hissettin mi?",
+        "scenes": [
+          {
+            "vo": "Hiç kendini değersiz hissettin mi?",
+            "visual": {
+              "type": "story",
+              "set": "room-night",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Bir çocuk, ailesinden koparıldı ve bu panayırda köle olarak satıldı.",
+            "visual": {
+              "type": "story",
+              "set": "market",
+              "figure": "none",
+              "place": "Ukâz panayırı",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldi.",
+            "visual": {
+              "type": "story",
+              "set": "road",
+              "figure": "none",
+              "place": "Yıllar sonra",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Ama o çocuk, Peygamberimizin yanında kalmayı seçti.",
+            "visual": {
+              "type": "text",
+              "kicker": "Ama",
+              "headline": "O, kalmayı seçti",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Peygamberimiz onu azat etti ve evlat edindi. Adı Zeyd'di.",
+            "visual": {
+              "type": "illustration",
+              "art": "chain",
+              "headline": "Azat edildi, evlat edinildi",
+              "sub": "Zeyd bin Hârise"
+            }
+          },
+          {
+            "vo": "Ve o köle çocuk, Kur'an'da adı geçen tek sahabe oldu.",
+            "visual": {
+              "type": "ayah",
+              "ref": "33:37",
+              "words": [
+                0,
+                8
+              ],
+              "arabic": "وَإِذْ تَقُولُ لِلَّذِىٓ أَنْعَمَ ٱللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ",
+              "meaning": "Allah'ın nimet verdiği, senin de iyilik ettiğin kişiye…",
+              "label": "Ahzâb 33/37 · anlam"
+            }
+          },
+          {
+            "vo": "Allah katında üstünlük; soyda, makamda değil, takvadadır.",
+            "visual": {
+              "type": "text",
+              "kicker": "",
+              "headline": "Değer soyda değil, takvada",
+              "sub": "Hucurât 49/13"
+            }
+          },
+          {
+            "vo": "Kimse seni görmese de, O görüyor.",
+            "visual": {
+              "type": "story",
+              "set": "room-night",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0.1,
+              "lightTo": 1,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+            "visual": {
+              "type": "sources",
+              "title": "Kaynaklar",
+              "items": [
+                "Kur'an-ı Kerim, Ahzâb 33/37",
+                "TDV İslâm Ansiklopedisi · Zeyd b. Hârise"
+              ],
+              "badge": "Doğrulanmış bilgi"
+            }
+          }
+        ],
+        "caption": "Hiç kendini değersiz hissettin mi? 📜\n\nZeyd bin Hârise çocukken kaçırılıp Ukâz panayırında köle olarak satıldı. Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldiğinde, Zeyd Peygamberimizin yanında kalmayı seçti; Peygamberimiz onu azat edip evlat edindi. Ve o köle çocuk, Kur'an'da adı geçen tek sahabi oldu (Ahzâb 33/37).\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Ahzâb 33/37 — tanzil.net/#33:37\n• Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/zeyd-b-harise",
+        "hashtags": [
+          "#kuran",
+          "#kuranıkerim",
+          "#dinibilgi",
+          "#islam",
+          "#ayet",
+          "#sebat",
+          "#sahabe",
+          "#islamtarihi"
+        ],
+        "sources": [
+          {
+            "title": "Kur'an-ı Kerim, Ahzâb 33/37",
+            "url": "https://tanzil.net/#33:37",
+            "note": "Adın geçtiği tek yer kodla doğrulandı"
+          },
+          {
+            "title": "Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi",
+            "url": "https://islamansiklopedisi.org.tr/zeyd-b-harise",
+            "note": "\"henüz çocukken ... kaçırıldı ve Ukâz panayırında köle olarak Hakîm b. Hizâm'a satıldı\"; \"Zeyd, Resûlullah'ın yanında kalmayı tercih etti\"; \"ardından onu âzat etti\""
+          }
+        ],
+        "factId": "zeyd-tek-sahabi",
+        "music": "fact-calm"
+      },
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Ahzâb 33/37",
+          "url": "https://tanzil.net/#33:37",
+          "note": "Adın geçtiği tek yer kodla doğrulandı"
+        },
+        {
+          "title": "Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/zeyd-b-harise",
+          "note": "\"henüz çocukken ... kaçırıldı ve Ukâz panayırında köle olarak Hakîm b. Hizâm'a satıldı\"; \"Zeyd, Resûlullah'ın yanında kalmayı tercih etti\"; \"ardından onu âzat etti\""
+        }
+      ],
+      "caption": "Hiç kendini değersiz hissettin mi? 📜\n\nZeyd bin Hârise çocukken kaçırılıp Ukâz panayırında köle olarak satıldı. Hz. Hatice onu Peygamberimize verdi. Yıllar sonra babası onu almaya geldiğinde, Zeyd Peygamberimizin yanında kalmayı seçti; Peygamberimiz onu azat edip evlat edindi. Ve o köle çocuk, Kur'an'da adı geçen tek sahabi oldu (Ahzâb 33/37).\n\n\"Allah katında en üstününüz, takvaca en ileri olanınızdır.\" (Hucurât 49/13)\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Ahzâb 33/37 — tanzil.net/#33:37\n• Bünyamin Erul, \"Zeyd b. Hârise\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/zeyd-b-harise",
+      "hashtags": [
+        "#kuran",
+        "#kuranıkerim",
+        "#dinibilgi",
+        "#islam",
+        "#ayet",
+        "#sebat",
+        "#sahabe",
+        "#islamtarihi"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-12T22:27:05.584Z",
+      "updatedAt": "2026-11-12T22:35:53.623Z",
+      "queueFile": "content/queue/fact/003-zeyd-tek-sahabi.json",
+      "factId": "zeyd-tek-sahabi",
+      "videoFile": "output/2026-11-13/2026-11-13-fact.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "74 kelime ≈ 40.0 sn (hedef 30-55)"
+          },
+          {
+            "id": "fact-verified",
+            "label": "Dini bilgi doğrulanmış kaynaktan",
+            "ok": true,
+            "severity": "error",
+            "detail": "durum=verified, sunulabilir=true, kod doğrulaması=true, kaynaklar incelendi=true"
+          },
+          {
+            "id": "sources",
+            "label": "Kaynaklar açıklamada",
+            "ok": true,
+            "severity": "error",
+            "detail": "2 kaynak"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-12 \"Hiç öyle yalnız hissettin mi ki, keşke kimse beni hatırlamasa dedin?\" (benzerlik 25%)"
+          },
+          {
+            "id": "repeat-fact",
+            "label": "Bilgi son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "41.5 sn (hedef 30-55)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.2 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.2 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "1243 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.2 / 1.9 / 1.9 / 1.9 / 1.7 / 2.4 / 1.4 / 1.9 / 2.1"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-12T22:35:53.622Z"
+      }
     }
   ]
 }
