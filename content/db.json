@@ -2025,8 +2025,8 @@
         "at": "2026-11-11T23:23:43.348Z"
       },
       "publish": {
-        "attempts": 3,
-        "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+        "attempts": 99,
+        "lastError": "Meta yükleme hatası (ProcessingFailedError). Kullanıcıya elle paylaşım için verildi; otomatik deneme durduruldu.",
         "containerId": "17906616375395096"
       }
     }
