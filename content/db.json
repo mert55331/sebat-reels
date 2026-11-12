@@ -1327,6 +1327,253 @@
       }
     },
     {
+      "id": "2026-11-12-ad",
+      "date": "2026-11-12",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Namazı sıfırdan öğrenmek",
+      "angle": "namaz-ogrenmek",
+      "hook": "Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?",
+      "script": {
+        "kind": "ad",
+        "topic": "Namazı sıfırdan öğrenmek",
+        "angle": "namaz-ogrenmek",
+        "hook": "Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?",
+        "scenes": [
+          {
+            "vo": "Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "NAMAZ KILMAYI",
+                "BİLMİYOR MUSUN?"
+              ],
+              "accent": [
+                "BİLMİYOR"
+              ]
+            }
+          },
+          {
+            "vo": "Bunda utanacak hiçbir şey yok; herkes bir yerden başlar.",
+            "visual": {
+              "type": "text",
+              "kicker": "",
+              "headline": "Herkes bir yerden başlar",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Sebat'ta ilk adım belli: abdest almayı öğren.",
+            "visual": {
+              "type": "phone",
+              "screen": "planTop",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "İlk adım: abdest",
+              "cards": [
+                "firstStep"
+              ]
+            }
+          },
+          {
+            "vo": "Günde beş dakikalık derslerle, on dört derste kılmaya başla.",
+            "visual": {
+              "type": "list",
+              "title": "Adım adım öğren",
+              "items": [
+                "Günde 5 dakikalık dersler",
+                "14 derste kılmaya başla",
+                "İlk namaz: akşam"
+              ]
+            }
+          },
+          {
+            "vo": "Namazı öğrenmeye bugün, Sebat'la başla.",
+            "visual": {
+              "type": "cta",
+              "headline": "Öğrenmeye bugün başla",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Namazı bilmemek başlamana engel değil. 📖\n\nSebat'ta günde 5 dakikalık derslerle abdestten başlarsın; 14 dersin sonunda akşam namazıyla kılmaya başlarsın.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-reels"
+      },
+      "sources": [],
+      "caption": "Namazı bilmemek başlamana engel değil. 📖\n\nSebat'ta günde 5 dakikalık derslerle abdestten başlarsın; 14 dersin sonunda akşam namazıyla kılmaya başlarsın.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-12T00:32:01.963Z",
+      "updatedAt": "2026-11-12T00:39:23.069Z",
+      "queueFile": "content/queue/ad/002-namaz-ogrenmek.json",
+      "videoFile": "output/2026-11-12/2026-11-12-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "37 kelime ≈ 20.6 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"Öğrenmeye bugün başla\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-10 \"Namaza başlıyorsun, ama birkaç gün sonra bırakıyor musun?\" (benzerlik 15%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "20.3 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.1 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.1 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "609 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.2 / 2.4 / 1.9 / 2.2 / 1.5"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-12T00:39:23.068Z"
+      }
+    },
+    {
       "id": "2026-11-12-fact",
       "date": "2026-11-12",
       "slot": "fact",
