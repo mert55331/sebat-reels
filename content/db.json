@@ -1427,10 +1427,10 @@
         "#manevigelişim",
         "#müslüman"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-12T00:32:01.963Z",
-      "updatedAt": "2026-11-12T00:39:23.069Z",
+      "updatedAt": "2026-11-12T09:32:05.164Z",
       "queueFile": "content/queue/ad/002-namaz-ogrenmek.json",
       "videoFile": "output/2026-11-12/2026-11-12-ad.mp4",
       "qc": {
@@ -1571,6 +1571,13 @@
           }
         ],
         "at": "2026-11-12T00:39:23.068Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17906462376395096",
+        "mediaId": "18425035306157961",
+        "permalink": "https://www.instagram.com/reel/DfovUxSyHhH/",
+        "publishedAt": "2026-11-12T09:31:57+0000"
       }
     },
     {
