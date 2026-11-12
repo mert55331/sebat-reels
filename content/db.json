@@ -1812,10 +1812,16 @@
         "#sebat",
         "#hzmeryem"
       ],
-      "status": "approved",
-      "errors": [],
+      "status": "publish_failed",
+      "errors": [
+        {
+          "at": "2026-11-12T17:31:01.913Z",
+          "step": "publish",
+          "message": "Instagram API 400: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (code 190)"
+        }
+      ],
       "createdAt": "2026-11-11T23:04:21.534Z",
-      "updatedAt": "2026-11-11T23:23:43.349Z",
+      "updatedAt": "2026-11-12T17:31:01.914Z",
       "queueFile": "content/queue/fact/002-meryem-34.json",
       "factId": "meryem-34",
       "videoFile": "output/2026-11-12/2026-11-12-fact.mp4",
@@ -1957,6 +1963,10 @@
           }
         ],
         "at": "2026-11-11T23:23:43.348Z"
+      },
+      "publish": {
+        "attempts": 0,
+        "lastError": "Instagram API 400: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (code 190)"
       }
     }
   ]
