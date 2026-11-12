@@ -1863,10 +1863,25 @@
           "at": "2026-11-12T19:39:24.194Z",
           "step": "publish",
           "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-12T19:42:25.664Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-12T19:44:01.825Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-12T19:46:38.837Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
         }
       ],
       "createdAt": "2026-11-11T23:04:21.534Z",
-      "updatedAt": "2026-11-12T19:39:24.194Z",
+      "updatedAt": "2026-11-12T19:46:38.838Z",
       "queueFile": "content/queue/fact/002-meryem-34.json",
       "factId": "meryem-34",
       "videoFile": "output/2026-11-12/2026-11-12-fact.mp4",
@@ -2010,9 +2025,9 @@
         "at": "2026-11-11T23:23:43.348Z"
       },
       "publish": {
-        "attempts": 2,
+        "attempts": 3,
         "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-        "containerId": "17906614881395096"
+        "containerId": "17906616375395096"
       }
     }
   ]
