@@ -2620,6 +2620,449 @@
         "permalink": "https://www.instagram.com/reel/DfsMUsayUuI/",
         "publishedAt": "2026-11-13T17:43:10+0000"
       }
+    },
+    {
+      "id": "2026-11-14-fact",
+      "date": "2026-11-14",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "Kur'an'daki az bilinen ayrıntılar",
+      "topic": "Rahmân: Allah kelimesi yok, nimetler var",
+      "angle": "Kur'an'daki az bilinen ayrıntılar",
+      "hook": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi?",
+      "script": {
+        "kind": "fact",
+        "topic": "Rahmân: Allah kelimesi yok, nimetler var",
+        "angle": "Kur'an'daki az bilinen ayrıntılar",
+        "hook": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi?",
+        "scenes": [
+          {
+            "vo": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi?",
+            "visual": {
+              "type": "story",
+              "set": "room-dawn",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0.3,
+              "lightTo": 0.7,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kur'an'da bir sure var; adı Rahmân, yani çok merhametli olan.",
+            "visual": {
+              "type": "ayah",
+              "ref": "55:1",
+              "words": [
+                0,
+                1
+              ],
+              "arabic": "ٱلرَّحْمَٰنُ",
+              "meaning": "Er-Rahmân (Çok merhametli olan).",
+              "label": "Rahmân 55/1 · anlam"
+            }
+          },
+          {
+            "vo": "Ama bu surede, Allah kelimesi bir kez bile geçmez.",
+            "visual": {
+              "type": "stat",
+              "value": "0",
+              "label": "kez 'Allah' kelimesi",
+              "sub": "78 ayet kodla tek tek tarandı"
+            }
+          },
+          {
+            "vo": "Kur'an'da böyle tam yirmi dokuz sure var.",
+            "visual": {
+              "type": "surahBars",
+              "highlight": [
+                54,
+                55,
+                56,
+                68,
+                75,
+                77,
+                78,
+                80,
+                83,
+                86,
+                89,
+                90,
+                92,
+                93,
+                94,
+                97,
+                99,
+                100,
+                101,
+                102,
+                103,
+                105,
+                106,
+                107,
+                108,
+                109,
+                111,
+                113,
+                114
+              ],
+              "match": "noAllah",
+              "label": "'Allah' kelimesi geçmeyen sureler",
+              "sub": "Altın çubuklar · 114 sure",
+              "lengths": [
+                7,
+                286,
+                200,
+                176,
+                120,
+                165,
+                206,
+                75,
+                129,
+                109,
+                123,
+                111,
+                43,
+                52,
+                99,
+                128,
+                111,
+                110,
+                98,
+                135,
+                112,
+                78,
+                118,
+                64,
+                77,
+                227,
+                93,
+                88,
+                69,
+                60,
+                34,
+                30,
+                73,
+                54,
+                45,
+                83,
+                182,
+                88,
+                75,
+                85,
+                54,
+                53,
+                89,
+                59,
+                37,
+                35,
+                38,
+                29,
+                18,
+                45,
+                60,
+                49,
+                62,
+                55,
+                78,
+                96,
+                29,
+                22,
+                24,
+                13,
+                14,
+                11,
+                11,
+                18,
+                12,
+                12,
+                30,
+                52,
+                52,
+                44,
+                28,
+                28,
+                20,
+                56,
+                40,
+                31,
+                50,
+                40,
+                46,
+                42,
+                29,
+                19,
+                36,
+                25,
+                22,
+                17,
+                19,
+                26,
+                30,
+                20,
+                15,
+                21,
+                11,
+                8,
+                8,
+                19,
+                5,
+                8,
+                8,
+                11,
+                11,
+                8,
+                3,
+                9,
+                5,
+                4,
+                7,
+                3,
+                6,
+                3,
+                5,
+                4,
+                5,
+                6
+              ]
+            }
+          },
+          {
+            "vo": "Bunun yerine sure, nimetleri tek tek sayar: Kur'an'ı, konuşmayı, güneşi, ayı, denizleri.",
+            "visual": {
+              "type": "list",
+              "title": "Surede sayılan nimetlerden",
+              "items": [
+                "Kur'an'ı öğretmesi",
+                "Konuşmayı öğretmesi",
+                "Güneş ve ay",
+                "Denizler, inci ve mercan"
+              ]
+            }
+          },
+          {
+            "vo": "Ve otuz bir kez sorar: Rabbinizin hangi nimetini yalanlayabilirsiniz?",
+            "visual": {
+              "type": "ayah",
+              "ref": "55:13",
+              "words": [
+                0,
+                4
+              ],
+              "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+              "meaning": "Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?",
+              "label": "31 kez tekrar eder"
+            }
+          },
+          {
+            "vo": "Belki O'nu, verdiği nimetlerde fark etmeliyiz. Sen bugün kaç tanesini fark ettin?",
+            "visual": {
+              "type": "story",
+              "set": "room-dawn",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0.6,
+              "lightTo": 1,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+            "visual": {
+              "type": "sources",
+              "title": "Kaynaklar",
+              "items": [
+                "Kur'an-ı Kerim, Rahmân suresi (55)"
+              ],
+              "badge": "Doğrulanmış bilgi"
+            }
+          }
+        ],
+        "caption": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi? 🌸\n\nRahmân suresinde \"Allah\" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. Bunun yerine sure nimetleri tek tek sayar ve 31 kez sorar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nSen bugün kaç tanesini fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
+        "hashtags": [
+          "#kuran",
+          "#kuranıkerim",
+          "#dinibilgi",
+          "#islam",
+          "#ayet",
+          "#sebat",
+          "#rahmansuresi",
+          "#şükür"
+        ],
+        "sources": [
+          {
+            "title": "Kur'an-ı Kerim, Rahmân suresi (55)",
+            "url": "https://tanzil.net/#55:1",
+            "note": "Surenin tamamı kodla tarandı"
+          }
+        ],
+        "factId": "rahman-allah-gecmez",
+        "music": "fact-calm"
+      },
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Rahmân suresi (55)",
+          "url": "https://tanzil.net/#55:1",
+          "note": "Surenin tamamı kodla tarandı"
+        }
+      ],
+      "caption": "Bu sabah gözünü açtın, nefes aldın. Bunu hiç fark ettin mi? 🌸\n\nRahmân suresinde \"Allah\" kelimesi bir kez bile geçmez; Kur'an'da böyle 29 sure var. Bunun yerine sure nimetleri tek tek sayar ve 31 kez sorar: \"Rabbinizin nimetlerinden hangisini yalanlayabilirsiniz?\"\n\nSen bugün kaç tanesini fark ettin?\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Rahmân suresi (55) — tanzil.net/#55:1",
+      "hashtags": [
+        "#kuran",
+        "#kuranıkerim",
+        "#dinibilgi",
+        "#islam",
+        "#ayet",
+        "#sebat",
+        "#rahmansuresi",
+        "#şükür"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-13T22:11:45.731Z",
+      "updatedAt": "2026-11-13T22:28:48.653Z",
+      "queueFile": "content/queue/fact/004-rahman-allah-gecmez.json",
+      "factId": "rahman-allah-gecmez",
+      "videoFile": "output/2026-11-14/2026-11-14-fact.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "79 kelime ≈ 42.3 sn (hedef 30-55)"
+          },
+          {
+            "id": "fact-verified",
+            "label": "Dini bilgi doğrulanmış kaynaktan",
+            "ok": true,
+            "severity": "error",
+            "detail": "durum=verified, sunulabilir=true, kod doğrulaması=true, kaynaklar incelendi=true"
+          },
+          {
+            "id": "sources",
+            "label": "Kaynaklar açıklamada",
+            "ok": true,
+            "severity": "error",
+            "detail": "1 kaynak"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-13 \"Hiç kendini değersiz hissettin mi?\" (benzerlik 13%)"
+          },
+          {
+            "id": "repeat-fact",
+            "label": "Bilgi son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "42.5 sn (hedef 30-55)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.1 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.1 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "1274 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.5 / 1.9 / 2.2 / 2.4 / 1.5 / 1.7 / 2.1 / 2.1"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-13T22:28:48.652Z"
+      }
     }
   ]
 }
