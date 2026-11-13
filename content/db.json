@@ -2451,7 +2451,7 @@
         "#sahabe",
         "#islamtarihi"
       ],
-      "status": "publish_failed",
+      "status": "published",
       "errors": [
         {
           "at": "2026-11-13T17:31:41.552Z",
@@ -2470,7 +2470,7 @@
         }
       ],
       "createdAt": "2026-11-12T22:27:05.584Z",
-      "updatedAt": "2026-11-13T17:35:56.917Z",
+      "updatedAt": "2026-11-13T17:43:14.810Z",
       "queueFile": "content/queue/fact/003-zeyd-tek-sahabi.json",
       "factId": "zeyd-tek-sahabi",
       "videoFile": "output/2026-11-13/2026-11-13-fact.mp4",
@@ -2614,9 +2614,11 @@
         "at": "2026-11-12T22:35:53.622Z"
       },
       "publish": {
-        "attempts": 1,
-        "containerId": "17906908230395096",
-        "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        "attempts": 2,
+        "containerId": "17906909694395096",
+        "mediaId": "18034509917880663",
+        "permalink": "https://www.instagram.com/reel/DfsMUsayUuI/",
+        "publishedAt": "2026-11-13T17:43:10+0000"
       }
     }
   ]
