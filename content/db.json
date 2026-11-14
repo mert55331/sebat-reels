@@ -2622,6 +2622,266 @@
       }
     },
     {
+      "id": "2026-11-14-ad",
+      "date": "2026-11-14",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Tek vakitle başlamak",
+      "angle": "tek-vakit",
+      "hook": "Beş vakit birden zor mu geliyor?",
+      "script": {
+        "kind": "ad",
+        "topic": "Tek vakitle başlamak",
+        "angle": "tek-vakit",
+        "hook": "Beş vakit birden zor mu geliyor?",
+        "scenes": [
+          {
+            "vo": "Beş vakit birden zor mu geliyor?",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "BEŞ VAKİT",
+                "ZOR MU GELİYOR?"
+              ],
+              "accent": [
+                "ZOR"
+              ]
+            }
+          },
+          {
+            "vo": "O zaman her şeyi bir kenara bırak ve tek vakitle başla.",
+            "visual": {
+              "type": "text",
+              "kicker": "",
+              "headline": "Tek vakitle başla",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Sebat önce bir vakti oturtur, sonra planına yenisini ekler.",
+            "visual": {
+              "type": "phone",
+              "screen": "planFull",
+              "scroll": [
+                0.45,
+                0.55
+              ],
+              "headline": "Vakitler sırayla eklenir",
+              "cards": [
+                "yolun"
+              ]
+            }
+          },
+          {
+            "vo": "Örneğin akşamla başla, diğer vakitler haftalar içinde sırayla gelsin.",
+            "visual": {
+              "type": "list",
+              "title": "Örnek plan",
+              "items": [
+                "Önce akşam",
+                "Sonra yatsı",
+                "Sonra öğle ve ikindi"
+              ]
+            }
+          },
+          {
+            "vo": "Küçük başla, Sebat'la kalıcı ol.",
+            "visual": {
+              "type": "cta",
+              "headline": "Küçük başla, kalıcı ol",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Beş vakti birden denemek çoğu zaman bırakmakla bitiyor. 🌙\n\nSebat önce tek bir vakti oturtur, sonra diğerlerini sırayla ekler.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-reels"
+      },
+      "sources": [],
+      "caption": "Beş vakti birden denemek çoğu zaman bırakmakla bitiyor. 🌙\n\nSebat önce tek bir vakti oturtur, sonra diğerlerini sırayla ekler.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "published",
+      "errors": [
+        {
+          "at": "2026-11-14T09:31:06.835Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        }
+      ],
+      "createdAt": "2026-11-14T08:45:58.499Z",
+      "updatedAt": "2026-11-14T09:33:11.616Z",
+      "queueFile": "content/queue/ad/004-tek-vakit.json",
+      "videoFile": "output/2026-11-14/2026-11-14-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "40 kelime ≈ 22.1 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"Küçük başla, kalıcı ol\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-11 \"Sabah namazına bir türlü uyanamıyor musun?\" (benzerlik 9%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "20.3 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.1 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.1 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "609 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "3.0 / 2.9 / 2.0 / 1.8 / 1.8"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-14T08:55:09.580Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17907117669395096",
+        "mediaId": "18204058123405026",
+        "permalink": "https://www.instagram.com/reel/Dft5CvGuD8l/",
+        "publishedAt": "2026-11-14T09:33:05+0000"
+      }
+    },
+    {
       "id": "2026-11-14-fact",
       "date": "2026-11-14",
       "slot": "fact",
