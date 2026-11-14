@@ -3177,7 +3177,7 @@
         "#rahmansuresi",
         "#şükür"
       ],
-      "status": "publish_failed",
+      "status": "published",
       "errors": [
         {
           "at": "2026-11-14T17:31:41.551Z",
@@ -3193,10 +3193,20 @@
           "at": "2026-11-14T17:35:55.348Z",
           "step": "publish",
           "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-14T20:48:16.264Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-14T20:49:53.714Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
         }
       ],
       "createdAt": "2026-11-13T22:11:45.731Z",
-      "updatedAt": "2026-11-14T17:35:55.349Z",
+      "updatedAt": "2026-11-14T20:53:00.433Z",
       "queueFile": "content/queue/fact/004-rahman-allah-gecmez.json",
       "factId": "rahman-allah-gecmez",
       "videoFile": "output/2026-11-14/2026-11-14-fact.mp4",
@@ -3340,9 +3350,11 @@
         "at": "2026-11-13T22:28:48.652Z"
       },
       "publish": {
-        "attempts": 1,
-        "containerId": "17907257583395096",
-        "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        "attempts": 2,
+        "containerId": "17907300876395096",
+        "mediaId": "17920861431464958",
+        "permalink": "https://www.instagram.com/reel/DfvG19jTNc8/",
+        "publishedAt": "2026-11-14T20:52:55+0000"
       }
     }
   ]
