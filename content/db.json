@@ -3777,10 +3777,10 @@
         "#sebat",
         "#ramazan"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-14T21:25:56.576Z",
-      "updatedAt": "2026-11-14T21:33:21.383Z",
+      "updatedAt": "2026-11-15T17:32:12.439Z",
       "queueFile": "content/queue/fact/005-ramazan-tek-ay.json",
       "factId": "ramazan-tek-ay",
       "videoFile": "output/2026-11-15/2026-11-15-fact.mp4",
@@ -3922,6 +3922,13 @@
           }
         ],
         "at": "2026-11-14T21:33:21.382Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17907622254395096",
+        "mediaId": "18119419496113631",
+        "permalink": "https://www.instagram.com/reel/DfxUpTEh-Sj/",
+        "publishedAt": "2026-11-15T17:32:06+0000"
       }
     }
   ]
