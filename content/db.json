@@ -3358,6 +3358,272 @@
       }
     },
     {
+      "id": "2026-11-15-ad",
+      "date": "2026-11-15",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Yoğun iş temposunda öğle ve ikindi",
+      "angle": "mesai-duzeni",
+      "hook": "İş yoğunluğundan namaza bir türlü vakit kalmıyor mu?",
+      "script": {
+        "kind": "ad",
+        "topic": "Yoğun iş temposunda öğle ve ikindi",
+        "angle": "mesai-duzeni",
+        "hook": "İş yoğunluğundan namaza bir türlü vakit kalmıyor mu?",
+        "scenes": [
+          {
+            "vo": "İş yoğunluğundan namaza bir türlü vakit kalmıyor mu?",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "İŞTEN NAMAZA",
+                "VAKİT KALMIYOR MU?"
+              ],
+              "accent": [
+                "VAKİT"
+              ]
+            }
+          },
+          {
+            "vo": "Sebat günlük düzenini ve mesai saatlerini öğreniyor.",
+            "visual": {
+              "type": "phone",
+              "screen": "routine",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Günlük düzenini soruyor",
+              "cards": []
+            }
+          },
+          {
+            "vo": "Sonra iş düzenine göre öğle ve ikindi için bir plan çıkarıyor.",
+            "visual": {
+              "type": "phone",
+              "screen": "planTop",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "İş düzenine göre öğle–ikindi",
+              "cards": [
+                "features"
+              ]
+            }
+          },
+          {
+            "vo": "Hayatını plana değil, planı hayatına uydur.",
+            "visual": {
+              "type": "text",
+              "kicker": "",
+              "headline": "Planı hayatına uydur",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Planını ücretsiz oluşturmak için Sebat'ı dene.",
+            "visual": {
+              "type": "cta",
+              "headline": "Planını ücretsiz oluştur",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Mesai varken öğle ve ikindi mi kaçıyor? 💼\n\nSebat günlük düzenini öğrenir ve iş temposuna uygun bir öğle–ikindi planı önerir.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-main"
+      },
+      "sources": [],
+      "caption": "Mesai varken öğle ve ikindi mi kaçıyor? 💼\n\nSebat günlük düzenini öğrenir ve iş temposuna uygun bir öğle–ikindi planı önerir.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "published",
+      "errors": [
+        {
+          "at": "2026-11-15T09:31:33.130Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-15T09:33:06.953Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        }
+      ],
+      "createdAt": "2026-11-15T08:45:46.557Z",
+      "updatedAt": "2026-11-15T09:36:09.250Z",
+      "queueFile": "content/queue/ad/005-mesai-duzeni.json",
+      "videoFile": "output/2026-11-15/2026-11-15-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "38 kelime ≈ 21.1 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"Planını ücretsiz oluştur\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-11 \"Sabah namazına bir türlü uyanamıyor musun?\" (benzerlik 29%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "20.3 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -14.4 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-14.4 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "609 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.6 / 1.8 / 2.5 / 1.8 / 1.9"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-15T08:55:37.972Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17907476928395096",
+        "mediaId": "18218206669361066",
+        "permalink": "https://www.instagram.com/reel/DfweLhwByBB/",
+        "publishedAt": "2026-11-15T09:36:04+0000"
+      }
+    },
+    {
       "id": "2026-11-15-fact",
       "date": "2026-11-15",
       "slot": "fact",
