@@ -3930,6 +3930,324 @@
         "permalink": "https://www.instagram.com/reel/DfxUpTEh-Sj/",
         "publishedAt": "2026-11-15T17:32:06+0000"
       }
+    },
+    {
+      "id": "2026-11-16-fact",
+      "date": "2026-11-16",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "Kur'an'ın dilsel özellikleri",
+      "topic": "Söz bulamadığında: 28 harfin buluştuğu ayet",
+      "angle": "Kur'an'ın dilsel özellikleri",
+      "hook": "Bazen dua ederken, ne diyeceğini bilemezsin.",
+      "script": {
+        "kind": "fact",
+        "topic": "Söz bulamadığında: 28 harfin buluştuğu ayet",
+        "angle": "Kur'an'ın dilsel özellikleri",
+        "hook": "Bazen dua ederken, ne diyeceğini bilemezsin.",
+        "scenes": [
+          {
+            "vo": "Bazen dua ederken, ne diyeceğini bilemezsin.",
+            "visual": {
+              "type": "story",
+              "set": "room-night",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kur'an'da altı bin iki yüz otuz altı ayet var; sadece ikisi, Arap alfabesinin yirmi sekiz harfinin hepsini taşır.",
+            "visual": {
+              "type": "ayahGrid",
+              "highlight": [
+                "3:154",
+                "48:29"
+              ],
+              "label": "6236 ayet, tek tek tarandı",
+              "sub": "Her nokta bir ayet",
+              "idx": [
+                446,
+                4611
+              ],
+              "total": 6236
+            }
+          },
+          {
+            "vo": "Biri Fetih suresinin son ayeti; bütün harfler bu ayette buluşur.",
+            "visual": {
+              "type": "letters",
+              "ref": "48:29",
+              "label": "Fetih 48/29: 28 harf",
+              "found": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          },
+          {
+            "vo": "Ve bu ayet, secde eden insanları anlatır.",
+            "visual": {
+              "type": "story",
+              "set": "room-dawn",
+              "figure": "sujood",
+              "place": "",
+              "lightFrom": 0.3,
+              "lightTo": 0.7,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Yüzlerinde secde izinden nişanları vardır.",
+            "visual": {
+              "type": "ayah",
+              "ref": "48:29",
+              "words": [
+                18,
+                24
+              ],
+              "arabic": "سِيمَاهُمْ فِى وُجُوهِهِم مِّنْ أَثَرِ ٱلسُّجُودِ",
+              "meaning": "Yüzlerinde secde izinden nişanları vardır.",
+              "label": "Fetih 48/29 · anlam"
+            }
+          },
+          {
+            "vo": "Söz bulamadığında secdeye kapan; secde, kelimelere sığmayanı anlatır.",
+            "visual": {
+              "type": "story",
+              "set": "room-dawn",
+              "figure": "sujood",
+              "place": "",
+              "lightFrom": 0.7,
+              "lightTo": 1,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+            "visual": {
+              "type": "sources",
+              "title": "Kaynaklar",
+              "items": [
+                "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29"
+              ],
+              "badge": "Doğrulanmış bilgi"
+            }
+          }
+        ],
+        "caption": "Bazen dua ederken ne diyeceğini bilemezsin. 🤲\n\nKur'an'daki 6.236 ayetten yalnızca ikisi Arap alfabesinin 28 harfinin hepsini taşır: Âl-i İmrân 3/154 ve Fetih 48/29. Fetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nSöz bulamadığında secdeye kapan.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29 — tanzil.net/#48:29",
+        "hashtags": [
+          "#kuran",
+          "#kuranıkerim",
+          "#dinibilgi",
+          "#islam",
+          "#ayet",
+          "#sebat",
+          "#secde",
+          "#namaz"
+        ],
+        "sources": [
+          {
+            "title": "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29",
+            "url": "https://tanzil.net/#48:29",
+            "note": "6236 ayet kodla tarandı"
+          }
+        ],
+        "factId": "28-harf-iki-ayet",
+        "music": "fact-calm"
+      },
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29",
+          "url": "https://tanzil.net/#48:29",
+          "note": "6236 ayet kodla tarandı"
+        }
+      ],
+      "caption": "Bazen dua ederken ne diyeceğini bilemezsin. 🤲\n\nKur'an'daki 6.236 ayetten yalnızca ikisi Arap alfabesinin 28 harfinin hepsini taşır: Âl-i İmrân 3/154 ve Fetih 48/29. Fetih suresinin son ayeti secde edenleri anlatır: \"Yüzlerinde secde izinden nişanları vardır.\"\n\nSöz bulamadığında secdeye kapan.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Âl-i İmrân 3/154 ve Fetih 48/29 — tanzil.net/#48:29",
+      "hashtags": [
+        "#kuran",
+        "#kuranıkerim",
+        "#dinibilgi",
+        "#islam",
+        "#ayet",
+        "#sebat",
+        "#secde",
+        "#namaz"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-15T21:18:51.361Z",
+      "updatedAt": "2026-11-15T21:32:53.197Z",
+      "queueFile": "content/queue/fact/006-28-harf-iki-ayet.json",
+      "factId": "28-harf-iki-ayet",
+      "videoFile": "output/2026-11-16/2026-11-16-fact.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "63 kelime ≈ 34.0 sn (hedef 30-55)"
+          },
+          {
+            "id": "fact-verified",
+            "label": "Dini bilgi doğrulanmış kaynaktan",
+            "ok": true,
+            "severity": "error",
+            "detail": "durum=verified, sunulabilir=true, kod doğrulaması=true, kaynaklar incelendi=true"
+          },
+          {
+            "id": "sources",
+            "label": "Kaynaklar açıklamada",
+            "ok": true,
+            "severity": "error",
+            "detail": "1 kaynak"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-11 \"Gece herkes uyurken, içindekini kimseye anlatamadığın oldu mu?\" (benzerlik 8%)"
+          },
+          {
+            "id": "repeat-fact",
+            "label": "Bilgi son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "35.3 sn (hedef 30-55)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.1 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.1 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "1058 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1.9 / 2.2 / 1.9 / 2.2 / 1.6 / 1.4 / 2.1"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-15T21:32:53.196Z"
+      }
     }
   ]
 }
