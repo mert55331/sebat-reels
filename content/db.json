@@ -4356,10 +4356,26 @@
         "#secde",
         "#namaz"
       ],
-      "status": "approved",
-      "errors": [],
+      "status": "publish_failed",
+      "errors": [
+        {
+          "at": "2026-11-16T17:31:42.625Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-16T17:33:19.136Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        },
+        {
+          "at": "2026-11-16T17:35:56.134Z",
+          "step": "publish",
+          "message": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        }
+      ],
       "createdAt": "2026-11-15T21:18:51.361Z",
-      "updatedAt": "2026-11-15T21:32:53.197Z",
+      "updatedAt": "2026-11-16T17:35:56.135Z",
       "queueFile": "content/queue/fact/006-28-harf-iki-ayet.json",
       "factId": "28-harf-iki-ayet",
       "videoFile": "output/2026-11-16/2026-11-16-fact.mp4",
@@ -4501,6 +4517,11 @@
           }
         ],
         "at": "2026-11-15T21:32:53.196Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17907982440395096",
+        "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
       }
     }
   ]
