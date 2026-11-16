@@ -3932,6 +3932,260 @@
       }
     },
     {
+      "id": "2026-11-16-ad",
+      "date": "2026-11-16",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Her gün küçük ve net bir adım",
+      "angle": "gunluk-hedef",
+      "hook": "Büyük hedefler bazen insanı başlamadan yorar.",
+      "script": {
+        "kind": "ad",
+        "topic": "Her gün küçük ve net bir adım",
+        "angle": "gunluk-hedef",
+        "hook": "Büyük hedefler bazen insanı başlamadan yorar.",
+        "scenes": [
+          {
+            "vo": "Büyük hedefler bazen insanı başlamadan yorar.",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "BÜYÜK HEDEFLER",
+                "YORAR"
+              ],
+              "accent": [
+                "YORAR"
+              ]
+            }
+          },
+          {
+            "vo": "Seni ileri taşıyan, her gün atılan küçük adımlardır.",
+            "visual": {
+              "type": "text",
+              "kicker": "",
+              "headline": "Küçük adımlar ilerletir",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Sebat sana her gün küçük ve net bir adım verir.",
+            "visual": {
+              "type": "phone",
+              "screen": "planTop",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Her gün küçük, net bir adım",
+              "cards": [
+                "firstStep"
+              ]
+            }
+          },
+          {
+            "vo": "Beş dakikalık dersler, hatırlatmalar ve anına bağlama ile.",
+            "visual": {
+              "type": "list",
+              "title": "Planındakiler",
+              "items": [
+                "5 dakikalık dersler",
+                "Hatırlatmalar",
+                "Anına bağlama"
+              ]
+            }
+          },
+          {
+            "vo": "Bugünkü küçük adımını Sebat'la at.",
+            "visual": {
+              "type": "cta",
+              "headline": "Bugünkü adımını at",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Büyük hedefler korkutabilir; küçük adımlar ise ilerletir. 👣\n\nSebat sana her gün küçük ve net bir adım verir.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-reels"
+      },
+      "sources": [],
+      "caption": "Büyük hedefler korkutabilir; küçük adımlar ise ilerletir. 👣\n\nSebat sana her gün küçük ve net bir adım verir.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "published",
+      "errors": [],
+      "createdAt": "2026-11-16T08:45:46.824Z",
+      "updatedAt": "2026-11-16T09:32:03.216Z",
+      "queueFile": "content/queue/ad/006-gunluk-hedef.json",
+      "videoFile": "output/2026-11-16/2026-11-16-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "37 kelime ≈ 20.6 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"Bugünkü adımını at\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-12 \"Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?\" (benzerlik 10%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "20.3 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.2 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.2 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "609 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1.8 / 2.0 / 2.7 / 1.8 / 1.9"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-16T08:52:37.794Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17907841413395096",
+        "mediaId": "18130220929851168",
+        "permalink": "https://www.instagram.com/reel/DfzCgZbxnza/",
+        "publishedAt": "2026-11-16T09:31:58+0000"
+      }
+    },
+    {
       "id": "2026-11-16-fact",
       "date": "2026-11-16",
       "slot": "fact",
