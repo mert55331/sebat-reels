@@ -4356,7 +4356,7 @@
         "#secde",
         "#namaz"
       ],
-      "status": "publish_failed",
+      "status": "published",
       "errors": [
         {
           "at": "2026-11-16T17:31:42.625Z",
@@ -4375,7 +4375,7 @@
         }
       ],
       "createdAt": "2026-11-15T21:18:51.361Z",
-      "updatedAt": "2026-11-16T17:35:56.135Z",
+      "updatedAt": "2026-11-16T18:41:18.471Z",
       "queueFile": "content/queue/fact/006-28-harf-iki-ayet.json",
       "factId": "28-harf-iki-ayet",
       "videoFile": "output/2026-11-16/2026-11-16-fact.mp4",
@@ -4519,9 +4519,11 @@
         "at": "2026-11-15T21:32:53.196Z"
       },
       "publish": {
-        "attempts": 1,
-        "containerId": "17907982440395096",
-        "lastError": "Video yüklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+        "attempts": 2,
+        "containerId": "17908001493395096",
+        "mediaId": "17895308397617739",
+        "permalink": "https://www.instagram.com/reel/Df0BXEiBAr2/",
+        "publishedAt": "2026-11-16T18:41:12+0000"
       }
     }
   ]
