@@ -4525,6 +4525,255 @@
         "permalink": "https://www.instagram.com/reel/Df0BXEiBAr2/",
         "publishedAt": "2026-11-16T18:41:12+0000"
       }
+    },
+    {
+      "id": "2026-11-17-ad",
+      "date": "2026-11-17",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Kişiye özel öneriler",
+      "angle": "kisisel-oneriler",
+      "hook": "Herkesin namaz planı aynı olamaz.",
+      "script": {
+        "kind": "ad",
+        "topic": "Kişiye özel öneriler",
+        "angle": "kisisel-oneriler",
+        "hook": "Herkesin namaz planı aynı olamaz.",
+        "scenes": [
+          {
+            "vo": "Herkesin namaz planı aynı olamaz.",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "HERKESİN PLANI",
+                "AYNI OLAMAZ"
+              ],
+              "accent": [
+                "AYNI"
+              ]
+            }
+          },
+          {
+            "vo": "Sebat önce namazı ne kadar bildiğini soruyor.",
+            "visual": {
+              "type": "phone",
+              "screen": "know",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Ne kadar bildiğini soruyor",
+              "cards": []
+            }
+          },
+          {
+            "vo": "Neden başlamak istediğini ve gününün nasıl geçtiğini öğreniyor.",
+            "visual": {
+              "type": "phone",
+              "screen": "why",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Neden başlamak istiyorsun?",
+              "cards": []
+            }
+          },
+          {
+            "vo": "Sonra hatırlatma, ilk on dakika kuralı gibi sana özel öneriler sunuyor.",
+            "visual": {
+              "type": "list",
+              "title": "Sana özel öneriler",
+              "items": [
+                "Hatırlatma + anına bağlama",
+                "İlk 10 dakika kuralı",
+                "Mesai düzenine göre"
+              ]
+            }
+          },
+          {
+            "vo": "Sana özel planını Sebat'ta oluştur.",
+            "visual": {
+              "type": "cta",
+              "headline": "Sana özel planını oluştur",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Herkesin günü, bilgisi ve zorlandığı şey farklı. ✨\n\nSebat birkaç kısa soruyla seni tanır ve sana özel öneriler içeren bir plan hazırlar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-reels"
+      },
+      "sources": [],
+      "caption": "Herkesin günü, bilgisi ve zorlandığı şey farklı. ✨\n\nSebat birkaç kısa soruyla seni tanır ve sana özel öneriler içeren bir plan hazırlar.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-17T00:30:25.824Z",
+      "updatedAt": "2026-11-17T00:38:01.880Z",
+      "queueFile": "content/queue/ad/007-kisisel-oneriler.json",
+      "videoFile": "output/2026-11-17/2026-11-17-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "36 kelime ≈ 20.1 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"Sana özel planını oluştur\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-12 \"Namaz kılmayı bilmiyorum diye başlamayı mı erteliyorsun?\" (benzerlik 8%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "20.3 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -14.9 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-14.9 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "609 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.1 / 2.1 / 1.9 / 2.1 / 1.8"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-17T00:38:01.879Z"
+      }
     }
   ]
 }
