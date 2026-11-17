@@ -4629,10 +4629,10 @@
         "#manevigelişim",
         "#müslüman"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-17T00:30:25.824Z",
-      "updatedAt": "2026-11-17T00:38:01.880Z",
+      "updatedAt": "2026-11-17T09:32:02.088Z",
       "queueFile": "content/queue/ad/007-kisisel-oneriler.json",
       "videoFile": "output/2026-11-17/2026-11-17-ad.mp4",
       "qc": {
@@ -4773,6 +4773,13 @@
           }
         ],
         "at": "2026-11-17T00:38:01.879Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17908190877395096",
+        "mediaId": "17879804328574206",
+        "permalink": "https://www.instagram.com/reel/Df1nSyqsI7q/",
+        "publishedAt": "2026-11-17T09:31:55+0000"
       }
     }
   ]
