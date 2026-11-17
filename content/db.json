@@ -4781,6 +4781,313 @@
         "permalink": "https://www.instagram.com/reel/Df1nSyqsI7q/",
         "publishedAt": "2026-11-17T09:31:55+0000"
       }
+    },
+    {
+      "id": "2026-11-17-fact",
+      "date": "2026-11-17",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "İslam tarihi",
+      "topic": "Kaybolmuş hissettiğinde: her gün döndüğün yön",
+      "angle": "İslam tarihi",
+      "hook": "Kaybolmuş gibi hissettiğin oldu mu?",
+      "script": {
+        "kind": "fact",
+        "topic": "Kaybolmuş hissettiğinde: her gün döndüğün yön",
+        "angle": "İslam tarihi",
+        "hook": "Kaybolmuş gibi hissettiğin oldu mu?",
+        "scenes": [
+          {
+            "vo": "Kaybolmuş gibi hissettiğin oldu mu?",
+            "visual": {
+              "type": "story",
+              "set": "room-night",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Dünyanın dört bir yanında milyonlarca insan, her gün aynı noktaya döner.",
+            "visual": {
+              "type": "story",
+              "set": "kaaba",
+              "figure": "none",
+              "place": "",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Ama o şehrin adı, Mekke, Kur'an'da sadece bir kez geçer.",
+            "visual": {
+              "type": "stat",
+              "value": "1",
+              "label": "kez: Fetih 48/24",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Bir kez de Bekke adıyla.",
+            "visual": {
+              "type": "ayahGrid",
+              "highlight": [
+                "3:96",
+                "48:24"
+              ],
+              "label": "Mekke ve Bekke",
+              "sub": "6236 ayet içinde iki nokta",
+              "idx": [
+                388,
+                4606
+              ],
+              "total": 6236
+            }
+          },
+          {
+            "vo": "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.",
+            "visual": {
+              "type": "ayah",
+              "ref": "3:96",
+              "words": [
+                0,
+                10
+              ],
+              "arabic": "إِنَّ أَوَّلَ بَيْتٍۢ وُضِعَ لِلنَّاسِ لَلَّذِى بِبَكَّةَ مُبَارَكًۭا وَهُدًۭى لِّلْعَٰلَمِينَ",
+              "meaning": "İnsanlar için kurulan ilk ev, Bekke'deki o mübarek ve âlemlere yol gösteren evdir.",
+              "label": "Âl-i İmrân 3/96 · anlam"
+            }
+          },
+          {
+            "vo": "Ve sen her namazda yüzünü oraya çeviriyorsun. Yönünü hiç kaybetmedin.",
+            "visual": {
+              "type": "story",
+              "set": "room-dawn",
+              "figure": "sujood",
+              "place": "",
+              "lightFrom": 0.4,
+              "lightTo": 1,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+            "visual": {
+              "type": "sources",
+              "title": "Kaynaklar",
+              "items": [
+                "Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96",
+                "TDV İslâm Ansiklopedisi · Mekke"
+              ],
+              "badge": "Doğrulanmış bilgi"
+            }
+          }
+        ],
+        "caption": "Kaybolmuş gibi hissettiğin oldu mu? 🕋\n\nDünyanın dört bir yanında milyonlarca insan her gün aynı noktaya döner. Ama \"Mekke\" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24); bir kez de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96)\n\nVe sen her namazda yüzünü oraya çeviriyorsun.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 — tanzil.net/#48:24\n• Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mekke",
+        "hashtags": [
+          "#kuran",
+          "#kuranıkerim",
+          "#dinibilgi",
+          "#islam",
+          "#ayet",
+          "#sebat",
+          "#mekke",
+          "#kabe"
+        ],
+        "sources": [
+          {
+            "title": "Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96",
+            "url": "https://tanzil.net/#48:24",
+            "note": "Geçiş sayıları kodla doğrulandı"
+          },
+          {
+            "title": "Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi",
+            "url": "https://islamansiklopedisi.org.tr/mekke",
+            "note": "Mekke (Fetih 48/24) ve Bekke (Âl-i İmrân 3/96) adları"
+          }
+        ],
+        "factId": "mekke-bir-kez",
+        "music": "fact-calm"
+      },
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96",
+          "url": "https://tanzil.net/#48:24",
+          "note": "Geçiş sayıları kodla doğrulandı"
+        },
+        {
+          "title": "Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/mekke",
+          "note": "Mekke (Fetih 48/24) ve Bekke (Âl-i İmrân 3/96) adları"
+        }
+      ],
+      "caption": "Kaybolmuş gibi hissettiğin oldu mu? 🕋\n\nDünyanın dört bir yanında milyonlarca insan her gün aynı noktaya döner. Ama \"Mekke\" adı Kur'an'da yalnızca bir kez geçer (Fetih 48/24); bir kez de \"Bekke\" diye anılır: \"İnsanlar için kurulan ilk ev, Bekke'deki o mübarek evdir.\" (Âl-i İmrân 3/96)\n\nVe sen her namazda yüzünü oraya çeviriyorsun.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Fetih 48/24 ve Âl-i İmrân 3/96 — tanzil.net/#48:24\n• Nebi Bozkurt, M. Sabri Küçükaşçı, \"Mekke\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/mekke",
+      "hashtags": [
+        "#kuran",
+        "#kuranıkerim",
+        "#dinibilgi",
+        "#islam",
+        "#ayet",
+        "#sebat",
+        "#mekke",
+        "#kabe"
+      ],
+      "status": "published",
+      "errors": [],
+      "createdAt": "2026-11-17T16:45:42.396Z",
+      "updatedAt": "2026-11-17T17:32:02.554Z",
+      "queueFile": "content/queue/fact/007-mekke-bir-kez.json",
+      "factId": "mekke-bir-kez",
+      "videoFile": "output/2026-11-17/2026-11-17-fact.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "59 kelime ≈ 32.0 sn (hedef 30-55)"
+          },
+          {
+            "id": "fact-verified",
+            "label": "Dini bilgi doğrulanmış kaynaktan",
+            "ok": true,
+            "severity": "error",
+            "detail": "durum=verified, sunulabilir=true, kod doğrulaması=true, kaynaklar incelendi=true"
+          },
+          {
+            "id": "sources",
+            "label": "Kaynaklar açıklamada",
+            "ok": true,
+            "severity": "error",
+            "detail": "2 kaynak"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-13 \"Hiç kendini değersiz hissettin mi?\" (benzerlik 14%)"
+          },
+          {
+            "id": "repeat-fact",
+            "label": "Bilgi son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "30.3 sn (hedef 30-55)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.0 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.0 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "909 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.5 / 2.1 / 2.2 / 2.6 / 2.1 / 1.8 / 2.1"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-17T16:52:32.922Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17908333326395096",
+        "mediaId": "18060446546569911",
+        "permalink": "https://www.instagram.com/reel/Df2eOVXwH2S/",
+        "publishedAt": "2026-11-17T17:31:54+0000"
+      }
     }
   ]
 }
