@@ -5088,6 +5088,312 @@
         "permalink": "https://www.instagram.com/reel/Df2eOVXwH2S/",
         "publishedAt": "2026-11-17T17:31:54+0000"
       }
+    },
+    {
+      "id": "2026-11-18-fact",
+      "date": "2026-11-18",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "İslam tarihi",
+      "topic": "Bir yere ait olmak yetmez: Peygamberin amcası",
+      "angle": "İslam tarihi",
+      "hook": "Bazen insan, bir yere ait olmanın onu kurtaracağını sanır.",
+      "script": {
+        "kind": "fact",
+        "topic": "Bir yere ait olmak yetmez: Peygamberin amcası",
+        "angle": "İslam tarihi",
+        "hook": "Bazen insan, bir yere ait olmanın onu kurtaracağını sanır.",
+        "scenes": [
+          {
+            "vo": "Bazen insan, bir yere ait olmanın onu kurtaracağını sanır.",
+            "visual": {
+              "type": "story",
+              "set": "room-night",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Peygamberimizin öz amcası, ona en sert karşı çıkanlardan biriydi.",
+            "visual": {
+              "type": "story",
+              "set": "old-city",
+              "figure": "none",
+              "place": "Mekke",
+              "lightFrom": 0,
+              "lightTo": 0,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Ve bir sure, onun adıyla başladı: Ebû Leheb'in iki eli kurusun.",
+            "visual": {
+              "type": "ayah",
+              "ref": "111:1",
+              "words": [
+                0,
+                5
+              ],
+              "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+              "meaning": "Ebû Leheb'in iki eli kurusun; kurudu da.",
+              "label": "Tebbet 111/1 · anlam"
+            }
+          },
+          {
+            "vo": "Vahiy sırasına göre, bir müşrikin adıyla anıldığı ilk ayetler bunlardır.",
+            "visual": {
+              "type": "text",
+              "kicker": "Tarihî not",
+              "headline": "Adıyla anılan ilk müşrik",
+              "sub": "Vahiy sırasına göre"
+            }
+          },
+          {
+            "vo": "Ne malı ona fayda verdi, ne de kazandıkları.",
+            "visual": {
+              "type": "ayah",
+              "ref": "111:2",
+              "words": [
+                0,
+                6
+              ],
+              "arabic": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+              "meaning": "Ne malı ona fayda verdi, ne de kazandıkları.",
+              "label": "Tebbet 111/2 · anlam"
+            }
+          },
+          {
+            "vo": "Peygambere akraba olmak bile yetmedi. Asıl olan, kalpteki iman.",
+            "visual": {
+              "type": "story",
+              "set": "room-dawn",
+              "figure": "sitting",
+              "place": "",
+              "lightFrom": 0.3,
+              "lightTo": 1,
+              "pan": "none"
+            }
+          },
+          {
+            "vo": "Kaynaklar açıklamada. Her gün bir bilgi için takip et.",
+            "visual": {
+              "type": "sources",
+              "title": "Kaynaklar",
+              "items": [
+                "Kur'an-ı Kerim, Tebbet 111/1",
+                "TDV İslâm Ansiklopedisi · Ebû Leheb",
+                "TDV İslâm Ansiklopedisi · Tebbet Sûresi"
+              ],
+              "badge": "Doğrulanmış bilgi"
+            }
+          }
+        ],
+        "caption": "Bazen insan bir yere ait olmanın onu kurtaracağını sanır. 📜\n\nPeygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. Tebbet suresi onun adıyla başlar ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nAsıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
+        "hashtags": [
+          "#kuran",
+          "#kuranıkerim",
+          "#dinibilgi",
+          "#islam",
+          "#ayet",
+          "#sebat",
+          "#tebbetsuresi"
+        ],
+        "sources": [
+          {
+            "title": "Kur'an-ı Kerim, Tebbet 111/1",
+            "url": "https://tanzil.net/#111:1",
+            "note": "Adın geçtiği tek yer kodla doğrulandı"
+          },
+          {
+            "title": "Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi",
+            "url": "https://islamansiklopedisi.org.tr/ebu-leheb",
+            "note": "İlk defa bu ayetlerle bir müşrik ismen zikredilerek tehdit edilir"
+          },
+          {
+            "title": "Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi",
+            "url": "https://islamansiklopedisi.org.tr/tebbet-suresi",
+            "note": "Surenin ilk üç ayeti Ebû Leheb hakkında"
+          }
+        ],
+        "factId": "ebu-leheb-amca",
+        "music": "fact-calm"
+      },
+      "sources": [
+        {
+          "title": "Kur'an-ı Kerim, Tebbet 111/1",
+          "url": "https://tanzil.net/#111:1",
+          "note": "Adın geçtiği tek yer kodla doğrulandı"
+        },
+        {
+          "title": "Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/ebu-leheb",
+          "note": "İlk defa bu ayetlerle bir müşrik ismen zikredilerek tehdit edilir"
+        },
+        {
+          "title": "Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/tebbet-suresi",
+          "note": "Surenin ilk üç ayeti Ebû Leheb hakkında"
+        }
+      ],
+      "caption": "Bazen insan bir yere ait olmanın onu kurtaracağını sanır. 📜\n\nPeygamberimizin öz amcası Ebû Leheb'in adı Kur'an'da geçer; ama övgüyle değil. Tebbet suresi onun adıyla başlar ve vahiy sırasına göre bir müşrikin ilk kez adıyla anıldığı ayetlerdir: \"Ne malı ona fayda verdi, ne de kazandıkları.\" (111/2)\n\nAsıl olan kalpteki iman.\n\nNasıl doğruladık? Sayılar Tanzil Kur'an metni üzerinde kodla yeniden sayıldı, bilgiler TDV İslâm Ansiklopedisi ile karşılaştırıldı.\n\nKaynaklar:\n• Kur'an-ı Kerim, Tebbet 111/1 — tanzil.net/#111:1\n• Mehmet Ali Kapar, \"Ebû Leheb\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/ebu-leheb\n• Abdulhamit Birışık, \"Tebbet Sûresi\", TDV İslâm Ansiklopedisi — islamansiklopedisi.org.tr/tebbet-suresi",
+      "hashtags": [
+        "#kuran",
+        "#kuranıkerim",
+        "#dinibilgi",
+        "#islam",
+        "#ayet",
+        "#sebat",
+        "#tebbetsuresi"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-17T23:39:39.656Z",
+      "updatedAt": "2026-11-17T23:53:03.455Z",
+      "queueFile": "content/queue/fact/008-ebu-leheb-amca.json",
+      "factId": "ebu-leheb-amca",
+      "videoFile": "output/2026-11-18/2026-11-18-fact.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "65 kelime ≈ 35.0 sn (hedef 30-55)"
+          },
+          {
+            "id": "fact-verified",
+            "label": "Dini bilgi doğrulanmış kaynaktan",
+            "ok": true,
+            "severity": "error",
+            "detail": "durum=verified, sunulabilir=true, kod doğrulaması=true, kaynaklar incelendi=true"
+          },
+          {
+            "id": "sources",
+            "label": "Kaynaklar açıklamada",
+            "ok": true,
+            "severity": "error",
+            "detail": "3 kaynak"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-15 \"Hayat bazen öyle ağırlaşır ki, her şey zor gelir.\" (benzerlik 10%)"
+          },
+          {
+            "id": "repeat-fact",
+            "label": "Bilgi son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "33.8 sn (hedef 30-55)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -15.1 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-15.1 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "1014 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.3 / 1.9 / 2.1 / 2.1 / 2.3 / 1.9 / 2.1"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-17T23:53:03.454Z"
+      }
     }
   ]
 }
