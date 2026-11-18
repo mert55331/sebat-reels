@@ -5656,6 +5656,30 @@
         "permalink": "https://www.instagram.com/reel/Df5DDG-gC0v/",
         "publishedAt": "2026-11-18T17:32:09+0000"
       }
+    },
+    {
+      "id": "2026-11-19-fact",
+      "date": "2026-11-19",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "",
+      "topic": "",
+      "angle": "",
+      "hook": "",
+      "script": null,
+      "sources": [],
+      "caption": "",
+      "hashtags": [],
+      "status": "failed",
+      "errors": [
+        {
+          "at": "2026-11-18T23:08:54.156Z",
+          "step": "produce",
+          "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
+        }
+      ],
+      "createdAt": "2026-11-18T23:08:54.156Z",
+      "updatedAt": "2026-11-18T23:08:54.158Z"
     }
   ]
 }
