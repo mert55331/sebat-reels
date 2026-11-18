@@ -5191,10 +5191,10 @@
         "#manevigelişim",
         "#müslüman"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-18T00:54:53.573Z",
-      "updatedAt": "2026-11-18T01:02:56.419Z",
+      "updatedAt": "2026-11-18T09:32:09.049Z",
       "queueFile": "content/queue/ad/008-ilerleme.json",
       "videoFile": "output/2026-11-18/2026-11-18-ad.mp4",
       "qc": {
@@ -5335,6 +5335,13 @@
           }
         ],
         "at": "2026-11-18T01:02:56.418Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17908526064395096",
+        "mediaId": "18122173537988320",
+        "permalink": "https://www.instagram.com/reel/Df4MGdYTlXL/",
+        "publishedAt": "2026-11-18T09:32:02+0000"
       }
     },
     {
