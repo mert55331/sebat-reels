@@ -5090,6 +5090,254 @@
       }
     },
     {
+      "id": "2026-11-18-ad",
+      "date": "2026-11-18",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "Sebat reklamı",
+      "topic": "Yolunun neresinde olduğunu görmek",
+      "angle": "ilerleme",
+      "hook": "Namaz yolculuğunda bugün nerede olduğunu ve nereye gittiğini görmek ister misin?",
+      "script": {
+        "kind": "ad",
+        "topic": "Yolunun neresinde olduğunu görmek",
+        "angle": "ilerleme",
+        "hook": "Namaz yolculuğunda bugün nerede olduğunu ve nereye gittiğini görmek ister misin?",
+        "scenes": [
+          {
+            "vo": "Namaz yolculuğunda bugün nerede olduğunu ve nereye gittiğini görmek ister misin?",
+            "visual": {
+              "type": "hook",
+              "lines": [
+                "NEREYE GİTTİĞİNİ",
+                "GÖRMEK İSTER MİSİN?"
+              ],
+              "accent": [
+                "GÖRMEK"
+              ]
+            }
+          },
+          {
+            "vo": "Sebat'ta altmış altı günlük bir yolun var.",
+            "visual": {
+              "type": "stat",
+              "value": "66",
+              "label": "günlük yolculuk",
+              "sub": ""
+            }
+          },
+          {
+            "vo": "Hangi haftada hangi vaktin ekleneceğini önceden, tek ekranda görürsün.",
+            "visual": {
+              "type": "phone",
+              "screen": "planFull",
+              "scroll": [
+                0.45,
+                0.6
+              ],
+              "headline": "Hafta hafta yolun",
+              "cards": [
+                "yolun"
+              ]
+            }
+          },
+          {
+            "vo": "Planın, senin cevaplarına göre adım adım hazırlanır.",
+            "visual": {
+              "type": "phone",
+              "screen": "checklist",
+              "scroll": [
+                0,
+                0.1
+              ],
+              "headline": "Cevaplarına göre hazırlanır",
+              "cards": []
+            }
+          },
+          {
+            "vo": "Yolculuğunun ilk gününü bugün başlat.",
+            "visual": {
+              "type": "cta",
+              "headline": "İlk gününü bugün başlat",
+              "sub": "Planını ücretsiz oluştur",
+              "button": "Planımı oluştur"
+            }
+          }
+        ],
+        "caption": "Nereye gittiğini bilmek devam etmeyi kolaylaştırır. 🗺️\n\nSebat'ta 66 günlük yolunu hafta hafta görürsün.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+        "hashtags": [
+          "#sebat",
+          "#namaz",
+          "#namazkılmak",
+          "#namazdüzeni",
+          "#alışkanlık",
+          "#66gün",
+          "#manevigelişim",
+          "#müslüman"
+        ],
+        "sources": [],
+        "factId": "",
+        "music": "ad-reels"
+      },
+      "sources": [],
+      "caption": "Nereye gittiğini bilmek devam etmeyi kolaylaştırır. 🗺️\n\nSebat'ta 66 günlük yolunu hafta hafta görürsün.\n\nPlanını ücretsiz oluşturmak için profildeki bağlantıya dokun.",
+      "hashtags": [
+        "#sebat",
+        "#namaz",
+        "#namazkılmak",
+        "#namazdüzeni",
+        "#alışkanlık",
+        "#66gün",
+        "#manevigelişim",
+        "#müslüman"
+      ],
+      "status": "approved",
+      "errors": [],
+      "createdAt": "2026-11-18T00:54:53.573Z",
+      "updatedAt": "2026-11-18T01:02:56.419Z",
+      "queueFile": "content/queue/ad/008-ilerleme.json",
+      "videoFile": "output/2026-11-18/2026-11-18-ad.mp4",
+      "qc": {
+        "passed": true,
+        "checks": [
+          {
+            "id": "promises",
+            "label": "Gerçek dışı vaat yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Yasaklı ifade bulunmadı"
+          },
+          {
+            "id": "miracle",
+            "label": "Tartışmalı bilgi 'kesin mucize' olarak sunulmuyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Uygun"
+          },
+          {
+            "id": "overflow",
+            "label": "Ekran yazıları sınırlar içinde (taşma yok)",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm yazılar sınırlar içinde"
+          },
+          {
+            "id": "est-duration",
+            "label": "Tahmini süre uygun",
+            "ok": true,
+            "severity": "warn",
+            "detail": "39 kelime ≈ 21.6 sn (hedef 20-25)"
+          },
+          {
+            "id": "cta",
+            "label": "Son sahne CTA",
+            "ok": true,
+            "severity": "error",
+            "detail": "\"İlk gününü bugün başlat\""
+          },
+          {
+            "id": "screens",
+            "label": "Gerçek uygulama ekranı kullanılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "Var"
+          },
+          {
+            "id": "repeat-hook",
+            "label": "Hook son 30 günle aynı değil",
+            "ok": true,
+            "severity": "error",
+            "detail": "En benzer: 2026-11-15 \"İş yoğunluğundan namaza bir türlü vakit kalmıyor mu?\" (benzerlik 12%)"
+          },
+          {
+            "id": "repeat-angle",
+            "label": "Reklam açısı son 30 günde kullanılmamış",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Uygun"
+          },
+          {
+            "id": "opens",
+            "label": "Video açılıyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "ffprobe okudu"
+          },
+          {
+            "id": "duration",
+            "label": "Süre doğru",
+            "ok": true,
+            "severity": "error",
+            "detail": "21.3 sn (hedef 20-25)"
+          },
+          {
+            "id": "resolution",
+            "label": "Çözünürlük 1080×1920 (9:16)",
+            "ok": true,
+            "severity": "error",
+            "detail": "1080×1920"
+          },
+          {
+            "id": "codec",
+            "label": "H.264 + AAC",
+            "ok": true,
+            "severity": "error",
+            "detail": "h264/yuv420p + aac"
+          },
+          {
+            "id": "audio",
+            "label": "Ses var",
+            "ok": true,
+            "severity": "error",
+            "detail": "Entegre ses yüksekliği -14.9 LUFS"
+          },
+          {
+            "id": "loudness",
+            "label": "Ses seviyesi Instagram için uygun (-18…-9 LUFS)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "-14.9 LUFS"
+          },
+          {
+            "id": "frames",
+            "label": "Kareler okunabiliyor",
+            "ok": true,
+            "severity": "error",
+            "detail": "640 kare"
+          },
+          {
+            "id": "black",
+            "label": "Siyah/boş kare yok",
+            "ok": true,
+            "severity": "error",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "freeze",
+            "label": "Donmuş/bozuk görüntü yok (2.5 sn+)",
+            "ok": true,
+            "severity": "warn",
+            "detail": "Bulunmadı"
+          },
+          {
+            "id": "speech",
+            "label": "Seslendirme hızı anlaşılır (1.0-4.4 kelime/sn)",
+            "ok": true,
+            "severity": "error",
+            "detail": "2.3 / 2.4 / 1.8 / 1.9 / 1.8"
+          },
+          {
+            "id": "captions",
+            "label": "Altyazılar seslendirmeyle senkron",
+            "ok": true,
+            "severity": "error",
+            "detail": "Tüm kelimeler zamanlı"
+          }
+        ],
+        "at": "2026-11-18T01:02:56.418Z"
+      }
+    },
+    {
       "id": "2026-11-18-fact",
       "date": "2026-11-18",
       "slot": "fact",
