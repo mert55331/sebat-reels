@@ -5503,10 +5503,10 @@
         "#sebat",
         "#tebbetsuresi"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-17T23:39:39.656Z",
-      "updatedAt": "2026-11-17T23:53:03.455Z",
+      "updatedAt": "2026-11-18T17:32:16.402Z",
       "queueFile": "content/queue/fact/008-ebu-leheb-amca.json",
       "factId": "ebu-leheb-amca",
       "videoFile": "output/2026-11-18/2026-11-18-fact.mp4",
@@ -5648,6 +5648,13 @@
           }
         ],
         "at": "2026-11-17T23:53:03.454Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17908652091395096",
+        "mediaId": "18426220327159944",
+        "permalink": "https://www.instagram.com/reel/Df5DDG-gC0v/",
+        "publishedAt": "2026-11-18T17:32:09+0000"
       }
     }
   ]
