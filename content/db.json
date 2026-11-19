@@ -5771,10 +5771,10 @@
         "#manevigelişim",
         "#müslüman"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-19T00:15:21.192Z",
-      "updatedAt": "2026-11-19T00:20:48.092Z",
+      "updatedAt": "2026-11-19T09:32:11.483Z",
       "queueFile": "content/queue/ad/009-pazartesi.json",
       "videoFile": "output/2026-11-19/2026-11-19-ad.mp4",
       "qc": {
@@ -5915,6 +5915,13 @@
           }
         ],
         "at": "2026-11-19T00:20:48.091Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17908841370395096",
+        "mediaId": "18120289577008996",
+        "permalink": "https://www.instagram.com/reel/Df6w5N5id2m/",
+        "publishedAt": "2026-11-19T09:32:05+0000"
       }
     },
     {
