@@ -6052,10 +6052,10 @@
         "#manevigelişim",
         "#müslüman"
       ],
-      "status": "approved",
+      "status": "published",
       "errors": [],
       "createdAt": "2026-11-20T00:34:06.072Z",
-      "updatedAt": "2026-11-20T00:41:40.834Z",
+      "updatedAt": "2026-11-20T09:32:07.430Z",
       "queueFile": "content/queue/ad/010-yol-haritasi.json",
       "videoFile": "output/2026-11-20/2026-11-20-ad.mp4",
       "qc": {
@@ -6196,6 +6196,13 @@
           }
         ],
         "at": "2026-11-20T00:41:40.833Z"
+      },
+      "publish": {
+        "attempts": 1,
+        "containerId": "17909165709395096",
+        "mediaId": "18116912858150383",
+        "permalink": "https://www.instagram.com/reel/Df9VsYzS8K5/",
+        "publishedAt": "2026-11-20T09:32:02+0000"
       }
     },
     {
