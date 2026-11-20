@@ -6221,13 +6221,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-20T16:45:47.590Z",
+          "at": "2026-11-20T17:16:30.803Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-20T16:45:47.590Z",
-      "updatedAt": "2026-11-20T16:45:47.591Z"
+      "createdAt": "2026-11-20T17:16:30.803Z",
+      "updatedAt": "2026-11-20T17:16:30.805Z"
     }
   ]
 }
