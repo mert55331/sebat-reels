@@ -42,7 +42,7 @@
         }
       ],
       "notes": "Kelime sayısı sayım yöntemine göre 128-129 arası değişebildiği için videoda kesin kelime sayısı söylenmez; 'en uzun' ve 'tek sayfa' bilgisi her yöntemde aynıdır.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -115,7 +115,7 @@
         }
       ],
       "notes": "Ayet sayısı bakımından Asr ve Nasr da 3 ayettir; 'en kısa' ifadesi kelime/harf sayısına göredir, videoda bu belirtilmeli.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -188,7 +188,7 @@
           "note": "Neml 30 besmelesi ayetin parçasıdır; Tevbe başında besmele olmamasına dair görüşler"
         }
       ],
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -241,7 +241,7 @@
           "note": "\"Kur'an'da ismiyle anılan yegâne kadındır\"; adı 34 yerde geçer, 23'ü \"Îsâ b. Meryem\" şeklinde"
         }
       ],
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -293,7 +293,7 @@
           "note": "29 surenin başında; anlamları hakkında çok farklı görüşler"
         }
       ],
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -400,7 +400,7 @@
         }
       ],
       "notes": "Bir ismin az geçmesi önemsiz olduğu anlamına gelmez; video bunu ima etmemeli.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -493,7 +493,7 @@
       "notes": "Evlatlık bağlamı hassastır; video yalnızca adın geçtiği bilgisini ve kısa kimliğini verir, tartışmalı yorumlara girmez.",
       "sourcesReviewed": true,
       "sourcesReviewedAt": "2026-11-10",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -543,7 +543,7 @@
       ],
       "sourcesReviewed": true,
       "sourcesReviewedAt": "2026-11-10",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -589,7 +589,7 @@
       ],
       "sourcesReviewed": true,
       "sourcesReviewedAt": "2026-11-10",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -626,7 +626,7 @@
       ],
       "sourcesReviewed": true,
       "sourcesReviewedAt": "2026-11-10",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -676,7 +676,7 @@
         }
       ],
       "sourcesReviewNote": "Metnin kendisine ait bilgi: birincil kaynak Kur'an metni (Tanzil), tüm 6236 ayet kodla tarandı.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -730,7 +730,7 @@
         }
       ],
       "sourcesReviewNote": "Metnin kendisine ait bilgi: birincil kaynak Kur'an metni (Tanzil), tüm 6236 ayet kodla tarandı.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -825,7 +825,7 @@
         }
       ],
       "sourcesReviewNote": "Metnin kendisine ait bilgi: birincil kaynak Kur'an metni (Tanzil), tüm 6236 ayet kodla tarandı.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -882,7 +882,7 @@
           "note": "Kur'ân-ı Kerîm'de adı geçen yegâne ay ramazan ayıdır."
         }
       ],
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -939,7 +939,7 @@
         }
       ],
       "notes": "'Adı geçen tek düşman' DENMEZ (TDV desteklemiyor).",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -998,7 +998,7 @@
           "note": "Mekke (Fetih 48/24) ve Bekke (Âl-i İmrân 3/96) adları"
         }
       ],
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -1051,7 +1051,7 @@
           "note": "Tekil yevm biçimleri: 348; 'yevm' içeren tüm biçimler: 451"
         }
       ],
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -1090,7 +1090,7 @@
         }
       ],
       "notes": "Sayım yöntemine bağlı. Kesin mucize olarak sunulmaz. Kullanılacaksa yalnızca 'neden tartışmalı' açısıyla ve dikkatle.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
@@ -1124,7 +1124,7 @@
         }
       ],
       "notes": "Tartışmalı ve bazı sayımlar metin değişikliği gerektiriyor. Kesin matematiksel mucize olarak ASLA sunulmaz.",
-      "lastVerified": "2026-11-20",
+      "lastVerified": "2026-11-21",
       "verification": {
         "ok": true,
         "text": "Tanzil (api.alquran.cloud) quran-simple-clean / quran-uthmani",
