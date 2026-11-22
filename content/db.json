@@ -6317,13 +6317,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-22T17:10:25.653Z",
+          "at": "2026-11-22T17:46:00.956Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-22T17:10:25.653Z",
-      "updatedAt": "2026-11-22T17:10:25.654Z"
+      "createdAt": "2026-11-22T17:46:00.955Z",
+      "updatedAt": "2026-11-22T17:46:00.957Z"
     }
   ]
 }
