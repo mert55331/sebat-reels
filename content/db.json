@@ -6365,13 +6365,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-23T16:45:56.996Z",
+          "at": "2026-11-23T20:33:25.630Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-23T16:45:56.996Z",
-      "updatedAt": "2026-11-23T16:45:56.998Z"
+      "createdAt": "2026-11-23T20:33:25.630Z",
+      "updatedAt": "2026-11-23T20:33:25.631Z"
     }
   ]
 }
