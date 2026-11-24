@@ -6413,13 +6413,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-23T21:59:59.031Z",
+          "at": "2026-11-24T16:45:52.333Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-23T21:59:59.031Z",
-      "updatedAt": "2026-11-23T21:59:59.033Z"
+      "createdAt": "2026-11-24T16:45:52.333Z",
+      "updatedAt": "2026-11-24T16:45:52.335Z"
     }
   ]
 }
