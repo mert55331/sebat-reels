@@ -6461,13 +6461,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-25T16:45:53.254Z",
+          "at": "2026-11-25T18:50:09.354Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-25T16:45:53.254Z",
-      "updatedAt": "2026-11-25T16:45:53.256Z"
+      "createdAt": "2026-11-25T18:50:09.354Z",
+      "updatedAt": "2026-11-25T18:50:09.355Z"
     }
   ]
 }
