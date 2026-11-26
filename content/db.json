@@ -6509,13 +6509,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-26T19:00:27.117Z",
+          "at": "2026-11-26T19:31:42.886Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-26T19:00:27.116Z",
-      "updatedAt": "2026-11-26T19:00:27.118Z"
+      "createdAt": "2026-11-26T19:31:42.886Z",
+      "updatedAt": "2026-11-26T19:31:42.887Z"
     }
   ]
 }
