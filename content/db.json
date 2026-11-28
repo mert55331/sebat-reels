@@ -6629,13 +6629,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-28T22:45:34.250Z",
+          "at": "2026-11-28T23:37:17.553Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-28T22:45:34.250Z",
-      "updatedAt": "2026-11-28T22:45:34.251Z"
+      "createdAt": "2026-11-28T23:37:17.553Z",
+      "updatedAt": "2026-11-28T23:37:17.554Z"
     }
   ]
 }
