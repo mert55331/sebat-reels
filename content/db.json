@@ -6725,13 +6725,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-11-30T22:36:24.085Z",
+          "at": "2026-11-30T23:19:55.917Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-11-30T22:36:24.084Z",
-      "updatedAt": "2026-11-30T22:36:24.086Z"
+      "createdAt": "2026-11-30T23:19:55.917Z",
+      "updatedAt": "2026-11-30T23:19:55.918Z"
     }
   ]
 }
