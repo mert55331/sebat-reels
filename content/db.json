@@ -6893,13 +6893,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-04T17:25:47.718Z",
+          "at": "2026-12-04T17:59:12.890Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-04T17:25:47.717Z",
-      "updatedAt": "2026-12-04T17:25:47.719Z"
+      "createdAt": "2026-12-04T17:59:12.889Z",
+      "updatedAt": "2026-12-04T17:59:12.891Z"
     }
   ]
 }
