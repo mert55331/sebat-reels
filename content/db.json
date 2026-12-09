@@ -7094,6 +7094,30 @@
       "updatedAt": "2026-12-08T20:51:39.654Z"
     },
     {
+      "id": "2026-12-09-ad",
+      "date": "2026-12-09",
+      "slot": "ad",
+      "kind": "ad",
+      "category": "",
+      "topic": "",
+      "angle": "",
+      "hook": "",
+      "script": null,
+      "sources": [],
+      "caption": "",
+      "hashtags": [],
+      "status": "failed",
+      "errors": [
+        {
+          "at": "2026-12-09T02:09:02.541Z",
+          "step": "produce",
+          "message": "Senaryo kuyruğu boş (content/queue/ad). Yeni senaryolar eklenmeden video üretilmez."
+        }
+      ],
+      "createdAt": "2026-12-09T02:09:02.540Z",
+      "updatedAt": "2026-12-09T02:09:02.542Z"
+    },
+    {
       "id": "2026-12-09-fact",
       "date": "2026-12-09",
       "slot": "fact",
