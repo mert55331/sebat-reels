@@ -7205,13 +7205,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-11T08:14:03.653Z",
+          "at": "2026-12-11T08:31:49.163Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/ad). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-11T08:14:03.652Z",
-      "updatedAt": "2026-12-11T08:14:03.654Z"
+      "createdAt": "2026-12-11T08:31:49.163Z",
+      "updatedAt": "2026-12-11T08:31:49.164Z"
     }
   ]
 }
