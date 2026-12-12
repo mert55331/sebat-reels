@@ -7253,13 +7253,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-12T01:54:29.128Z",
+          "at": "2026-12-12T02:29:31.179Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/ad). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-12T01:54:29.128Z",
-      "updatedAt": "2026-12-12T01:54:29.130Z"
+      "createdAt": "2026-12-12T02:29:31.178Z",
+      "updatedAt": "2026-12-12T02:29:31.180Z"
     }
   ]
 }
