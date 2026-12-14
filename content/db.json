@@ -7356,6 +7356,30 @@
       ],
       "createdAt": "2026-12-14T08:45:52.714Z",
       "updatedAt": "2026-12-14T08:45:52.716Z"
+    },
+    {
+      "id": "2026-12-14-fact",
+      "date": "2026-12-14",
+      "slot": "fact",
+      "kind": "fact",
+      "category": "",
+      "topic": "",
+      "angle": "",
+      "hook": "",
+      "script": null,
+      "sources": [],
+      "caption": "",
+      "hashtags": [],
+      "status": "failed",
+      "errors": [
+        {
+          "at": "2026-12-14T16:45:54.458Z",
+          "step": "produce",
+          "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
+        }
+      ],
+      "createdAt": "2026-12-14T16:45:54.458Z",
+      "updatedAt": "2026-12-14T16:45:54.460Z"
     }
   ]
 }
