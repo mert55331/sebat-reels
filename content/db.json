@@ -7517,13 +7517,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-17T15:49:15.802Z",
+          "at": "2026-12-17T16:27:42.858Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-17T15:49:15.802Z",
-      "updatedAt": "2026-12-17T15:49:15.804Z"
+      "createdAt": "2026-12-17T16:27:42.858Z",
+      "updatedAt": "2026-12-17T16:27:42.860Z"
     }
   ]
 }
