@@ -7781,13 +7781,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-22T21:41:43.420Z",
+          "at": "2026-12-22T21:55:40.763Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-22T21:41:43.419Z",
-      "updatedAt": "2026-12-22T21:41:43.422Z"
+      "createdAt": "2026-12-22T21:55:40.763Z",
+      "updatedAt": "2026-12-22T21:55:40.764Z"
     }
   ]
 }
