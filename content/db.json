@@ -7829,13 +7829,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-23T21:35:31.569Z",
+          "at": "2026-12-23T21:55:15.258Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-23T21:35:31.568Z",
-      "updatedAt": "2026-12-23T21:35:31.570Z"
+      "createdAt": "2026-12-23T21:55:15.258Z",
+      "updatedAt": "2026-12-23T21:55:15.260Z"
     }
   ]
 }
