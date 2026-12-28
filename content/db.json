@@ -8045,13 +8045,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-28T19:26:31.645Z",
+          "at": "2026-12-28T20:01:36.014Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-28T19:26:31.645Z",
-      "updatedAt": "2026-12-28T19:26:31.646Z"
+      "createdAt": "2026-12-28T20:01:36.013Z",
+      "updatedAt": "2026-12-28T20:01:36.015Z"
     }
   ]
 }
