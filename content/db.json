@@ -8117,13 +8117,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-29T22:25:40.517Z",
+          "at": "2026-12-29T22:41:41.062Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-29T22:25:40.516Z",
-      "updatedAt": "2026-12-29T22:25:40.518Z"
+      "createdAt": "2026-12-29T22:41:41.061Z",
+      "updatedAt": "2026-12-29T22:41:41.063Z"
     }
   ]
 }
