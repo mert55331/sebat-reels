@@ -8069,13 +8069,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-29T00:48:24.183Z",
+          "at": "2026-12-29T01:04:00.748Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/ad). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-29T00:48:24.183Z",
-      "updatedAt": "2026-12-29T00:48:24.184Z"
+      "createdAt": "2026-12-29T01:04:00.747Z",
+      "updatedAt": "2026-12-29T01:04:00.749Z"
     }
   ]
 }
