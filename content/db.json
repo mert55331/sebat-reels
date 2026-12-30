@@ -8141,13 +8141,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-29T23:26:36.759Z",
+          "at": "2026-12-30T16:31:03.568Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-29T23:26:36.759Z",
-      "updatedAt": "2026-12-29T23:26:36.760Z"
+      "createdAt": "2026-12-30T16:31:03.567Z",
+      "updatedAt": "2026-12-30T16:31:03.570Z"
     }
   ]
 }
