@@ -8189,13 +8189,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-31T16:45:38.439Z",
+          "at": "2026-12-31T17:13:16.826Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-31T16:45:38.439Z",
-      "updatedAt": "2026-12-31T16:45:38.441Z"
+      "createdAt": "2026-12-31T17:13:16.825Z",
+      "updatedAt": "2026-12-31T17:13:16.827Z"
     }
   ]
 }
