@@ -8213,13 +8213,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2026-12-31T22:38:29.578Z",
+          "at": "2026-12-31T23:26:35.395Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2026-12-31T22:38:29.578Z",
-      "updatedAt": "2026-12-31T22:38:29.580Z"
+      "createdAt": "2026-12-31T23:26:35.395Z",
+      "updatedAt": "2026-12-31T23:26:35.397Z"
     }
   ]
 }
