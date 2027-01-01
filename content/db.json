@@ -8237,13 +8237,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2027-01-01T17:25:31.246Z",
+          "at": "2027-01-01T18:06:55.492Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2027-01-01T17:25:31.246Z",
-      "updatedAt": "2027-01-01T17:25:31.248Z"
+      "createdAt": "2027-01-01T18:06:55.492Z",
+      "updatedAt": "2027-01-01T18:06:55.493Z"
     }
   ]
 }
