@@ -8285,13 +8285,13 @@
       "status": "failed",
       "errors": [
         {
-          "at": "2027-01-02T15:50:39.857Z",
+          "at": "2027-01-02T16:16:50.908Z",
           "step": "produce",
           "message": "Senaryo kuyruğu boş (content/queue/fact). Yeni senaryolar eklenmeden video üretilmez."
         }
       ],
-      "createdAt": "2027-01-02T15:50:39.856Z",
-      "updatedAt": "2027-01-02T15:50:39.859Z"
+      "createdAt": "2027-01-02T16:16:50.908Z",
+      "updatedAt": "2027-01-02T16:16:50.909Z"
     }
   ]
 }
